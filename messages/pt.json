@@ -1,0 +1,928 @@
+{
+  "footer": {
+    "tagline": "Seu relatório abrangente para veículos chineses.",
+    "network": "Parte do",
+    "network_name": "Rede Global VIN",
+    "creator": "Criado por",
+    "creator_name": "GenAILabs",
+    "links": {
+      "about": "Sobre",
+      "careers": "Carreiras",
+      "history": "História",
+      "services": "Serviços",
+      "projects": "Projetos",
+      "blog": "Blogue",
+      "home": "Início",
+      "pricing": "Preços",
+      "manufacturer": "Fabricante"
+    }
+  },
+  "navbar": {
+    "home": "Lar",
+    "pricing": "Preços",
+    "manufacturer": "Fabricante",
+    "business(api)": "Negócios (API)",
+    "localeDropdownLabel": "Selecione o idioma",
+    "partOfGlobalVinNetwork": "Parte da Rede Global VIN",
+    "login": "Conecte-se",
+    "dashboard": "Painel",
+    "blog": "Blogue"
+  },
+  "drawer": {
+    "home": "Lar",
+    "pricing": "Preços",
+    "manufacturer": "Fabricante",
+    "business(api)": "Negócios (API)",
+    "service": "Serviço",
+    "about": "Sobre",
+    "login": "Conecte-se",
+    "dashboard": "Painel",
+    "blog": "Blogue"
+  },
+  "login": {
+    "loginTitle": "Conecte-se",
+    "emailLabel": "E-mail",
+    "passwordLabel": "Senha",
+    "loginButton": "Conecte-se",
+    "noAccount": "Não tem uma conta?",
+    "createAccountLink": "Crie um"
+  },
+  "home": {
+    "HomeRoot": {
+      "pageTitle": "Carros Chineses no Brasil VIN Check | BYD Geely Great Wall Decodificador Grátis",
+      "pageDescription": "Verificação VIN gratuita para carros chineses no Brasil. BYD, Geely, Great Wall, Changan importados. Histórico completo de veículos chineses, especificações e relatórios de importação para carros chineses em São Paulo, Rio de Janeiro e Brasil.",
+      "pageKeywords": "carros chineses brasil, byd brasil vin check, geely brasil verificação, great wall brasil vin, veículos chineses importados brasil, carros chineses são paulo, byd rio de janeiro vin, changan brasil verificação, carros elétricos chineses brasil, importação carros china brasil, verificação vin china, decodificador veículos chineses, histórico carros chineses grátis, carros chineses mercado brasileiro",
+      "structuredData": {
+        "name": "Verificação de VIN da China e Decodificador BYD",
+        "description": "Verificação de VIN da China e decodificador de VIN chinês grátis para todos os veículos."
+      }
+    },
+    "HSection1": {
+      "title": "Dirija com confiança",
+      "subtitle": "Obtenha acesso ao banco de dados chinês para o histórico completo do veículo chinês",
+      "feature1": "Verificação de Acidentes",
+      "feature2": "Título do Veículo",
+      "feature3": "Decodificação VIN",
+      "trustedMessage": "Aprovado por milhares de compradores em todo o mundo para verificação de veículos chineses",
+      "checkVin": "Verifique seu VIN agora",
+      "viewSampleReport": "Ver exemplo de relatório",
+      "partOfNetwork": "Parte do",
+      "networkLink": "Rede Global VIN",
+      "instantAccess": "Acesso instantâneo • Pagamento seguro • Suporte 24 horas por dia, 7 dias por semana",
+      "chinaDatabaseAccess": "Acesso ao Banco de Dados da China",
+      "securePayment": "Pagamento Seguro",
+      "support": "Suporte 24/7",
+      "trustedBy": "Confiado por milhares de compradores em todo o mundo para verificação de veículos chineses",
+      "comprehensiveReport": "Relatórios abrangentes disponíveis para todos os principais fabricantes chineses",
+      "comprehensiveReports": "Relatórios abrangentes disponíveis para todos os principais fabricantes chineses"
+    },
+    "HSection2": {
+      "historyTitle": "Saiba mais sobre a história do veículo e evite problemas ocultos dispendiosos",
+      "exampleMessage": "Dê uma olhada neste exemplo de quais informações podemos oferecer em nossos relatórios de histórico de veículos.",
+      "sampleReport": "Exemplo de relatório"
+    },
+    "HSection3": {
+      "checkEveryCar": "Verificamos todos os carros em busca de relatos de:",
+      "damageAccidents": "Danos ou acidentes",
+      "maintenanceInspections": "Relatórios de Manutenção",
+      "mileageManipulations": "Especificações do Carro",
+      "importInformation": "Informações de importação",
+      "thefts": "Roubos",
+      "changeOfOwnership": "Mudança de propriedade",
+      "floodBurnReport": "Relatórios de inundação ou queimadura",
+      "taxiRentalUse": "Uso de táxi ou carro aluguel",
+      "openRecalls": "Recalls abertos do fabricante"
+    },
+    "HSection4": {
+      "howWeHelp": "Como ajudamos você a encontrar o melhor carro",
+      "description": "Coletamos eventos da vida de carros novos e usados ​​de vários fabricantes de automóveis chineses, como BYD, Great Wall Motors, Geely, Changan e SAIC."
+    },
+    "HSection5": {
+      "whatMakesUsSpecial": "O que nos torna especiais:",
+      "largestDatabase": "O maior banco de dados internacional para históricos de veículos",
+      "customerSatisfaction": "100% comprometido com a satisfação do cliente",
+      "transparentIndependentNeutral": "Transparente, independente e neutro"
+    }
+  },
+  "HomePage": {
+    "seo": {
+      "title": "Decodificador VIN da China e Verificação | Histórico Grátis",
+      "description": "Decodificador VIN chinês gratuito para BYD, Geely, Great Wall, Changan. Decodifique VIN e verifique histórico de carros chineses instantaneamente. Obtenha relatórios agora.",
+      "ogTitle": "Decodificador VIN da China e Verificação | Histórico Grátis",
+      "ogDescription": "Decodificador VIN chinês gratuito para BYD, Geely, Great Wall, Changan. Decodifique VIN e verifique histórico de carros chineses instantaneamente. Obtenha relatórios agora."
+    }
+  },
+  "Pricing": {
+    "PricingHome": {
+      "pageTitle": "Preços do relatório de histórico do veículo | ",
+      "pageDescription": "Explore nossas opções de preços de relatórios de histórico de veículos. ",
+      "pageKeywords": "preços de relatório de histórico de veículos, custos de verificação de vin de carro, preços de verificação de vin, custos de histórico de veículos, relatório de histórico de carros, preços de decodificador de vin"
+    },
+    "PSection1": {
+      "pricingTitle": "Planos de preços para relatórios de histórico de automóveis",
+      "pricingDescription": "Não compre às cegas. "
+    },
+    "PSection2": {
+      "pricingTitle": "Nossos planos de preços",
+      "basicReportTitle": "Relatório Básico",
+      "standardReportTitle": "Relatório padrão",
+      "premiumReportTitle": "Relatório Premium",
+      "vehicleSpecifications": "Especificações do Veículo",
+      "proofCarExists": "Prova de que o carro existe",
+      "emailInfo": "O relatório é enviado por e-mail, certifique-se de incluir o e-mail no pagamento.",
+      "titleInformation": "Informações do título",
+      "allStandardFeatures": "Todos os recursos do relatório padrão",
+      "accidentReports": "Relatórios de acidentes",
+      "maintenanceRecords": "Registros de manutenção na China",
+      "paymentSuccess": "Pagamento bem-sucedido",
+      "paymentError": "Desculpe. ",
+      "whatsappMessage": "Olá! ",
+      "textOnWhatsapp": "Texto no WhatsApp",
+      "bulkOrder": "Pedido em massa ou manual",
+      "choosePlan": "Escolha o plano que atenda às suas necessidades e comece inserindo seu número VIN. "
+    },
+    "SuccessModal": {
+      "title": "Pagamento realizado com sucesso!",
+      "message": "Obrigado pela sua compra! ",
+      "button": "Continuar"
+    }
+  },
+  "Manufactures": {
+    "MainManufacture": {
+      "metaTitle": "Localização do número do chassi BYD, decodificador VIN chinês e relatórios de histórico do carro | ",
+      "metaDescription": "Encontre locais de números de chassis BYD, decodifique números Geely & Chery VIN e acesse relatórios de histórico de carros chineses. ",
+      "metaKeywords": "localização do número do chassi byd, decodificador vin chinês, decodificador geely vin, número chery vin, código vin china, número vin china, número byd vin, changan vin, decodificador vin da grande muralha, história do carro chinês, relatórios de história do carro chinês, história do carro chinês china ",
+      "hiddenKeywords": "veículos elétricos, byd, byd han, carros elétricos, byd atto3, byd atto 3, byd seagull, carros carro elétrico, veículos byd, byd automotivo, carro byd, marca de carro byd, carro dyb, byd auto company, byd auto co, byd "
+    },
+    "MSection1": {
+      "title": "Carros chineses como localização do número do chassi BYD e guia do decodificador VIN chinês | ",
+      "description": "Seu guia completo para números VIN chineses e verificação de chassi. "
+    },
+    "MSection2": {
+      "title": "Diretório de códigos VIN e números de chassi da China",
+      "description": "Acesse o banco de dados de decodificadores VIN chinês mais abrangente. ",
+      "BYD": {
+        "name": "BYD VIN e verificação do número do chassi",
+        "description": "Localize os números de chassis BYD e verifique os códigos VIN"
+      },
+      "Geely": {
+        "name": "Decodificador Geely VIN",
+        "description": "Ferramenta oficial de pesquisa de número Geely VIN"
+      },
+      "Chery": {
+        "name": "Verificação do número VIN Chery",
+        "description": "Decodifique os números Chery VIN e verifique a autenticidade"
+      },
+      "GreatWall": {
+        "name": "Decodificador VIN da Grande Muralha",
+        "description": "Pesquisa de número VIN da Great Wall Motors"
+      },
+      "Changan": {
+        "name": "Pesquisa VIN de Changan",
+        "description": "Encontre e verifique os números Changan VIN"
+      },
+      "SAICMotor": {
+        "name": "Verificação VIN do motor SAIC",
+        "description": "Pesquisa de identificação de veículo SAIC"
+      },
+      "Dongfeng": {
+        "name": "Decodificador Dongfeng VIN",
+        "description": "Decodifique os números dos veículos Dongfeng"
+      },
+      "BAIC": {
+        "name": "Pesquisa BAIC VIN",
+        "description": "Verificação do número do veículo BAIC"
+      },
+      "FAWGroup": {
+        "name": "Verificação VIN do Grupo FAW",
+        "description": "Pesquisa de identificação de veículo FAW"
+      },
+      "Motorcycle": {
+        "name": "Decodificador VIN de motocicleta chinesa",
+        "description": "Decodifique números VIN de motocicletas chinesas"
+      },
+      "Jetour": {
+        "name": "Decodificador VIN Jetour",
+        "description": "Verificação de Histórico VIN Chinês Jetour"
+      },
+      "Volvo": {
+        "name": "Decodificador Volvo VIN",
+        "description": "Decodifique números Volvo VIN"
+      }
+    },
+    "Utils": {
+      "Topbar": {
+        "title": "Decodificador VIN",
+        "placeholder": "Digite seu número VIN",
+        "searchButton": "Procurar"
+      },
+      "EmailModal": {
+        "heading": "Adicione seu e-mail",
+        "placeholder": "Digite seu e-mail",
+        "errorRequired": "O e-mail é obrigatório",
+        "errorInvalid": "Por favor insira um endereço de e-mail válido",
+        "buttonText": "Adicionar"
+      }
+    },
+    "Volvo": {
+      "topbarTitle": "Volvo",
+      "content": {
+        "paragraph1": "Apresentando nosso decodificador BYD VIN! ",
+        "paragraph2": "O Número de Identificação do Veículo (VIN) do seu BYD encapsula informações cruciais sobre sua construção, incluindo as diferentes opções e recursos que definem seu caráter. ",
+        "paragraph3": "Damos um passo adiante ao fornecer imagens de configuração que refletem as especificações exatas do seu BYD. ",
+        "paragraph4": "Quer seu objetivo seja mostrar os recursos sofisticados do seu carro para conhecidos ou confirmar a veracidade das opções listadas de um veículo, nosso decodificador BYD VIN é a ferramenta definitiva. ",
+        "paragraph5": "Basta inserir seu VIN e permitir que nosso decodificador ilumine os recursos e configurações do seu carro BYD como nunca antes. "
+      }
+    },
+    "SaicMotor": {
+      "pageTitle": "Obtenha o relatório de histórico do Saic VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Saic. ",
+      "pageKeywords": "Relatório de histórico Saic VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação do histórico do veículo, verificação Saic vin, verificação do histórico do carro, histórico Saic vin",
+      "intro": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "benefits": "O número de identificação do veículo (VIN) do seu Saic contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Saic. ",
+      "callToAction": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre o seu Saic. "
+    },
+    "GreatWallMotors": {
+      "MetaTitle": "Obtenha o relatório de histórico VIN da Grande Muralha | ",
+      "MetaDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos da Grande Muralha. ",
+      "MetaKeywords": "Relatório de histórico VIN da Grande Muralha, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação do histórico do veículo, verificação vin da Grande Muralha, verificação do histórico do carro, histórico vin da Grande Muralha",
+      "Introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "DetailedBenefits": "O número de identificação do veículo (VIN) da sua Grande Muralha contém informações essenciais sobre sua construção e história. ",
+      "AssuranceTransparency": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade da sua Grande Muralha. ",
+      "CallToAction": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre sua Grande Muralha. "
+    },
+    "Geely": {
+      "pageTitle": "Obtenha o relatório de histórico do Geely VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Geely. ",
+      "pageKeywords": "Geely VIN, decodificador Geely VIN Relatório de histórico Geely VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação de histórico do veículo, verificação Geely vin, verificação de histórico do carro, histórico Geely vin",
+      "introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "benefits": "O número de identificação do veículo (VIN) do seu Geely contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Geely. ",
+      "cta": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre o seu Geely. "
+    },
+    "FawGroup": {
+      "pageTitle": "Obtenha o relatório de histórico do Faw VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Faw. ",
+      "pageKeywords": "Relatório de histórico Faw VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação do histórico do veículo, verificação Faw vin, verificação do histórico do carro, histórico Faw vin",
+      "introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "benefits": "O número de identificação do veículo (VIN) do seu Faw contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Faw. ",
+      "cta": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre seu Faw. "
+    },
+    "DongFengMotor": {
+      "pageTitle": "Obtenha o relatório histórico do Dongfeng VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Dongfeng. ",
+      "pageKeywords": "Relatório de histórico Dongfeng VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação de histórico do veículo, verificação Dongfeng vin, verificação de histórico do carro, histórico Dongfeng vin",
+      "introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "benefits": "O número de identificação do veículo (VIN) do seu Dongfeng contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Dongfeng. ",
+      "cta": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre seu Dongfeng. "
+    },
+    "Chery": {
+      "pageTitle": "Obtenha o relatório de histórico do Chery VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Chery. ",
+      "pageKeywords": "Relatório de histórico Chery VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação de histórico do veículo, verificação Chery vin, verificação de histórico do carro, histórico Chery vin",
+      "introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "detailedBenefits": "O número de identificação do veículo (VIN) do seu Chery contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Chery. ",
+      "callToAction": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre o seu Chery. "
+    },
+    "Changan": {
+      "pageTitle": "Obtenha o relatório de histórico do Changan VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Changan. ",
+      "pageKeywords": "Relatório de histórico Changan VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação do histórico do veículo, verificação Changan vin, verificação do histórico do carro, histórico Changan vin",
+      "introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "detailedBenefits": "O número de identificação do veículo (VIN) do seu Changan contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Changan. ",
+      "callToAction": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre seu Changan. "
+    },
+    "Baic": {
+      "pageTitle": "Obtenha o relatório de histórico do Baic VIN | ",
+      "pageDescription": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China para veículos Baic. ",
+      "pageKeywords": "Relatório de histórico Baic VIN, decodificador VIN chinês, verificação VIN da China, verificações VIN, relatório de histórico do veículo, verificação do histórico do veículo, verificação Baic vin, verificação do histórico do carro, histórico Baic vin",
+      "introduction": "Descubra nosso decodificador VIN chinês gratuito e verificação VIN da China! ",
+      "detailedBenefits": "O número de identificação do veículo (VIN) do seu Baic contém informações essenciais sobre sua construção e história. ",
+      "assurance": "Somos especializados em verificações de VIN e relatórios de histórico que fornecem transparência e garantia sobre a condição e autenticidade do seu Baic. ",
+      "callToAction": "Insira seu VIN agora para desbloquear verificações abrangentes do histórico do veículo e relatórios detalhados sobre o seu Baic. "
+    },
+    "BYD": {
+      "pageTitle": "Decodificador BYD VIN | ",
+      "pageDescription": "Decodificador oficial BYD VIN e ferramenta de verificação VIN da China. ",
+      "pageKeywords": "decodificador byd vin,cheque vin chinês,decodificador de vin chinês,verificação do número do chassi byd,byd vin cheque,verificação de vin de carro chinês,vin cheque china grátis,tchau vin,número vin chinês,decodificador de vin chinês",
+      "features": {
+        "chassisVerification": "Verificação completa do número do chassi BYD",
+        "historyReports": "Relatórios abrangentes de histórico de veículos",
+        "equipmentSpecifications": "Especificações do equipamento original",
+        "manufacturingDetails": "Detalhes e opções de fabricação"
+      },
+      "callToAction": "Comece sua verificação gratuita do VIN da China agora. "
+    },
+    "Jetour": {
+      "pageTitle": "Obtenha o Relatório de Histórico VIN do Jetour | Relatório Gratuito e Verificação de Propriedade",
+      "pageDescription": "Descubra nosso Decodificador de VIN Chinês Gratuito e Relatório de Histórico VIN do Jetour. Obtenha verificações VIN precisas, especificações do carro, dados de histórico, registros de acidentes e muito mais.",
+      "pageKeywords": "relatório histórico VIN Jetour, decodificador VIN chinês, verificação VIN China, especificações Jetour, verificação de propriedade, histórico de acidentes, busca VIN, relatório de carro Jetour, verificação de quilometragem, verificação de roubo, verificação de recall Jetour, decodificador VIN online, verificação de carro usado Jetour, registros de manutenção Jetour",
+      "introduction": "Descubra nosso decodificador de VIN chinês gratuito e serviço de verificação de VIN para Jetour, permitindo acessar detalhes completos do histórico do veículo.",
+      "detailedBenefits": "O VIN do seu Jetour revela detalhes como país de fabricação, ano do modelo, recursos de segurança e histórico de acidentes.",
+      "assurance": "Oferecemos relatórios confiáveis de histórico VIN para Jetour garantindo total transparência antes de comprar ou gerenciar seu veículo.",
+      "callToAction": "Digite o VIN do seu Jetour agora para acessar e verificar o histórico do carro com confiança."
+    }
+  },
+  "Dashboard": {
+    "DBSection1": {
+      "welcomeMessage": "Bem-vindo, ",
+      "enterVinPrompt": "Digite seu número VIN",
+      "inputPlaceholder": "Digite seu número VIN",
+      "addButton": "Adicionar",
+      "loadingButton": "Carregando..."
+    },
+    "DBSection2": {
+      "title": "Relatórios gerados anteriormente",
+      "description": "Explore seus relatórios gerados anteriormente aqui. ",
+      "reportId": "ID do relatório",
+      "carMakeDate": "Data de fabricação do carro",
+      "vinNumber": "Número VIN",
+      "carModel": "Modelo de carro",
+      "reportStatus": "Status do relatório",
+      "Pending": "Pendente",
+      "Almost Completed": "Quase concluído",
+      "Completed": "Concluído",
+      "viewFullReport": "Ver relatório completo"
+    }
+  },
+  "Report": {
+    "RDSection1": {
+      "reportDate": "Data do relatório:",
+      "carModel": "Modelo do carro:",
+      "vinNumber": "Número do VIN:",
+      "status": "Status:",
+      "statusValues": {
+        "Pending": "Pendente",
+        "Almost Completed": "Quase completo",
+        "Completed": "Completado"
+      }
+    },
+    "RDSection2": {
+      "carDetailsTitle": "Detalhes do carro",
+      "make": "Marca:",
+      "model": "Modelo:",
+      "year": "Ano:",
+      "color": "Cor:"
+    },
+    "RDSection3": {
+      "carSpecificationsTitle": "Especificações do carro",
+      "engine": "Motor:",
+      "transmission": "Transmissão:",
+      "fuelType": "Tipo de combustível:",
+      "mileage": "Quilometragem:",
+      "bodyStyle": "Estilo da carroceria:"
+    },
+    "RDSection4": {
+      "carHistoryAndAccidents": "Histórico de acidentes e carros",
+      "rearEndCollision": "Colisão traseira",
+      "sideImpact": "Impacto lateral",
+      "frontEndCollision": "Colisão frontal",
+      "rollover": "Capotamento",
+      "hitParkedCar": "Bateu num carro estacionado",
+      "animalCollision": "Colisão com animal",
+      "pedestrianImpact": "Impacto com pedestre",
+      "multipleVehicleCollision": "Colisão múltipla de veículos",
+      "sideswipe": "Arranhão lateral",
+      "occurred": "Ocorrido",
+      "didNotOccur": "Não ocorreu",
+      "dateNotAvailable": "Data não disponível"
+    },
+    "RDSection5": {
+      "title": "Relatórios de Manutenção",
+      "dateNotAvailable": "Data não disponível",
+      "performed": "Realizado",
+      "notPerformed": "Não realizado"
+    }
+  },
+
+  "BusinessApi": {
+    "apiHeader": {
+      "badgeText": "API de dados do veículo",
+      "headingLine1": "Decodificador chinês Vin Vin",
+      "headingLine2": "& APIs de relatório de história",
+      "subheading1": "Acesso abrangente de dados de veículos para todos os anos modelo e variantes",
+      "subheading2": "Principais fabricantes chineses, incluindo BYD, Geely, Chery e muito mais",
+      "callUsButton": "Ligue para nós",
+      "emailSupportButton": "Suporte por e -mail"
+    },
+    "vehicleHeader": {
+      "badge": "Inteligência do veículo",
+      "heading": "APIs de veículo inteligente",
+      "description": "Desbloqueie informações abrangentes de dados de veículos com nossa suíte API avançada para desenvolvedores e plataformas",
+      "features": [
+        "Atualizações em tempo real em vários pontos de dados",
+        "Dados abrangentes que cobrem todos os aspectos do veículo",
+        "Acesso seguro com camadas de autenticação robustas",
+        "Alto desempenho e infraestrutura de API escalável"
+      ]
+    },
+    "vehicleApiService": {
+      "VINDecoderAPI": {
+        "title": "API do decodificador Vin",
+        "features": [
+          "Especificações completas do fabricante, incluindo códigos de acabamento e tipo de corpo",
+          "Recursos e opções detalhadas do veículo com base em dados oficiais de construção",
+          "Informações da planta de fabricação, incluindo localização e lote de produção",
+          "Especificações técnicas para modelos chineses, incluindo motor e trem de força"
+        ]
+      },
+      "VehicleHistoryAPI": {
+        "title": "API da história do veículo",
+        "features": [
+          "Registros de acidentes verificados de bancos de dados chineses e fontes policiais",
+          "História de propriedade na China continental, incluindo transferências anteriores",
+          "Detalhes de status e registro do título com verificação regional",
+          "Documentação de importação/exportação, incluindo alfândega e toras de fronteira",
+          "Receita registros de autoridades chinesas com referências de caso",
+          "Histórico de reivindicações de seguro por danos, totais e acordos"
+        ]
+      },
+      "MaintenanceRecordsAPI": {
+        "title": "API de registros de manutenção",
+        "features": [
+          "Centro de Serviço Chinês registra com registros de data e hora e ordens de serviço",
+          "Documentação de reparo autorizada, incluindo uso de peça OEM",
+          "Histórico de substituição de peças originais por mecânica certificada",
+          "Status de recall de fábrica com base em boletins do fabricante",
+          "Relatórios de milhagem verificados validados por intervalos de serviço"
+        ]
+      },
+      "badgeLabel": "API"
+    },
+    "priceHeader": {
+      "badgeText": "Soluções API",
+      "title": "Escolha seu plano de API",
+      "description": {
+        "part1": "Poderosas soluções de API para suas necessidades de negócios em todos os setores.",
+        "part2": "Escala sem esforço com nossos planos flexíveis e suporte corporativo."
+      }
+    },
+    "priceCard": {
+      "plans": [
+        {
+          "title": "Básico",
+          "price": "$ 15",
+          "priceDetails": "/relatório",
+          "features": [
+            "Até 100 solicitações/mês",
+            "Acesso completo da suíte API",
+            "Suporte padrão"
+          ],
+          "billingDetails": {
+            "fees": "Tarifas",
+            "credit": "crédito pré -pago"
+          }
+        },
+        {
+          "title": "Profissional",
+          "price": "$ 12",
+          "priceDetails": "/relatório",
+          "features": [
+            "100 - 500 solicitações/mês",
+            "Access completo da API",
+            "Resposta de suporte prioritário"
+          ],
+          "billingDetails": {
+            "fees": "Tarifas",
+            "credit": "crédito pré -pago"
+          },
+          "highlight": "Mais popular"
+        },
+        {
+          "title": "Empresa",
+          "price": "$ 10",
+          "priceDetails": "/relatório",
+          "features": [
+            "Mais de 1000 solicitações/mês",
+            "Funcionalidade completa da API",
+            "Equipe de suporte dedicado",
+            "Soluções de integração personalizadas"
+          ],
+          "billingDetails": {
+            "fees": "Tarifas",
+            "credit": "crédito pré -pago"
+          }
+        }
+      ],
+      "ctaButton": "Comece"
+    }
+  },
+  "FreeVin": {
+    "notFound": {
+      "Line1": "Desculpe carro não encontrado",
+      "Line2": "Não conseguimos encontrar o carro que você está procurando. ",
+      "Return": "Retorne a todos os fabricantes"
+    },
+    "MiniReport": {
+      "SendReportToEmail": "Enviar relatório para e -mail",
+      "SendingEmail": "Enviando ...",
+      "EmailSentSuccess": "Relatório enviado ao seu e -mail com sucesso!",
+      "EmailSendingFailed": "Falha ao enviar relatório. ",
+      "ErrorFetchingVin": "Erro a busca de dados VIN:"
+    },
+    "MSection1": {
+      "ReportId": "ID do relatório",
+      "VehicleHistoryRecordsFound": "Registros de histórico de veículos encontrados"
+    },
+    "MSection2": {
+      "listData1": {
+        "title": "Cor",
+        "description": "Apenas relatório pago"
+      },
+      "listData2": {
+        "title": "Fabricante",
+        "description": "Apenas relatório pago"
+      },
+      "listData3": {
+        "title": "Caixa de engrenagens",
+        "description": "Apenas relatório pago"
+      },
+      "listData4": {
+        "title": "Feito em",
+        "description": "China"
+      },
+      "listData5": {
+        "title": "Nome da marca",
+        "description": "Apenas relatório pago"
+      },
+      "listData6": {
+        "title": "Nome da série",
+        "description": "Apenas relatório pago"
+      },
+      "listData7": {
+        "title": "Número de assentos",
+        "description": "Apenas relatório pago"
+      },
+      "listData8": {
+        "title": "Estado de venda",
+        "description": "Apenas relatório pago"
+      },
+      "listData9": {
+        "title": "Ano"
+      },
+      "listData10": {
+        "title": "Vin"
+      },
+      "listData11": {
+        "title": "Nome"
+      },
+      "listData12": {
+        "title": "Preço",
+        "description": "Apenas relatório pago"
+      },
+      "listData13": {
+        "title": "Preço de mercado",
+        "description": "Apenas relatório pago"
+      },
+      "listData14": {
+        "title": "Tipo de energia",
+        "description": "Apenas relatório pago"
+      },
+      "listData15": {
+        "title": "Número do óleo",
+        "description": "Apenas relatório pago"
+      },
+      "listData16": {
+        "title": "Tipo de jato de combustível",
+        "description": "Apenas relatório pago"
+      },
+      "listData17": {
+        "title": "Padrão de efluente",
+        "description": "Apenas relatório pago"
+      },
+      "listData18": {
+        "title": "Modelo",
+        "description": "Apenas relatório pago"
+      },
+      "listData19": {
+        "title": "Data de mercado",
+        "description": "Apenas relatório pago"
+      },
+      "listData20": {
+        "title": "Data de parada",
+        "description": "Apenas relatório pago"
+      },
+      "listData21": {
+        "title": "Modelo do motor",
+        "description": "Apenas relatório pago"
+      },
+      "listData22": {
+        "title": "Deslocamento",
+        "description": "Apenas relatório pago"
+      },
+      "listData23": {
+        "title": "Tipo acionado",
+        "description": "Apenas relatório pago"
+      },
+      "listData24": {
+        "title": "Número de carruagens",
+        "description": "Apenas relatório pago"
+      },
+      "listData25": {
+        "title": "MAX POWER",
+        "description": "Apenas relatório pago"
+      },
+      "listData26": {
+        "title": "Distância entre eixos",
+        "description": "Apenas relatório pago"
+      },
+      "listData27": {
+        "title": "Número dos eixos",
+        "description": "Apenas relatório pago"
+      },
+      "listData28": {
+        "title": "Tamanho",
+        "description": "Apenas relatório pago"
+      },
+      "listData29": {
+        "title": "Frente de pista",
+        "description": "Apenas relatório pago"
+      },
+      "listData30": {
+        "title": "Traseiro traseiro",
+        "description": "Apenas relatório pago"
+      },
+      "listData31": {
+        "title": "Peso total",
+        "description": "Apenas relatório pago"
+      },
+      "listData32": {
+        "title": "Máximo de peso total",
+        "description": "Apenas relatório pago"
+      },
+      "listData33": {
+        "title": "Escala",
+        "description": "Apenas relatório pago"
+      },
+      "listData34": {
+        "title": "Nome do grupo",
+        "description": "Apenas relatório pago"
+      },
+      "listData35": {
+        "title": "Código do grupo",
+        "description": "Apenas relatório pago"
+      },
+      "listData36": {
+        "title": "Observação",
+        "description": "Apenas relatório pago"
+      },
+      "SpecsAndDetails": "Especificações e detalhes",
+      "NoData": "Nenhum dado encontrado"
+    },
+    "MSection3": {
+      "FullReport": "Obtenha relatório completo"
+    },
+    "MSection4": {
+      "listData1": {
+        "title": "Último odômetro Read",
+        "value": "Apenas relatório pago"
+      },
+      "listData2": {
+        "title": "Problemas relatados",
+        "value": "Apenas relatório pago"
+      },
+      "listData3": {
+        "title": "Registros de manutenção",
+        "value": "Apenas relatório pago"
+      }
+    },
+    "MSection5": {
+      "listData1": {
+        "title": "Roubo",
+        "description": "Apenas relatório pago"
+      },
+      "listData2": {
+        "title": "Inundado",
+        "description": "Apenas relatório pago"
+      },
+      "listData3": {
+        "title": "Queimado",
+        "description": "Apenas relatório pago"
+      },
+      "listData4": {
+        "title": "Acidente",
+        "description": "Apenas relatório pago"
+      },
+      "listData5": {
+        "title": "Táxi",
+        "description": "Apenas relatório pago"
+      },
+      "listData6": {
+        "title": "Comercial",
+        "description": "Apenas relatório pago"
+      },
+      "listData7": {
+        "title": "Parte danificada",
+        "description": "Apenas relatório pago"
+      },
+      "listData8": {
+        "title": "Verificação do odômetro",
+        "description": "Apenas relatório pago"
+      },
+      "listData9": {
+        "title": "Preço",
+        "description": "Apenas relatório pago"
+      }
+    },
+    "MSection6": {
+      "headers": {
+        "date": "Data",
+        "mileage": "Quilometragem",
+        "maintenanceType": "Tipo de manutenção",
+        "description": "Descrição",
+        "materials": "Materiais"
+      }
+    }
+  },
+  "Blog": {
+    "Header": {
+      "VinDecoderTool": "Ferramenta de decodificador VIN",
+      "DecodeChineseVehicle": "Decodificar veículo chinês",
+      "VinNumber": "Números Vin instantaneamente",
+      "subHeading": "Acessar informações detalhadas do veículo de fabricantes chineses com nosso",
+      "subHeading2": "Tecnologia avançada de decodificação do VIN",
+      "button1": "Decode vin agora",
+      "button2": "Saber mais"
+    },
+    "Sidebar": {
+      "GuideContents": "Guiar o conteúdo",
+      "ReadingProgress": "Leitura Progresso"
+    },
+    "GuidePage": {
+      "ExploreChineseManufacturers": "Explore fabricantes chineses",
+      "subheading1": "Saiba mais sobre fabricantes específicos e seus padrões de VIN exclusivos",
+      "button1": "Veja os fabricantes",
+      "CTAs": {
+        "introduction": {
+          "title": "Explore Fabricantes Chineses",
+          "subtitle": "Saiba mais sobre fabricantes específicos e seus padrões de VIN exclusivos",
+          "button": "Ver Fabricantes"
+        },
+        "decode": {
+          "title": "Iniciar Verificação VIN Gratuita",
+          "subtitle": "Obtenha decodificação VIN instantânea e informações básicas do veículo",
+          "button": "Verificar VIN Agora"
+        },
+        "manufacturers": {
+          "title": "Explore Fabricantes Chineses",
+          "subtitle": "Saiba mais sobre fabricantes específicos e seus padrões de VIN exclusivos",
+          "button": "Navegar Fabricantes"
+        },
+        "history": {
+          "title": "Obter Histórico Detalhado do Veículo",
+          "subtitle": "Acesse relatórios e registros abrangentes do histórico do veículo",
+          "button": "Ver Planos de Preços"
+        },
+        "standards": {
+          "title": "Saiba Sobre Fabricantes",
+          "subtitle": "Descubra padrões de veículos e informações do fabricante",
+          "button": "Navegar Fabricantes"
+        },
+        "find-vin": {
+          "title": "Iniciar Sua Verificação VIN",
+          "subtitle": "Agora que você sabe onde encontrar, decodifique seu VIN",
+          "button": "Decodificar VIN"
+        },
+        "faq": {
+          "title": "Ainda Tem Dúvidas?",
+          "subtitle": "Entre em contato com nossa equipe de suporte ou experimente nosso decodificador VIN",
+          "button": "Experimentar Decodificador VIN"
+        },
+        "free-vin-check": {
+          "title": "Experimente Nossa Verificação VIN Gratuita",
+          "subtitle": "Comece com nosso serviço gratuito de decodificação VIN",
+          "button": "Verificar VIN Grátis"
+        },
+        "report-interpretation": {
+          "title": "Obter Seu Relatório Completo",
+          "subtitle": "Acesse relatórios detalhados de veículos com dados abrangentes",
+          "button": "Ver Preços"
+        },
+        "ev-vin-decoding": {
+          "title": "Decodificar VIN de Veículo Elétrico",
+          "subtitle": "Decodificação especializada para veículos elétricos e híbridos",
+          "button": "Experimentar Decodificador EV"
+        },
+        "business-api": {
+          "title": "Integrar Nossa API",
+          "subtitle": "Acesse nossa API de decodificação VIN para aplicações empresariais",
+          "button": "Saiba Mais"
+        },
+        "pricing-guide": {
+          "title": "Escolha Seu Plano",
+          "subtitle": "Selecione o plano de preços perfeito para suas necessidades",
+          "button": "Ver Todos os Planos"
+        }
+      },
+      "heading": "Guia Completo de Decodificação VIN de Veículos Chineses, Relatórios de Histórico e Soluções Empresariais | 12 Seções Abrangentes",
+      "subheading": "Domine todos os aspectos da verificação de veículos chineses: decodificação VIN, relatórios de histórico, identificação de veículos elétricos, integração de API empresarial, planos de preços e guias específicos de fabricantes como BYD, Great Wall, Geely, Changan, Chery, SAIC e mais.",
+      "title1": "Introdução à Decodificação VIN de Veículos Chineses",
+      "content1": "Um Número de Identificação do Veículo (VIN) é um código único de 17 caracteres que serve como impressão digital de um veículo. No mercado automotivo chinês em rápida expansão, entender VINs é crucial para identificação, autenticação e rastreamento de veículos.\n\n          A indústria automotiva chinesa, agora a maior do mundo, implementou padrões VIN específicos que combinam requisitos internacionais com características chinesas únicas. Esses padrões, regidos por GB/T 16737-1997, garantem que cada veículo possa ser identificado de forma única enquanto acomoda o vasto setor de fabricação da China.\n\n          Principais Aplicações da Decodificação VIN:\n\n       • Registro e Licenciamento de Veículos: Essencial para operação legal na China e no exterior\n       • Processamento de Seguros: Usado para verificar detalhes do veículo para cobertura e sinistros\n       • Compatibilidade de Peças: Garante que as peças de reposição corretas sejam identificadas\n       • Prevenção de Roubo: Ajuda as autoridades a rastrear e recuperar veículos roubados\n       • Procedimentos de Importação/Exportação: Crítico para documentação de comércio internacional\n       • Histórico de Manutenção: Rastreia registros de serviço do veículo e reivindicações de garantia\n\n          A importância da decodificação VIN precisa cresceu com as crescentes exportações de veículos da China e o surgimento de fabricantes de veículos elétricos como BYD, NIO e XPeng. Entender VINs chineses agora é essencial para:\n\n       • Revendedores de automóveis internacionais\n       • Companhias de seguro\n       • Estações de inspeção veicular\n       • Fornecedores de peças\n       • Gerentes de frota\n       • Oficiais alfandegários",
+      "title2": "Como Decodificar um VIN Chinês",
+      "content2": "O VIN chinês de 17 dígitos segue um formato estruturado que revela informações detalhadas sobre o veículo. Vamos quebrar cada seção:\n\n      Identificador Mundial do Fabricante (WMI) - Primeiros 3 Caracteres:\n      • 1º dígito: Região geográfica (L para China)\n      • 2º dígito: Identificador do fabricante\n      • 3º dígito: Tipo de veículo ou divisão\n\n      Seção Descritiva do Veículo (VDS) - Caracteres 4-9:\n      • Caracteres 4-5: Estilo da carroceria e tipo de motor\n      • Caráter 6: Sistema de restrição e transmissão\n      • Caracteres 7-8: Série do modelo e variantes\n      • Caráter 9: Dígito de verificação\n\n      Seção Identificadora do Veículo (VIS) - Caracteres 10-17:\n      • Caráter 10: Ano do modelo\n      • Caráter 11: Planta de fabricação\n      • Caracteres 12-17: Número de produção sequencial\n\n      Exemplo de Decomposição - Veículo Elétrico BYD:\n      LGX | N5U | B28 | 9 | M | A123456\n      │     │     │     │   │   └─ Sequência de produção\n      │     │     │     │   └─ Planta de fabricação\n      │     │     │     └─ Dígito de verificação\n      │     │     └─ Especificações do modelo\n      │     └─ Atributos do veículo\n      └─ Código do fabricante BYD\n\n      Considerações Especiais para VINs Chineses:\n      • Codificação de Veículos Elétricos: Caracteres adicionais indicam tipo de bateria e configuração do motor\n      • Modelos de Exportação: Podem ter identificadores específicos do mercado\n      • Veículos Joint Venture: Códigos especiais para parcerias",
+      "title3": "Entendendo Fabricantes de Veículos Chineses e VINs",
+      "content3": "A indústria automotiva da China abrange numerosos fabricantes, cada um com códigos WMI únicos. Entender esses códigos é crucial para identificação precisa de veículos.\n\n          Principais Fabricantes Chineses e seus Códigos WMI:\n       • BYD (比亚迪): LGX, LRV - Veículos elétricos (Atto, Seal, Han, Dolphin, Tang, Song)\n       • Great Wall Motors (长城): LZW, LZP - SUVs e caminhões (Haval, Ora, Tank, Wey, Poer)\n       • Geely (吉利): L6T, L6D - Carros de passageiros (Coolray, Atlas, Zeekr, Lynk & Co, proprietária da Volvo/Polestar)\n       • Changan (长安): LS5, LSD - Veículos de passageiros e comerciais (CS75, CS95, UNI-T)\n       • Chery (奇瑞): LFM, LRB - Veículos de passageiros (série Tiggo, Arrizo)\n       • SAIC Motor (上汽): LSJ, LJU - Múltiplas marcas (MG, Roewe, Maxus)\n       • Dongfeng (东风): LGH, LGJ - Veículos de passageiros e comerciais\n       • BAIC (北汽): LBE, LBG - Veículos elétricos e convencionais (Arcfox)\n       • FAW Group (一汽): LFB, LFP - Veículos de luxo e comerciais (Hongqi, Bestune)\n       • Jetour (捷途): LRJ - SUVs populares no Oriente Médio (X70, X90, Dashing)\n       • Volvo (沃尔沃): LYV - Veículos Volvo fabricados na China\n\n          Códigos de Fabricantes Joint Venture:\n       • SAIC-VW: LSV (Shanghai Volkswagen)\n       • FAW-VW: LFV (First Automotive Works Volkswagen)\n       • FAW-Toyota: LFM (First Automotive Works Toyota)\n       • Beijing-Hyundai: LBV (Beijing Hyundai)\n       • GAC-Honda: LHG (Guangzhou Honda)\n\n          Processo de Verificação:\n       1. Verificar o WMI contra registros oficiais SAE\n       2. Verificar se a localização do fabricante corresponde ao código\n       3. Confirmar alinhamento da data de produção\n       4. Fazer referência cruzada com bancos de dados do fabricante\n       5. Validar padrões VIN específicos do modelo",
+      "title4": "Como Verificar o Histórico de um Veículo Chinês Usando VIN",
+      "content4": "Verificar o histórico de um veículo chinês requer acessar múltiplos bancos de dados e entender as limitações das informações disponíveis.\n\n          Fontes Oficiais para Verificações VIN:\n       • Banco de Dados MIIT (工信部数据库): Registro governamental oficial de veículos\n       • Plataforma SAMR (市场监管平台): Registros de recall e reclamações\n       • Banco de Dados de Seguros (保险数据库): Histórico de acidentes e sinistros\n       • Banco de Dados Alfandegários (海关数据库): Registros de importação/exportação\n\n          Informações-Chave Disponíveis:\n       1. Detalhes de Fabricação:\n          • Data de produção\n          • Localização da fábrica\n          • Especificações originais\n          • Certificação de conformidade\n\n          2. Histórico de Registro:\n          • Data do primeiro registro\n          • Transferências de propriedade\n          • Histórico geográfico\n          • Mudanças de tipo de uso\n\n          3. Registros de Serviço:\n          • Histórico de manutenção\n          • Conformidade de recall\n          • Reparos importantes\n          • Substituições de peças\n\n          4. Informações de Seguro:\n          • Relatórios de acidentes\n          • Sinistros de danos\n          • Relatórios de roubo\n          • Status do seguro\n\n          Limitações dos Relatórios de Histórico de Veículos Chineses:\n       • Restrições de privacidade de dados\n       • Variações de banco de dados regionais\n       • Registros limitados pré-2010\n       • Históricos de serviço incompletos",
+      "title5": "Diferenças Entre Padrões VIN Chineses e Internacionais",
+      "content5": "O padrão GB/T 16737-1997 da China introduz elementos únicos enquanto mantém compatibilidade com padrões internacionais ISO 3779.\n\n          Principais Diferenças nos Padrões VIN Chineses:\n\n          1. Identificação do Fabricante:\n          • Padrão chinês usa prefixo 'L'\n          • Subdivisões de fabricantes mais detalhadas\n          • Códigos especiais para joint ventures\n          • Códigos específicos para VEs\n\n          2. Codificação de Tipo de Veículo:\n          • Categorias adicionais para NEVs\n          • Classes modificadas de veículos de passageiros\n          • Códigos especiais para modelos de exportação\n          • Identificadores de variantes regionais\n\n          3. Cálculo de Dígito de Verificação:\n          • Fatores de peso modificados\n          • Métodos de validação adicionais\n          • Regras especiais para certos fabricantes\n          • Ajustes de conformidade de exportação\n\n          4. Formato de Número de Produção:\n          • Opções de número de série estendidas\n          • Variações de código de planta\n          • Sistemas de identificação de lote\n          • Serialização específica do mercado\n\n          Considerações de Compatibilidade:\n       • Integração de banco de dados internacional\n       • Requisitos de registro transfronteiriço\n       • Conformidade do sistema de recall global\n       • Alinhamento do sistema de pedidos de peças\n\n          Regras Especiais para:\n       • Veículos Elétricos\n       • Veículos de Célula de Combustível de Hidrogênio\n       • Veículos Híbridos\n       • Veículos Comerciais\n       • Veículos de Propósito Especial",
+      "title6": "Como Encontrar Seu Número VIN / Chassi",
+      "content6": "Encontrar o Número de Identificação do Veículo (VIN), frequentemente chamado de número do chassi, é o primeiro passo para decodificar o histórico do seu carro. O VIN é tipicamente localizado em vários lugares padronizados em um veículo para garantir que possa ser facilmente encontrado.\n\n          Localizações Comuns do VIN:\n       • Painel do Lado do Motorista: Olhe através do para-brisa no lado do motorista. O VIN frequentemente está em uma placa de metal afixada ao painel.\n       • Batente da Porta do Lado do Motorista: Abra a porta do motorista e procure por um adesivo no batente da porta ou na própria porta. Este adesivo também contém outras informações importantes como peso do veículo e pressão dos pneus.\n       • Compartimento do Motor: O VIN pode estar estampado no bloco do motor ou na antepara do compartimento do motor.\n       • Documentos de Registro e Seguro do Veículo: Seu VIN sempre estará impresso em seus papéis oficiais de registro e seguro do carro.\n\n          Encontrando o VIN em Veículos Chineses Populares:\n       • Veículos BYD (Atto, Seal, Dolphin): Base do para-brisa do lado do passageiro, sob o tapete do assento dianteiro do passageiro\n       • Great Wall Motors (Haval, Ora, Tank): Painel do lado do motorista, adesivo do batente da porta\n       • Veículos Geely (Coolray, Atlas): Placa do painel, antepara do compartimento do motor\n       • Veículos Changan (CS75, UNI-T): Adesivo do batente da porta, estampa do compartimento do motor\n       • Veículos SAIC/MG: Placa VIN do painel, documentos de registro\n       • Veículos Chery (Tiggo, Arrizo): Canto do para-brisa, batente da porta\n       • Veículos Jetour (X70, X90): Placa do painel, compartimento do motor",
+      "title7": "Perguntas Frequentes Sobre Decodificação VIN Chinesa",
+      "content7": "Aqui estão as perguntas mais comumente feitas sobre decodificação VIN de veículos chineses:\n\n          P: Como uso um decodificador VIN BYD?\n          R: Insira seu VIN BYD de 17 caracteres em nossa ferramenta decodificadora gratuita. VINs BYD começando com LGX ou LRV revelarão detalhes de fabricação, especificações do modelo e histórico do veículo para todos os modelos BYD incluindo Atto, Seal, Han, Dolphin, Tang e Song.\n\n          P: O que é um decodificador VIN Geely?\n          R: Um decodificador VIN Geely lê VINs começando com L6T ou L6D para identificar veículos Geely incluindo modelos Coolray, Atlas, Zeekr e Lynk & Co. Também cobre marcas de propriedade da Geely como Volvo e Polestar fabricadas na China.\n\n          P: Como funciona o decodificador VIN Great Wall?\n          R: O decodificador VIN Great Wall Motors processa VINs começando com LZW ou LZP para decodificar veículos Haval, Ora, Tank, Wey e Poer. Fornece histórico completo e especificações para todos os modelos Great Wall Motor.\n\n          P: Posso decodificar números VIN Changan?\n          R: Sim, o decodificador VIN Changan lida com VINs começando com LS5 ou LSD para todos os veículos Changan incluindo CS75, CS95, UNI-T e veículos comerciais. Insira seu VIN Changan para decodificação instantânea.\n\n          P: E o decodificador VIN Chery?\n          R: O decodificador VIN Chery lê VINs começando com LFM ou LRB para identificar veículos de passageiros Tiggo, Arrizo e outros Chery. Obtenha histórico completo do veículo e especificações.\n\n          P: Como verifico um VIN SAIC Motor?\n          R: O decodificador VIN SAIC processa VINs começando com LSJ ou LJU para MG, Roewe, Maxus e outras marcas SAIC. Perfeito para verificar veículos MG populares mundialmente.\n\n          P: Existe um decodificador VIN Jetour?\n          R: Sim, o decodificador VIN Jetour lida com VINs começando com LRJ para modelos X70, X90, Dashing e outros SUVs Jetour populares nos EAU, Oriente Médio e mercados internacionais.\n\n          P: Quais carros chineses são suportados?\n          R: Nosso decodificador suporta todas as principais marcas chinesas: BYD, Great Wall Motors, Geely, Changan, Chery, SAIC Motor, Dongfeng, BAIC, FAW Group, Jetour e veículos Volvo fabricados na China.",
+      "title8": "Como Usar Nosso Serviço Gratuito de Verificação VIN",
+      "content8": "Nosso serviço gratuito de verificação VIN chinesa fornece identificação instantânea de veículos e informações básicas. Aqui está um guia completo passo a passo para usar nossa plataforma:\n\n          Começando:\n       • Visite a página inicial e localize o campo de entrada VIN\n       • Insira seu número VIN completo de 17 caracteres\n       • Clique em 'Verificar Seu VIN Agora' para resultados instantâneos\n       • Visualize o relatório básico gratuito com informações essenciais\n\n          O que Você Obtém com Verificação VIN Gratuita:\n       1. Identificação do Veículo:\n          • Verificação de marca e modelo\n          • Ano e local de produção\n          • Especificações do motor\n          • Classificação básica do veículo\n\n          2. Informações do Fabricante:\n          • Nome oficial do fabricante\n          • Localização da instalação de produção\n          • Detalhes da linha de montagem\n          • Designação de mercado de exportação\n\n          3. Especificações Técnicas:\n          • Tipo e deslocamento do motor\n          • Informações da transmissão\n          • Tipo de combustível (gasolina, elétrico, híbrido)\n          • Categoria e classe do veículo\n\n          Atualizando para Relatórios Premium:\n       • Clique em 'Ver Relatório Completo' para histórico abrangente\n       • Escolha entre múltiplos planos de preços\n       • Obtenha histórico detalhado de acidentes\n       • Acesse registros de transferência de propriedade\n       • Visualize informações de manutenção e recall\n\n          Formatos VIN Suportados:\n       • VINs padrão de 17 caracteres\n       • Números VIN domésticos chineses\n       • Variações VIN de mercado de exportação\n       • Códigos de fabricantes joint venture\n\n          Dicas para Melhores Resultados:\n       • Certifique-se de que o VIN esteja inserido corretamente\n       • Verifique erros comuns de caracteres (0 vs O, 1 vs I)\n       • Use o recurso de relatório de amostra para entender os dados\n       • Contate o suporte se o VIN não for reconhecido",
+      "title9": "Entendendo Seu Relatório de Histórico do Veículo",
+      "content9": "Relatórios de histórico de veículos chineses contêm informações abrangentes sobre o passado de um veículo. Entender como interpretar esses dados é crucial para tomar decisões de compra informadas.\n\n          Seções do Relatório Explicadas:\n\n          1. Seção de Identificação do Veículo:\n          • Decomposição e verificação do VIN\n          • Detalhes de fabricação e localização\n          • Especificações e recursos originais\n          • Ano do modelo e sequência de produção\n\n          2. Histórico de Propriedade:\n          • Número de proprietários anteriores\n          • Datas de transferência de registro\n          • Histórico geográfico do veículo\n          • Mudanças de classificação de uso\n\n          3. Registros de Acidentes e Danos:\n          • Histórico de sinistros de seguro\n          • Classificações de gravidade de acidentes\n          • Estimativas de custo de reparo\n          • Indicadores de dano estrutural\n\n          4. Registros de Serviço e Manutenção:\n          • Conclusão de manutenção programada\n          • Históricos de reparos importantes\n          • Registros de reivindicações de garantia\n          • Informações de substituição de peças\n\n          5. Status Legal e Administrativo:\n          • Informações de penhor e empréstimo\n          • Registros de roubo e recuperação\n          • Restrições legais ou retenções\n          • Documentação de importação/exportação\n\n          Sinais de Alerta a Observar:\n       • Múltiplos proprietários anteriores em períodos curtos\n       • Dano estrutural ou histórico de enchente\n       • Leituras inconsistentes de hodômetro\n       • Obrigações financeiras pendentes\n       • Sinistros de acidentes frequentes\n\n          Indicadores Positivos:\n       • Proprietário único com registros de manutenção\n       • Histórico de acidentes limpo\n       • Documentação de serviço consistente\n       • Título legal claro\n       • Conformidade de garantia do fabricante\n\n          Como Verificar Informações do Relatório:\n       • Verificação cruzada do VIN com veículo físico\n       • Inspecionar veículo para danos não divulgados\n       • Solicitar documentação adicional do vendedor\n       • Considerar inspeção veicular profissional\n       • Contatar provedores de serviço anteriores se necessário",
+      "title10": "Guia Completo para Decodificação VIN de Veículos Elétricos Chineses",
+      "content10": "Veículos elétricos de fabricantes chineses usam sistemas de codificação VIN especializados que revelam informações adicionais sobre tecnologia de bateria, especificações do motor e capacidades de carregamento.\n\n          Características VIN de Veículos Elétricos:\n\n          Códigos Especiais de Fabricantes de VE:\n       • BYD Elétrico: LGX (Bateria Blade), LRV (Bateria LFP)\n       • Veículos NIO: LJV (Troca de bateria), LHV (Bateria padrão)\n       • XPeng Motors: LPE (Longo alcance), LPS (Alcance padrão)\n       • Li Auto: LLD (Alcance estendido), LLE (Elétrico puro)\n       • Tesla China: LRT (Model 3), LRW (Model Y)\n\n          Identificação de Tecnologia de Bateria:\n       • Carácter 6-7: Tipo e capacidade da bateria\n       • LFP: Fosfato de Ferro Lítio (mais seguro, vida mais longa)\n       • NCM: Níquel Cobalto Manganês (maior densidade energética)\n       • LTO: Óxido de Titanato de Lítio (carregamento rápido)\n       • BYD Blade: Tecnologia de bateria patenteada da BYD\n\n          Informações do Sistema de Propulsão:\n       • Carácter 8: Configuração do motor\n       • S: Motor único (tração dianteira ou traseira)\n       • D: Motor duplo (tração integral)\n       • T: Motor triplo (alta performance)\n       • Q: Motor quádruplo (máxima performance)\n\n          Capacidades de Carregamento:\n       • Carácter 9: Tipo de sistema de carregamento\n       • A: Apenas AC (carregamento lento)\n       • B: AC + DC (carregamento rápido)\n       • C: Troca de bateria\n       • D: Carregamento wireless habilitado\n\n          Decodificação de Alcance e Performance:\n       1. Alcance da Bateria:\n          • Caracteres 12-13: Capacidade da bateria em kWh\n          • 30-60: Veículos compactos/urbanos\n          • 60-80: Sedãs de médio alcance\n          • 80-100: SUVs premium e veículos de luxo\n          • 100+: Veículos comerciais e de alta performance\n\n          2. Especificações do Motor:\n          • Caracteres 14-15: Potência do motor em kW\n          • Motores de tração dianteira: 50-150kW\n          • Motores de tração traseira: 100-300kW\n          • Sistemas de motor duplo: 200-500kW\n\n          Considerações Especiais para VEs:\n       • Códigos de versão de software\n       • Identificadores de configuração de hardware\n       • Compatibilidade de estação de carregamento\n       • Capacidades de atualização wireless\n       • Recursos de direção autônoma\n\n          Verificação de Autenticidade de VE:\n       1. Certificação CCC (Certificação Compulsória Chinesa)\n       2. Listagem no Catálogo de Veículos de Nova Energia\n       3. Verificação de subsídio governamental\n       4. Conformidade com padrões de segurança de bateria",
+      "title11": "Guia de API Empresarial: Integração de Decodificação VIN Chinesa",
+      "content11": "Nossa API empresarial fornece a desenvolvedores e empresas acesso programático a dados abrangentes de veículos chineses para integração em sistemas existentes.\n\n          Serviços de API Disponíveis:\n\n          1. API de Decodificação VIN:\n          • Decodificação VIN instantânea em tempo real\n          • Especificações abrangentes do fabricante\n          • Detalhes técnicos do veículo\n          • Informações da planta de fabricação\n          • Códigos de equipamentos e opções\n\n          2. API de Histórico do Veículo:\n          • Registros de acidentes verificados\n          • Histórico de propriedade na China continental\n          • Status de título e detalhes de registro\n          • Documentação de importação/exportação\n          • Registros de roubo de autoridades chinesas\n          • Histórico de sinistros de seguro\n\n          3. API de Registros de Manutenção:\n          • Registros de centros de serviço chineses\n          • Documentação de reparo autorizada\n          • Histórico de substituição de peças OEM\n          • Status de recalls de fábrica\n          • Relatórios de quilometragem verificados\n\n          Capacidades de Integração:\n\n          Autenticação e Segurança:\n       • Autenticação de chave API com tokens rotativos\n       • Criptografia HTTPS para toda transmissão de dados\n       • Limites de taxa configuráveis por nível de assinatura\n       • Log de auditoria completo para conformidade\n       • Endereços IP na lista branca para segurança adicional\n\n          Formatos de Dados e Respostas:\n       • Respostas JSON para fácil integração\n       • Respostas XML disponíveis sob solicitação\n       • Compressão de dados para transferência eficiente\n       • Suporte multilíngue (inglês, chinês, espanhol, português)\n       • Dados estruturados com esquemas definidos\n\n          Casos de Uso Empresarial:\n\n          1. Concessionárias de Automóveis:\n          • Verificação automática de inventário\n          • Avaliação de veículos usados\n          • Processamento de trocas\n          • Documentação de conformidade\n\n          2. Companhias de Seguro:\n          • Avaliação de risco de apólice\n          • Processamento de sinistros\n          • Detecção de fraude\n          • Cálculos de prêmio\n\n          3. Plataformas de E-commerce:\n          • Listagens automatizadas de veículos\n          • Verificação de vendedor\n          • Relatórios de comprador\n          • Suporte à decisão de compra\n\n          4. Gerentes de Frota:\n          • Rastreamento de ativos\n          • Agendamento de manutenção\n          • Análise de utilização\n          • Planejamento de substituição\n\n          Implementação Técnica:\n\n          Solicitação de Amostra (cURL):\n```\ncurl -X GET \\\n  'https://api.chinavehiclehistory.com/v1/decode' \\\n  -H 'Authorization: Bearer YOUR_API_KEY' \\\n  -H 'Content-Type: application/json' \\\n  -d '{\n    \"vin\": \"LGX7A28E8MA123456\",\n    \"include_history\": true,\n    \"language\": \"pt\"\n  }'\n```\n\n          Resposta de Exemplo:\n```json\n{\n  \"success\": true,\n  \"vehicle\": {\n    \"vin\": \"LGX7A28E8MA123456\",\n    \"manufacturer\": \"BYD\",\n    \"model\": \"Tang EV\",\n    \"year\": 2023,\n    \"battery_type\": \"LFP Blade Battery\",\n    \"range_km\": 635\n  },\n  \"history\": {\n    \"accidents\": 0,\n    \"owners\": 1,\n    \"service_records\": 3\n  }\n}\n```\n\n          Planos e Preços da API:\n       • Plano Básico: $15/relatório (até 100 solicitações/mês)\n       • Plano Profissional: $12/relatório (100-500 solicitações/mês)\n       • Plano Empresarial: $10/relatório (1000+ solicitações/mês)\n       • Soluções personalizadas disponíveis para volumes altos",
+      "title12": "Planos de Preços e Guia de Comparação de Serviços",
+      "content12": "Escolha o plano correto para suas necessidades de verificação de veículos chineses. Nossas opções de preços flexíveis atendem usuários individuais, empresas e clientes corporativos.\n\n          Comparação de Planos de Preços:\n\n          Plano Básico - $9.99\n          Perfeito para compradores individuais e uso ocasional:\n       • Decodificação VIN básica\n       • Especificações do fabricante\n       • Ano do modelo e detalhes de produção\n       • Informações básicas de motor e transmissão\n       • Suporte por email\n       • 1 relatório incluído\n       • Dados históricos limitados\n\n          Plano Padrão - $19.99 (Mais Popular)\n          Ideal para pequenas concessionárias e compradores sérios:\n       • Tudo do plano básico MAIS:\n       • Histórico completo de acidentes\n       • Registros de transferência de propriedade\n       • Informações básicas de manutenção\n       • Status de recalls do fabricante\n       • Verificação de status de roubo\n       • Suporte telefônico\n       • 3 relatórios incluídos\n       • Acesso ao banco de dados de seguros\n\n          Plano Premium - $39.99\n          Projetado para concessionárias e empresas:\n       • Tudo do plano padrão MAIS:\n       • Registros detalhados de manutenção\n       • Histórico completo de sinistros de seguro\n       • Documentação de importação/exportação\n       • Informações de penhor e financiamento\n       • Verificação de hodômetro\n       • Suporte prioritário 24/7\n       • 10 relatórios incluídos\n       • Acesso a registros governamentais\n\n          Plano Empresarial - Preços Personalizados\n          Para operações de alto volume e integradores:\n       • Todos os dados disponíveis\n       • Acesso completo à API\n       • Limites de taxa personalizados\n       • Integração de sistema personalizada\n       • Gerente de conta dedicado\n       • Suporte técnico especializado\n       • Relatórios ilimitados\n       • SLA de tempo de atividade garantido\n\n          Serviços Adicionais:\n\n          Verificação de Veículos Especializados:\n       • Verificação VIN de veículos elétricos: $5 adicionais\n       • Verificação de veículos comerciais: $7 adicionais\n       • Verificação de veículos de luxo/exóticos: $10 adicionais\n       • Verificação de motocicletas: $3 adicionais\n\n          Serviços de Dados Aprimorados:\n       • Imagens de configuração do veículo: $2 por imagem\n       • Relatórios de inspeção profissional: $25-50\n       • Avaliação de valor de mercado: $15\n       • Análise de custo de propriedade: $20\n\n          Opções de Cobrança:\n       • Pagamento único por relatório\n       • Assinaturas mensais (10% de desconto)\n       • Assinaturas anuais (20% de desconto)\n       • Créditos pré-pagos (15% de desconto em $500+)\n       • Cobrança empresarial mensal\n\n          Garantias e Suporte:\n       • Garantia de precisão de dados de 99.9%\n       • Política de reembolso total dentro de 7 dias\n       • Suporte técnico 24/7 para planos Premium+\n       • Atualizações gratuitas de relatório por 30 dias\n       • Acesso a especialistas da indústria\n\n          Descontos Especiais:\n       • Desconto de 15% para novos usuários (código: NOVO15)\n       • Desconto de 25% para estudantes com ID válido\n       • Desconto de 30% para organizações sem fins lucrativos\n       • Preços por volume para concessionárias (50+ relatórios/mês)\n       • Descontos de parceria para parceiros da indústria\n\n          Como Escolher o Plano Correto:\n       1. Avalie seu volume de uso mensal\n       2. Determine que nível de detalhe você precisa\n       3. Considere se você precisa de acesso à API\n       4. Calcule o custo por relatório para cada plano\n       5. Pense em necessidades futuras de escalonamento\n\n          Comece com nosso plano básico e atualize quando necessário. Todos os planos incluem acesso completo ao nosso banco de dados de fabricantes chineses e suporte para VINs BYD, Great Wall, Geely, Changan, Chery, SAIC e mais."
+    }
+  },
+  "footerEnhanced": {
+    "quickLinksHeading": "Links Rápidos",
+    "popularBrandsHeading": "Marcas Populares",
+    "links": {
+      "api": "API",
+      "byd": "BYD",
+      "geely": "Geely",
+      "greatWall": "Great Wall",
+      "changan": "Changan",
+      "jetour": "Jetour",
+      "chery": "Chery",
+      "saicMotor": "SAIC Motor",
+      "dongfeng": "Dongfeng"
+    }
+  },
+  "homeEnhanced": {
+    "HSection6": {
+      "heading": "Marcas Populares de Carros Chineses",
+      "subheading": "Decodifique números VIN para todos os principais fabricantes de veículos chineses. Clique em qualquer marca para obter informações detalhadas do decodificador VIN.",
+      "manufacturers": {
+        "byd": {
+          "name": "BYD",
+          "description": "BYD Atto, Seal, Han, Dolphin, Tang & Song"
+        },
+        "geely": {
+          "name": "Geely",
+          "description": "Geely Coolray, Atlas, Zeekr & Lynk & Co"
+        },
+        "greatWallMotors": {
+          "name": "Great Wall Motors",
+          "description": "Haval, Ora, Tank, Wey & Poer"
+        },
+        "changan": {
+          "name": "Changan",
+          "description": "CS75, CS95, UNI-T e mais"
+        },
+        "jetour": {
+          "name": "Jetour",
+          "description": "X70, X90, Dashing"
+        },
+        "chery": {
+          "name": "Chery",
+          "description": "Séries Tiggo & Arrizo"
+        },
+        "saicMotor": {
+          "name": "SAIC Motor",
+          "description": "MG, Roewe & Maxus"
+        },
+        "dongfeng": {
+          "name": "Dongfeng",
+          "description": "Veículos de passageiros e comerciais"
+        }
+      },
+      "decodeVinCTA": "Decodificar VIN →",
+      "viewAllButton": "Ver Todos os Fabricantes"
+    }
+  },
+  "NotFound": {
+    "title": "Página Não Encontrada",
+    "description": "Ops! A página que você procura não existe. Pode ter sido movida ou excluída. Não se preocupe, estamos aqui para ajudar!",
+    "helpfulLinks": "Links Úteis para Voltar ao Caminho",
+    "links": {
+      "home": "Página Inicial",
+      "homeDesc": "Voltar para nossa página inicial",
+      "manufacturers": "Todos os Fabricantes",
+      "manufacturersDesc": "Navegar decodificadores VIN para marcas chinesas",
+      "pricing": "Planos de Preços",
+      "pricingDesc": "Ver preços de relatórios de histórico",
+      "blog": "Guia do Decodificador VIN",
+      "blogDesc": "Aprenda sobre decodificação VIN chinesa"
+    },
+    "searchTitle": "Procurando uma Verificação VIN?",
+    "searchDescription": "Use nosso decodificador VIN gratuito para verificar qualquer veículo chinês",
+    "goToDecoder": "Ir para o Decodificador VIN",
+    "reportBug": "Encontrou um link quebrado? Por favor, reporte:",
+    "goBack": "Voltar para a Página Anterior"
+  }
+
+}

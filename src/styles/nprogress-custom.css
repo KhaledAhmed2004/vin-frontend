@@ -1,0 +1,14 @@
+/* styles/nprogress-custom.css */
+#nprogress .bar {
+    height: 4px;
+    background: #E64833 !important;
+  }
+  
+  #nprogress .peg {
+    box-shadow: 0 0 10px #E64833, 0 0 5px #E64833;
+  }
+  
+  #nprogress .spinner-icon {
+    border-top-color: #E64833;
+    border-left-color: #E64833;
+  }

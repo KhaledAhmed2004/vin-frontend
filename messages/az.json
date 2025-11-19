@@ -1,0 +1,927 @@
+{
+  "footer": {
+    "tagline": "Çin avtomobilləri üçün hərtərəfli hesabatınız.",
+    "network": "Bir hissəsi",
+    "network_name": "Qlobal VIN Şəbəkəsi",
+    "creator": "Yaradıb",
+    "creator_name": "GenAILabs",
+    "links": {
+      "about": "Haqqında",
+      "careers": "Karyera",
+      "history": "Tarix",
+      "services": "Xidmətlər",
+      "projects": "Layihələr",
+      "blog": "Bloq",
+      "home": "Ana səhifə",
+      "pricing": "Qiymətlər",
+      "manufacturer": "İstehsalçı"
+    }
+  },
+  "navbar": {
+    "home": "Ev",
+    "pricing": "Qiymətləndirmə",
+    "manufacturer": "İstehsalçı",
+    "business(api)": "Biznes (API)",
+    "localeDropdownLabel": "Dil seçin",
+    "partOfGlobalVinNetwork": "Qlobal VIN Şəbəkəsinin bir hissəsidir",
+    "login": "Daxil ol",
+    "dashboard": "İdarə paneli",
+    "blog": "Bloq"
+  },
+  "drawer": {
+    "home": "Ev",
+    "pricing": "Qiymətləndirmə",
+    "manufacturer": "İstehsalçı",
+    "business(api)": "Biznes (API)",
+    "service": "Xidmət",
+    "about": "Haqqında",
+    "login": "Daxil ol",
+    "dashboard": "İdarə paneli",
+    "blog": "Blog"
+  },
+  "login": {
+    "loginTitle": "Daxil ol",
+    "emailLabel": "E-poçt",
+    "passwordLabel": "parol",
+    "loginButton": "Daxil ol",
+    "noAccount": "Hesabınız yoxdur?",
+    "createAccountLink": "Bir yaradın"
+  },
+  "home": {
+    "HomeRoot": {
+      "pageTitle": "Azərbaycanda Çin Avtomobilləri VIN Yoxlama | BYD Geely Great Wall Pulsuz Dekoder",
+      "pageDescription": "Azərbaycanda çin avtomobilləri üçün pulsuz VIN yoxlama. BYD, Geely, Great Wall, Changan idxal avtomobilləri. Bakıda, Gəncədə və Azərbaycanda idxal edilmiş çin avtomobillərinin tam tarixi, spesifikasiyaları və idxal hesabatları.",
+      "pageKeywords": "çin avtomobilləri azərbaycan, BYD azərbaycan VIN yoxlama, geely azərbaycan yoxlanış, Great Wall azərbaycan VIN, çin avtomobilləri bakı, BYD gəncə VIN, changan azərbaycan yoxlama, çin avtomobilləri sumqayıt, idxal çin avtomobilləri azərbaycan, çindən avtomobil idxalı, VIN təsdiq çin, çin avtomobil tarixi pulsuz, çin markalar azərbaycan",
+      "structuredData": {
+        "name": "Çin VIN Yoxlama və Çin BYD VIN Dekoder",
+        "description": "BYD, Great Wall, Geely daxil olmaqla bütün avtomobillər üçün pulsuz Çin VIN yoxlama və Çin VIN dekoder. Çin avtomobil tarixi, VIN nömrə yoxlaması və tam avtomobil tarixi hesabatlarına dərhal giriş əldə edin."
+      }
+    },
+    "HSection1": {
+      "title": "Güvənlə sürün",
+      "subtitle": "Çin avtomobilinin tam tarixçəsinə Çin Verilənlər Bazası girişi əldə edin",
+      "feature1": "Qəzaların yoxlanılması",
+      "feature2": "Nəqliyyat vasitəsinin adı",
+      "feature3": "VIN kodunun açılması",
+      "trustedMessage": "Çin avtomobilinin yoxlanılması üçün dünyada minlərlə alıcı tərəfindən etibar edilmişdir",
+      "checkVin": "İndi VIN-inizi yoxlayın",
+      "viewSampleReport": "Nümunə Hesabata Baxın",
+      "partOfNetwork": "hissəsi",
+      "networkLink": "Qlobal VIN Şəbəkəsi",
+      "instantAccess": "Dərhal Giriş • Təhlükəsiz Ödəniş • 24/7 Dəstək",
+      "chinaDatabaseAccess": "Çin Verilənlər Bazasına Giriş",
+      "securePayment": "Təhlükəsiz Ödəniş",
+      "support": "24/7 Dəstək",
+      "trustedBy": "Çin avtomobilinin yoxlanması üçün dünyada minlərlə alıcı tərəfindən etibar edilir",
+      "comprehensiveReport": "Bütün əsas Çin istehsalçıları üçün hərtərəfli hesabatlar mövcuddur",
+      "comprehensiveReports": "Bütün əsas Çin istehsalçıları üçün hərtərəfli hesabatlar mövcuddur"
+    },
+    "HSection2": {
+      "historyTitle": "Avtomobilin tarixi haqqında daha çox məlumat əldə edin və bahalı gizli problemlərdən qaçın",
+      "exampleMessage": "Avtomobil tarixçəsi hesabatlarımızda hansı məlumatları təklif edə biləcəyimizə dair bu nümunəyə nəzər salın.",
+      "sampleReport": "Nümunə Hesabat"
+    },
+    "HSection3": {
+      "checkEveryCar": "Biz hər bir avtomobili hər hansı hesabata görə yoxlayırıq:",
+      "damageAccidents": "Zərər və ya qəzalar",
+      "maintenanceInspections": "Baxım Hesabatları",
+      "mileageManipulations": "Avtomobil Spesifikasiyaları",
+      "importInformation": "İdxal məlumatı",
+      "thefts": "Oğurluqlar",
+      "changeOfOwnership": "Mülkiyyətin dəyişdirilməsi",
+      "floodBurnReport": "Daşqın və ya yanıq hesabatları",
+      "taxiRentalUse": "Taksi və ya icarə avtomobilindən istifadə",
+      "openRecalls": "İstehsalçının açıq geri çağırışları"
+    },
+    "HSection4": {
+      "howWeHelp": "Ən yaxşı avtomobili tapmaqda sizə necə kömək edirik",
+      "description": "BYD, Great Wall Motors, Geely, Changan və SAIC kimi müxtəlif Çin avtomobil istehsalçılarının yeni və işlənmiş avtomobillərinin həyatından hadisələri toplayırıq."
+    },
+    "HSection5": {
+      "whatMakesUsSpecial": "Bizi xüsusi edən nədir:",
+      "largestDatabase": "Avtomobil tarixçələri üçün ən böyük beynəlxalq məlumat bazası",
+      "customerSatisfaction": "100% müştəri məmnuniyyətinə sadiqdir",
+      "transparentIndependentNeutral": "Şəffaf, müstəqil və neytral"
+    }
+  },
+  "HomePage": {
+    "seo": {
+      "title": "Çin VIN Dekoder və Yoxlama | Pulsuz Avtomobil Tarixi",
+      "description": "BYD, Geely, Great Wall, Changan üçün pulsuz Çin VIN dekoder. VIN nömrələrini dekod edin və Çin avtomobil tarixini dərhal yoxlayın. İndi hesabat alın.",
+      "ogTitle": "Çin VIN Dekoder və Yoxlama | Pulsuz Avtomobil Tarixi",
+      "ogDescription": "BYD, Geely, Great Wall, Changan üçün pulsuz Çin VIN dekoder. VIN nömrələrini dekod edin və Çin avtomobil tarixini dərhal yoxlayın. İndi hesabat alın."
+    }
+  },
+  "Pricing": {
+    "PricingHome": {
+      "pageTitle": "Avtomobil Tarixçəsi Hesabatı Qiymətləndirmə | ",
+      "pageDescription": "Avtomobil tarixçəsi hesabatı qiymət seçimlərimizi araşdırın. ",
+      "pageKeywords": "avtomobil tarixçəsi hesabatı qiymətləri, avtomobil vin çek xərcləri, vin çek qiymətləri, avtomobil tarixçəsi xərcləri, avtomobil tarixçəsi hesabatı, vin dekoder qiymətləri"
+    },
+    "PSection1": {
+      "pricingTitle": "Avtomobil Tarixçəsi Hesabatları üçün Qiymət Planları",
+      "pricingDescription": "Kor almayın. "
+    },
+    "PSection2": {
+      "pricingTitle": "Qiymət Planlarımız",
+      "basicReportTitle": "Əsas Hesabat",
+      "standardReportTitle": "Standart Hesabat",
+      "premiumReportTitle": "Premium Hesabat",
+      "vehicleSpecifications": "Nəqliyyat Vasitəsinin Spesifikasiyaları",
+      "proofCarExists": "Avtomobilin mövcudluğunun sübutu",
+      "emailInfo": "Hesabat e-poçt vasitəsilə göndərilir, e-poçtu ödənişə daxil etməyinizə əmin olun.",
+      "titleInformation": "Başlıq Məlumatı",
+      "allStandardFeatures": "Bütün Standart Hesabat xüsusiyyətləri",
+      "accidentReports": "Qəza Hesabatları",
+      "maintenanceRecords": "Çində baxım qeydləri",
+      "paymentSuccess": "Ödəniş Uğurlu",
+      "paymentError": "Bağışlayın. ",
+      "whatsappMessage": "salam! ",
+      "textOnWhatsapp": "WhatsApp-da yazın",
+      "bulkOrder": "Toplu və ya əl ilə sifariş",
+      "choosePlan": "Ehtiyaclarınıza cavab verən planı seçin və VIN nömrənizi daxil edərək işə başlayın. "
+    },
+    "SuccessModal": {
+      "title": "Ödəniş Uğurlu!",
+      "message": "Satın aldığınız üçün təşəkkür edirik! ",
+      "button": "Davam et"
+    }
+  },
+  "Manufactures": {
+    "MainManufacture": {
+      "metaTitle": "BYD Şassi Nömrəsinin Yeri, Çin VIN Dekoderi və Avtomobil Tarixi Hesabatları | ",
+      "metaDescription": "BYD şassi nömrələrinin yerlərini tapın, Geely və Chery VIN nömrələrini deşifrə edin və Çin avtomobil tarixçəsi hesabatlarına daxil olun. ",
+      "metaKeywords": "byd şassi nömrəsinin yeri, çin vin dekoderi, geely vin dekoderi, chery vin nömrəsi, çin vin kodu, vin nömrəsi çin, byd vin nömrəsi, changan vin, böyük divar vin dekoderi, çin avtomobil tarixi, çin avtomobil tarixi hesabatları, çin çin avtomobil tarixi ",
+      "hiddenKeywords": "elektrik avtomobilləri, byd, byd han, elektrik avtomobilləri, byd atto3, byd atto 3, byd qağayı, avtomobillər elektrikli avtomobil, byd nəqliyyat vasitələri, byd avtomobil, avtomobil byd, byd avtomobil markası, dyb avtomobil, byd auto şirkəti, byd auto co, byd "
+    },
+    "MSection1": {
+      "title": "BYD Şassi Nömrə Yeri və Çin VIN Dekoder Bələdçisi kimi Çin Avtomobilləri | ",
+      "description": "Çin VIN nömrələri və şassinin yoxlanılması üçün tam bələdçiniz. "
+    },
+    "MSection2": {
+      "title": "Çin VIN Kodu və Şassi Nömrələri kataloqu",
+      "description": "Ən əhatəli Çin VIN dekoder verilənlər bazasına daxil olun. ",
+      "BYD": {
+        "name": "BYD VIN və Şassi Nömrəsini Yoxlayın",
+        "description": "BYD şassi nömrələrini tapın və VIN kodlarını yoxlayın"
+      },
+      "Geely": {
+        "name": "Geely VIN dekoder",
+        "description": "Rəsmi Geely VIN nömrəsi axtarış vasitəsi"
+      },
+      "Chery": {
+        "name": "Chery VIN nömrəsinin yoxlanılması",
+        "description": "Chery VIN nömrələrini deşifrə edin və həqiqiliyini yoxlayın"
+      },
+      "GreatWall": {
+        "name": "Böyük Divar VIN dekoderi",
+        "description": "Great Wall Motors VIN nömrəsi axtarışı"
+      },
+      "Changan": {
+        "name": "Changan VIN Axtarış",
+        "description": "Changan VIN nömrələrini tapın və yoxlayın"
+      },
+      "SAICMotor": {
+        "name": "SAIC Motor VIN yoxlanışı",
+        "description": "SAIC avtomobil identifikasiyası axtarışı"
+      },
+      "Dongfeng": {
+        "name": "Dongfeng VIN dekoderi",
+        "description": "Dongfeng avtomobil nömrələrini deşifrə edin"
+      },
+      "BAIC": {
+        "name": "BAIC VIN Axtarış",
+        "description": "BAIC avtomobil nömrəsinin yoxlanılması"
+      },
+      "FAWGroup": {
+        "name": "FAW Qrup VIN yoxlanışı",
+        "description": "FAW avtomobil identifikasiyası axtarışı"
+      },
+      "Motorcycle": {
+        "name": "Çin Motosikletinin VIN Dekoderi",
+        "description": "Çin motosikletinin VIN nömrələrini deşifrə edin"
+      },
+      "Jetour": {
+        "name": "Jetour VIN Dekoder",
+        "description": "Jetour Çin VIN Tarixi Yoxlama"
+      },
+      "Volvo": {
+        "name": "Volvo VIN dekoderi",
+        "description": "Volvo VIN nömrələrini deşifrə edin"
+      }
+    },
+    "Utils": {
+      "Topbar": {
+        "title": "VIN dekoderi",
+        "placeholder": "VIN nömrənizi daxil edin",
+        "searchButton": "Axtar"
+      },
+      "EmailModal": {
+        "heading": "E-poçtunuzu əlavə edin",
+        "placeholder": "E-poçtunuzu daxil edin",
+        "errorRequired": "E-poçt tələb olunur",
+        "errorInvalid": "Etibarlı e-poçt ünvanı daxil edin",
+        "buttonText": "Əlavə et"
+      }
+    },
+    "Volvo": {
+      "topbarTitle": "Volvo",
+      "content": {
+        "paragraph1": "BYD VIN Dekoderimizi təqdim edirik! ",
+        "paragraph2": "Sizin BYD-nin Nəqliyyat Vasitəsinin İdentifikasiya Nömrəsi (VIN) onun xarakterini müəyyən edən fərqli seçimlər və xüsusiyyətlər də daxil olmaqla, onun konstruksiyası haqqında mühüm məlumatları əhatə edir. ",
+        "paragraph3": "BYD-nin dəqiq spesifikasiyalarını əks etdirən konfiqurasiya şəkillərini təqdim etməklə, bunu bir addım daha irəli aparırıq. ",
+        "paragraph4": "Məqsədiniz avtomobilinizin mükəmməl xüsusiyyətlərini tanışlarınıza nümayiş etdirmək və ya avtomobilin sadalanan variantlarının doğruluğunu təsdiqləmək olsun, bizim BYD VIN Dekoderimiz ən yaxşı vasitədir. ",
+        "paragraph5": "Sadəcə VIN kodunu daxil edin və dekoderimizə BYD avtomobilinizin xüsusiyyətlərini və konfiqurasiyalarını heç vaxt olmadığı kimi işıqlandırmağa icazə verin. "
+      }
+    },
+    "SaicMotor": {
+      "pageTitle": "Saic VIN Tarix Hesabatı alın | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Saic avtomobilləri üçün Çin VIN Yoxlanışımızı kəşf edin. ",
+      "pageKeywords": "Saic VIN tarixçəsi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN yoxlamaları, avtomobil tarixçəsi hesabatı, avtomobil tarixçəsi yoxlanışı, Saic vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Saic vin tarixçəsi",
+      "intro": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "benefits": "Sizin Saic Avtomobilinizin İdentifikasiya Nömrəsi (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz sizin Saicinizin vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "callToAction": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Saic-iniz haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "GreatWallMotors": {
+      "MetaTitle": "Great Wall VIN Tarix Hesabatını əldə edin | ",
+      "MetaDescription": "Pulsuz Çin VIN Dekoderimizi və Great Wall avtomobilləri üçün Çin VIN Check-imizi kəşf edin. ",
+      "MetaKeywords": "Great Wall VIN tarixi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN çekləri, avtomobil tarixçəsi hesabatı, avtomobil tarixçəsi yoxlanışı, Great Wall vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Great Wall vin tarixçəsi",
+      "Introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "DetailedBenefits": "Böyük Divarınızın Avtomobil İdentifikasiya Nömrəsi (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "AssuranceTransparency": "Biz Böyük Divarınızın vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "CallToAction": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Böyük Divarınız haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "Geely": {
+      "pageTitle": "Geely VIN Tarix Hesabatını əldə edin | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Geely avtomobilləri üçün Çin VIN Yoxlanışımızı kəşf edin. ",
+      "pageKeywords": "Geely VIN, Geely VIN Dekoderi Geely VIN tarixçəsi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN çekləri, avtomobil tarixçəsi hesabatı, avtomobil tarixçəsi yoxlanışı, Geely vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Geely vin tarixçəsi",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "benefits": "Sizin Geely-nin Avtomobil İdentifikasiya Nömrəniz (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz Geely-nin vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "cta": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Geely-niz haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "FawGroup": {
+      "pageTitle": "Faw VIN Tarix Hesabatı alın | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Faw avtomobilləri üçün Çin VIN Yoxlanışımızı kəşf edin. ",
+      "pageKeywords": "Faw VIN tarixçəsi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN yoxlamaları, avtomobil tarixçəsi hesabatı, avtomobil tarixçəsi yoxlanışı, Faw vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Faw vin tarixçəsi",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "benefits": "Sizin Faw's Vehicle Identification Number (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz sizin Faw-un vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "cta": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Faw haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "DongFengMotor": {
+      "pageTitle": "Dongfeng VIN Tarix Hesabatını əldə edin | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Dongfeng avtomobilləri üçün Çin VIN Yoxlanışını kəşf edin. ",
+      "pageKeywords": "Dongfeng VIN tarixi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN çekləri, avtomobil tarixçəsi hesabatı, nəqliyyat vasitələrinin tarixçəsi yoxlanışı, Dongfeng vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Dongfeng vin tarixçəsi",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "benefits": "Sizin Dongfeng-in Avtomobilin İdentifikasiya Nömrəsi (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz sizin Dongfeng-in vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "cta": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Dongfenginiz haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "Chery": {
+      "pageTitle": "Chery VIN Tarix Hesabatı alın | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Chery avtomobilləri üçün Çin VIN Çekini kəşf edin. ",
+      "pageKeywords": "Chery VIN tarixçəsi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN çekləri, avtomobil tarixçəsi hesabatı, avtomobil tarixçəsi yoxlanışı, Chery vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Chery vin tarixçəsi",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "detailedBenefits": "Chery Avtomobilinizin İdentifikasiya Nömrəsi (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz Chery-nin vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "callToAction": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Chery-niz haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "Changan": {
+      "pageTitle": "Changan VIN Tarix Hesabatını əldə edin | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Changan avtomobilləri üçün Çin VIN Çekini kəşf edin. ",
+      "pageKeywords": "Changan VIN tarixi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN çekləri, avtomobil tarixçəsi hesabatı, nəqliyyat vasitələrinin tarixçəsi yoxlanışı, Changan vin yoxlanışı, avtomobil tarixçəsi, Changan vin tarixçəsi",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "detailedBenefits": "Changan'ın Avtomobil İdentifikasiya Nömrəsi (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz sizin Changanınızın vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN çekləri və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "callToAction": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Changanınız haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "Baic": {
+      "pageTitle": "Baic VIN Tarix Hesabatı alın | ",
+      "pageDescription": "Pulsuz Çin VIN Dekoderimizi və Baic avtomobilləri üçün Çin VIN Yoxlanışımızı kəşf edin. ",
+      "pageKeywords": "Baic VIN tarixi hesabatı, Çin VIN dekoderi, Çin VIN yoxlanışı, VIN çekləri, avtomobil tarixçəsi hesabatı, avtomobil tarixçəsi yoxlanışı, Baic vin yoxlanışı, avtomobil tarixçəsi yoxlanışı, Baic vin tarixçəsi",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və Çin VIN Çekimizi kəşf edin! ",
+      "detailedBenefits": "Sizin Baic-in Avtomobil İdentifikasiya Nömrəsi (VIN) onun tikintisi və tarixi haqqında əsas məlumatları ehtiva edir. ",
+      "assurance": "Biz sizin Baicinizin vəziyyəti və həqiqiliyi ilə bağlı şəffaflıq və əminlik təmin edən VIN yoxlamaları və tarix hesabatlarında ixtisaslaşmışıq. ",
+      "callToAction": "Hərtərəfli avtomobil tarixçəsi yoxlamalarını və Baic-iniz haqqında ətraflı hesabatları açmaq üçün VIN kodunu indi daxil edin. "
+    },
+    "BYD": {
+      "pageTitle": "BYD VIN Dekoder | ",
+      "pageDescription": "Rəsmi BYD VIN Dekoderi və Çin VIN Yoxlama aləti. ",
+      "pageKeywords": "byd vin dekoder,Çin vin yoxlaması,Çin vin dekoder,byd şassi nömrəsini yoxlayın,byd vin yoxlayın,Çin avtomobilinin yoxlanılması,Vin check pulsuz çin,byd vin,Çin vin nömrəsi,Çin vin dekoder",
+      "features": {
+        "chassisVerification": "Tam BYD şassi nömrəsinin yoxlanılması",
+        "historyReports": "Hərtərəfli avtomobil tarixi hesabatları",
+        "equipmentSpecifications": "Orijinal avadanlıq spesifikasiyası",
+        "manufacturingDetails": "İstehsal detalları və seçimləri"
+      },
+      "callToAction": "İndi pulsuz Çin VIN yoxlamasına başlayın. "
+    },
+    "Jetour": {
+      "pageTitle": "Jetour VIN Tarix Hesabatını Alın | Pulsuz Avtomobil Hesabatı və Sahiblik Yoxlanışı",
+      "pageDescription": "Pulsuz Çin VIN Dekoderi və Jetour VIN Tarix Hesabatımızı kəşf edin. Dəqiq Çin VIN yoxlamaları, avtomobil xüsusiyyətləri, tarix məlumatları, qeydiyyat məlumatları, qəza qeydləri, geri çağırma məlumatları, texniki xidmət qeydləri və daha çoxunu əldə edin.",
+      "pageKeywords": "Jetour VIN tarix hesabatı, Çin VIN dekoderi, Çin VIN yoxlama, Jetour avtomobil xüsusiyyətləri, avtomobil sahiblik yoxlama, qəza tarixi, VIN yoxlama, Jetour avtomobil hesabatı, yürüş yoxlama, oğurluq yoxlama, Jetour geri çağırma yoxlama, VIN dekoder online, istifadə olunmuş Jetour avtomobil yoxlama, Jetour texniki xidmət qeydləri",
+      "introduction": "Pulsuz Çin VIN Dekoderimizi və VIN Yoxlama xidmətimizi kəşf edin! Jetour sahibisinizsə və ya alıcı olaraq avtomobil tarixini yoxlamaq istəyirsinizsə, xidmətimiz sizə tam avtomobil tarixi, sahiblik qeydləri, qəza məlumatları və texniki xüsusiyyətlər təqdim edir.",
+      "detailedBenefits": "Jetour'unuzun VIN kodu istehsal yeri, model ili, təhlükəsizlik xüsusiyyətləri, mühərrik ölçüsü, qəza tarixi və texniki xidmət məlumatları kimi vacib detalları açıqlayır. Bu məlumatlar vasitəsilə avtomobilinizin vəziyyətini dəqiqliklə yoxlaya bilərsiniz.",
+      "assurance": "Biz Jetour avtomobilləri üçün etibarlı VIN yoxlamaları və tarix hesabatları təqdim edirik ki, keçmişdəki zədələr, yürüş dəyişiklikləri və qeydiyyat məlumatları barədə məlumat əldə edəsiniz.",
+      "callToAction": "Jetour VIN kodunuzu daxil edərək avtomobil tarixini, texniki detalları, sahiblik qeydlərini və qəza yoxlamalarını indi əldə edin və etibarlı şəkildə avtomobilinizi yoxlayın."
+    }
+  },
+  "Dashboard": {
+    "DBSection1": {
+      "welcomeMessage": "Xoş gəldiniz, ",
+      "enterVinPrompt": "VIN nömrənizi daxil edin",
+      "inputPlaceholder": "VIN nömrənizi daxil edin",
+      "addButton": "Əlavə et",
+      "loadingButton": "Yüklənir..."
+    },
+    "DBSection2": {
+      "title": "Daha əvvəl yaradılan hesabatlar",
+      "description": "Əvvəllər yaradılmış hesabatlarınızı burada araşdırın. ",
+      "reportId": "Hesabat ID",
+      "carMakeDate": "Avtomobilin istehsal tarixi",
+      "vinNumber": "VIN nömrəsi",
+      "carModel": "Avtomobil Modeli",
+      "reportStatus": "Statusu Hesabat",
+      "Pending": "Gözlənir",
+      "Almost Completed": "Demək olar ki, tamamlandı",
+      "Completed": "Tamamlandı",
+      "viewFullReport": "Tam Hesabata Baxın"
+    }
+  },
+  "Report": {
+    "RDSection1": {
+      "reportDate": "Hesabat Tarixi:",
+      "carModel": "Avtomobil Modeli:",
+      "vinNumber": "Vin Nömrəsi:",
+      "status": "Vəziyyət:",
+      "statusValues": {
+        "Pending": "Gözləyir",
+        "Almost Completed": "Yaxın tamamlanıb",
+        "Completed": "Tamamlanıb"
+      }
+    },
+    "RDSection2": {
+      "carDetailsTitle": "Avtomobil Məlumatları",
+      "make": "Marka:",
+      "model": "Model:",
+      "year": "İl:",
+      "color": "Rəng:"
+    },
+    "RDSection3": {
+      "carSpecificationsTitle": "Avtomobil Xüsusiyyətləri",
+      "engine": "Mühərrik:",
+      "transmission": "Ötürücü:",
+      "fuelType": "Yanacaq Növü:",
+      "mileage": "Yol:",
+      "bodyStyle": "Bədən Stili:"
+    },
+    "RDSection4": {
+      "carHistoryAndAccidents": "Avtomobil Tarixi və Qəzalar",
+      "rearEndCollision": "Arxa zərbə",
+      "sideImpact": "Yan təsir",
+      "frontEndCollision": "Ön zərbə",
+      "rollover": "Dönmə",
+      "hitParkedCar": "Park edilmiş avtomobilə çırpılma",
+      "animalCollision": "Heyvanla toqquşma",
+      "pedestrianImpact": "Piyada təsiri",
+      "multipleVehicleCollision": "Çoxsaylı avtomobil toqquşması",
+      "sideswipe": "Yan zərbə",
+      "occurred": "Baş verib",
+      "didNotOccur": "Baş verməyib",
+      "dateNotAvailable": "Tarix mövcud deyil"
+    },
+    "RDSection5": {
+      "title": "Baxım Hesabatları",
+      "dateNotAvailable": "Tarix mövcud deyil",
+      "performed": "Yerinə yetirilib",
+      "notPerformed": "Yerinə yetirilməyib"
+    }
+  },
+  "BusinessApi": {
+    "apiHeader": {
+      "badgeText": "Nəqliyyat vasitələri API",
+      "headingLine1": "Çinli avtomobil vin dekoder",
+      "headingLine2": "Və tarix hesabatı APIS",
+      "subheading1": "Bütün model illəri və variantları üçün hərtərəfli nəqliyyat vasitəsi məlumatı",
+      "subheading2": "BYD, GEELEY, Chery və daha çox da daxil olmaqla əsas Çin istehsalçıları",
+      "callUsButton": "Bizə zəng etmək",
+      "emailSupportButton": "E-poçt dəstəyi"
+    },
+    "vehicleHeader": {
+      "badge": "Vücudlu",
+      "heading": "Ağıllı vasitə apisi",
+      "description": "İnkişaf etdiricilər və platformalar üçün inkişaf etmiş API dəstimizlə hərtərəfli nəqliyyat vasitəsi məlumatlarının anlayışlarını açın",
+      "features": [
+        "Birdən çox məlumat nöqtəsi boyunca real vaxt yeniləmələri",
+        "Bütün nəqliyyat vasitələrinin aspektlərini əhatə edən hərtərəfli məlumatlar",
+        "Sağlam identifikasiya təbəqələri ilə təhlükəsiz giriş",
+        "Yüksək performans və genişlənə bilən API infrastrukturu"
+      ]
+    },
+    "vehicleApiService": {
+      "VINDecoderAPI": {
+        "title": "Vin dekoder api",
+        "features": [
+          "Kodlar və bədən növü daxil olmaqla tam istehsalçı xüsusiyyətləri",
+          "Ətraflı nəqliyyat vasitələrinin xüsusiyyətləri və seçimlər rəsmi məlumatlarına əsaslanaraq",
+          "Yer və istehsal dəstəsi də daxil olmaqla istehsal zavodu məlumatları",
+          "Mühərrik və Drivetrain daxil olmaqla Çin modelləri üçün texniki xüsusiyyətlər"
+        ]
+      },
+      "VehicleHistoryAPI": {
+        "title": "Nəqliyyat Tarixi API",
+        "features": [
+          "Çin verilənlər bazasından və polis mənbələrindən təsdiqlənmiş qəza qeydləri",
+          "Əvvəlki köçürmələr daxil olmaqla materik çində sahiblik tarixi",
+          "Başlıq Vəziyyəti və Qeydiyyat Məlumatları Regional Doğrulama ilə",
+          "Gömrük və sərhəd qeydləri daxil olmaqla idxal / ixrac sənədləri",
+          "Çin səlahiyyətlilərindən iş arayışları ilə oğurluq qeydləri",
+          "Sığorta ziyan, cəmi və yaşayış məntəqələri üçün tarix tələb edir"
+        ]
+      },
+      "MaintenanceRecordsAPI": {
+        "title": "Baxım qeydləri api",
+        "features": [
+          "Çin Xidmət Mərkəzi Zaman işarələri və iş sifarişləri ilə qeydlər",
+          "OEM hissə istifadəsi də daxil olmaqla səlahiyyətli təmir sənədləri",
+          "Sertifikatlı mexanika tərəfindən orijinal hissələri dəyişdirmə tarixi",
+          "Fabrik istehsalçı bülletenlərinə əsaslanan statusu xatırlayın",
+          "Xidmət fasilələri ilə təsdiqlənmiş yoxlanmış məsafələr hesabatları"
+        ]
+      },
+      "badgeLabel": "Titrəmək"
+    },
+    "priceHeader": {
+      "badgeText": "API həlləri",
+      "title": "API planını seçin",
+      "description": {
+        "part1": "Sənayelər üzrə iş ehtiyaclarınız üçün güclü API həlləri.",
+        "part2": "Çevik planlarımız və müəssisə dəstəyimizlə səylə miqyaslı."
+      }
+    },
+    "priceCard": {
+      "plans": [
+        {
+          "title": "Əsas",
+          "price": "15 dollar",
+          "priceDetails": "/ hesabat",
+          "features": [
+            "100-ə qədər sorğu / ay",
+            "Tam API dəsti Giriş",
+            "Standart dəstək"
+          ],
+          "billingDetails": {
+            "fees": "Haqq",
+            "credit": "Ödənişli kredit"
+          }
+        },
+        {
+          "title": "Peşəkar",
+          "price": "12 dollar",
+          "priceDetails": "/ hesabat",
+          "features": [
+            "100 - 500 sorğu / ay",
+            "Tamamilə API girişi",
+            "Prioritet dəstək cavabı"
+          ],
+          "billingDetails": {
+            "fees": "Haqq",
+            "credit": "Ödənişli kredit"
+          },
+          "highlight": "Ən populyar"
+        },
+        {
+          "title": "Müəssisə",
+          "price": "10 dollar",
+          "priceDetails": "/ hesabat",
+          "features": [
+            "1000+ tələb / ay",
+            "Tam API funksionallığı",
+            "Xüsusi dəstək qrupu",
+            "Xüsusi inteqrasiya həlləri"
+          ],
+          "billingDetails": {
+            "fees": "Haqq",
+            "credit": "Ödənişli kredit"
+          }
+        }
+      ],
+      "ctaButton": "Başlamaq"
+    }
+  },
+  "FreeVin": {
+    "notFound": {
+      "Line1": "Bağışlayın Avtomobil tapılmadı",
+      "Line2": "Axtardığınız avtomobili tapa bilmədik. ",
+      "Return": "Bütün istehsalçılara qayıdın"
+    },
+    "MiniReport": {
+      "SendReportToEmail": "Elektron poçta hesabat göndərin",
+      "SendingEmail": "Göndərmə ...",
+      "EmailSentSuccess": "Hesabat e-poçtunuza uğurla göndərildi!",
+      "EmailSendingFailed": "Hesabat göndərə bilmədi. ",
+      "ErrorFetchingVin": "VIN məlumatlarını almaqda səhv:"
+    },
+    "MSection1": {
+      "ReportId": "Hesabat id",
+      "VehicleHistoryRecordsFound": "Nəqliyyat tarixi qeydləri tapıldı"
+    },
+    "MSection2": {
+      "listData1": {
+        "title": "Rəng",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData2": {
+        "title": "İstehsalçı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData3": {
+        "title": "Dişli qutu",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData4": {
+        "title": "İçində",
+        "description": "Çin"
+      },
+      "listData5": {
+        "title": "Marka",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData6": {
+        "title": "Sıra adı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData7": {
+        "title": "Oturacaqların sayı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData8": {
+        "title": "Satış vəziyyəti",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData9": {
+        "title": "İl"
+      },
+      "listData10": {
+        "title": "Vin"
+      },
+      "listData11": {
+        "title": "Ad"
+      },
+      "listData12": {
+        "title": "Qiymət",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData13": {
+        "title": "Bazar qiyməti",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData14": {
+        "title": "Güc növü",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData15": {
+        "title": "Neft nömrəsi",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData16": {
+        "title": "Yanacaq reaktiv növü",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData17": {
+        "title": "Tullantı standartı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData18": {
+        "title": "Model",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData19": {
+        "title": "Bazar tarixi",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData20": {
+        "title": "Dayanma tarixi",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData21": {
+        "title": "Mühərrik modeli",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData22": {
+        "title": "Yerdəyişmə",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData23": {
+        "title": "İdarəetmə növü",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData24": {
+        "title": "Vərəqələrin sayı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData25": {
+        "title": "Maksimal güc",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData26": {
+        "title": "Təkər bazası",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData27": {
+        "title": "Oxuntu nömrəsi",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData28": {
+        "title": "Ölçü",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData29": {
+        "title": "Cəbhə",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData30": {
+        "title": "Arxa plan",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData31": {
+        "title": "Tam çəki",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData32": {
+        "title": "Maksimum",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData33": {
+        "title": "Miqyaslı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData34": {
+        "title": "Qrupun adı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData35": {
+        "title": "Qrup kodu",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData36": {
+        "title": "Rəy",
+        "description": "Yalnız pullu hesabat"
+      },
+      "SpecsAndDetails": "Xüsusiyyətlər və detallar",
+      "NoData": "Heç bir məlumat tapılmadı"
+    },
+    "MSection3": {
+      "FullReport": "Tam hesabat almaq"
+    },
+    "MSection4": {
+      "listData1": {
+        "title": "Son odometr oxudu",
+        "value": "Yalnız pullu hesabat"
+      },
+      "listData2": {
+        "title": "Xəbər bildirildi",
+        "value": "Yalnız pullu hesabat"
+      },
+      "listData3": {
+        "title": "Təmir qeydləri",
+        "value": "Yalnız pullu hesabat"
+      }
+    },
+    "MSection5": {
+      "listData1": {
+        "title": "Oğurluq",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData2": {
+        "title": "Su basdı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData3": {
+        "title": "Yandırılmış",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData4": {
+        "title": "Qəza",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData5": {
+        "title": "Taksi",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData6": {
+        "title": "Kommersiya",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData7": {
+        "title": "Zədələnmiş hissə",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData8": {
+        "title": "Odometr yoxlanışı",
+        "description": "Yalnız pullu hesabat"
+      },
+      "listData9": {
+        "title": "Qiymət",
+        "description": "Yalnız pullu hesabat"
+      }
+    },
+    "MSection6": {
+      "headers": {
+        "date": "Tarix",
+        "mileage": "Mile",
+        "maintenanceType": "Təmir növü",
+        "description": "Təsvir",
+        "materials": "Material"
+      }
+    }
+  },
+  "Blog": {
+    "Header": {
+      "VinDecoderTool": "Vin Dekoder Aləti",
+      "DecodeChineseVehicle": "Çin vasitəsinin deşifrində",
+      "VinNumber": "Dərhal vin nömrələri",
+      "subHeading": "Çin istehsalçılarından bizimlə ətraflı vasitə məlumatlarına daxil olun",
+      "subHeading2": "İnkişaf etmiş VIN Dekodlaşdırma Texnologiyası",
+      "button1": "İndi vin deşifrində",
+      "button2": "Daha çox məlumat əldə edin"
+    },
+    "Sidebar": {
+      "GuideContents": "Bələdçi məzmunu",
+      "ReadingProgress": "Tərəqqi oxumaq"
+    },
+    "GuidePage": {
+      "ExploreChineseManufacturers": "Çin istehsalçılarını araşdırın",
+      "subheading1": "Xüsusi istehsalçılar və onların unikal vin nümunələri haqqında daha çox məlumat əldə edin",
+      "button1": "İstehsalçılara baxın",
+      "CTAs": {
+        "introduction": {
+          "title": "Çin İstehsalçılarını Araşdırın",
+          "subtitle": "Xüsusi istehsalçılar və onların unikal VIN nümunələri haqqında daha çox öyrənin",
+          "button": "İstehsalçıları Görüntüləyin"
+        },
+        "decode": {
+          "title": "Pulsuz VIN Yoxlaması Başladın",
+          "subtitle": "Ani VIN dekodlaması və əsas avtomobil məlumatı əldə edin",
+          "button": "VIN-i İndi Yoxlayın"
+        },
+        "manufacturers": {
+          "title": "Çin İstehsalçılarını Araşdırın",
+          "subtitle": "Xüsusi istehsalçılar və onların unikal VIN nümunələri haqqında daha çox öyrənin",
+          "button": "İstehsalçıları Gözdən Keçirin"
+        },
+        "history": {
+          "title": "Ətraflı Avtomobil Tarixçəsi Əldə Edin",
+          "subtitle": "Hərtərəfli avtomobil tarixi hesabatları və qeydləri əldə edin",
+          "button": "Qiymətləndirmə Planlarına Baxın"
+        },
+        "standards": {
+          "title": "İstehsalçılar Haqqında Öyrənin",
+          "subtitle": "Avtomobil standartları və istehsalçı məlumatlarını kəşf edin",
+          "button": "İstehsalçıları Gözdən Keçirin"
+        },
+        "find-vin": {
+          "title": "VIN Yoxlamanızı Başladın",
+          "subtitle": "İndi harada tapacağınızı bildiyiniz üçün VIN-inizi dekodlayın",
+          "button": "VIN Dekodlayın"
+        },
+        "faq": {
+          "title": "Hələ Suallarınız Var?",
+          "subtitle": "Dəstək komandamızla əlaqə saxlayın və ya VIN dekoderimizi sınayın",
+          "button": "VIN Dekoderini Sınayın"
+        },
+        "free-vin-check": {
+          "title": "Pulsuz VIN Yoxlamamızı Sınayın",
+          "subtitle": "Pulsuz VIN dekodlaması xidmətimizdən başlayın",
+          "button": "Pulsuz VIN Yoxlayın"
+        },
+        "report-interpretation": {
+          "title": "Tam Hesabatınızı Alın",
+          "subtitle": "Hərtərəfli məlumatlarla ətraflı avtomobil hesabatlarına giriş",
+          "button": "Qiymətləri Görüntüləyin"
+        },
+        "ev-vin-decoding": {
+          "title": "Elektrik Avtomobil VIN Dekodlayın",
+          "subtitle": "Elektrik və hibrid avtomobillər üçün ixtisaslaşmış dekodlama",
+          "button": "EV Dekoderini Sınayın"
+        },
+        "business-api": {
+          "title": "API-mizi İnteqrasiya Edin",
+          "subtitle": "Biznes tətbiqləri üçün VIN dekodlaması API-mızə giriş",
+          "button": "Ətraflı Öyrənin"
+        },
+        "pricing-guide": {
+          "title": "Planınızı Seçin",
+          "subtitle": "Ehtiyaclarınıza mükəmməl uyğun qiymət planı seçin",
+          "button": "Bütün Planları Görüntüləyin"
+        }
+      },
+      "heading": "Çin nəqliyyat vasitəsinin vin kodlaşdırılması üçün tam bələdçi",
+      "subheading": "Hərtərəfli bələdçimizlə Çin nəqliyyat vasitələrinin şəxsiyyət nömrələrinin incəliklərini mənimsəyin.",
+      "title1": "Çin Nəqliyyat Vasitələrinin VIN Dekodlaşdırmasına Giriş",
+      "content1": "Nəqliyyat Vasitəsinin Identifikasiya Nömrəsi (VIN) nəqliyyat vasitəsinin rəqəmsal barmaq izi kimi xidmət edən unikal 17 simvollu kodudur. Çinin sürətlə genişlənən avtomobil bazarında VIN-lərin başa düşülməsi nəqliyyat vasitəsinin identifikasiyası, autentifikasiyası və izlənməsi üçün vacibdir.\n\n          Çin avtomobil sənayesi, indi dünyanın ən böyüyüdür, beynəlxalq tələbləri unikal Çin xüsusiyyətləri ilə qarışdıran xüsusi VIN standartları həyata keçirmişdir. GB/T 16737-1997 tərəfindən idarə olunan bu standartlar, Çinin geniş istehsal sektorunu yerləşdirərkən hər bir nəqliyyat vasitəsinin unikal şəkildə identifikasiya edilə bilməsini təmin edir.\n\n          VIN Dekodlaşdırmasının Əsas Tətbiqləri:\n\n       • Nəqliyyat Vasitəsi Qeydiyyatı və Lisenziya: Çində və xaricdə qanuni fəaliyyət üçün vacib\n       • Sığorta İşləmə: Əhatə və iddalar üçün nəqliyyat vasitəsi təfərrüatlarını yoxlamaq üçün istifadə olunur\n       • Hissə Uyğunluğu: Düzgün əvəzedici hissələrin identifikasiya edilməsini təmin edir\n       • Oğurluq Qarşısının Alınması: Səlahiyyətlilərə oğurlanmış nəqliyyat vasitələrini izləməyə və bərpa etməyə kömək edir\n       • İdxal/İxrac Prosedurları: Beynəlxalq ticarət sənədləşdirməsi üçün kritikdir\n       • Texniki Xidmət Tarixi: Nəqliyyat vasitəsi xidmət qeydlərini və zəmanət iddiaları izləyir\n\n          Çinin artan avtomobil ixracı və BYD, NIO və XPeng kimi elektrik avtomobil istehsalçılarının yüksəlməsi ilə dəqiq VIN dekodlaşdırmasının əhəmiyyəti artmışdır. Çin VIN-lərini başa düşmək indi bunlar üçün vacibdir:\n\n       • Beynəlxalq avtomobil dilerlər\n       • Sığorta şirkətləri\n       • Nəqliyyat vasitəsi yoxlama stansiyaları\n       • Hissə tədarükçüləri\n       • Donanma menecerlər\n       • Gömrük məmurları",
+      "title2": "Çin VIN-ini Necə Dekodlamaq Olar",
+      "content2": "17 rəqəmli Çin VIN nəqliyyat vasitəsi haqqında ətraflı məlumatları açıqlayan strukturlaşdırılmış format izləyir. Gəlin hər bölməni parçalayaq:\n\n      Dünya İstehsalçı İdentifikatoru (WMI) - İlk 3 Simvol:\n      • 1-ci rəqəm: Coğrafi bölgə (Çin üçün L)\n      • 2-ci rəqəm: İstehsalçı identifikator\n      • 3-cü rəqəm: Nəqliyyat vasitəsi növü və ya bölmə\n\n      Nəqliyyat Vasitəsi Təsvir Bölməsi (VDS) - 4-9 Simvollar:\n      • 4-5 Simvollar: Kuzov üslubu və mühərrik növü\n      • 6 Simvol: Məhdudlaşdırma sistemi və transmissiya\n      • 7-8 Simvollar: Model seriyası və variantları\n      • 9 Simvol: Yoxlama üçün yoxlama rəqəmi\n\n      Nəqliyyat Vasitəsi İdentifikator Bölməsi (VIS) - 10-17 Simvollar:\n      • 10 Simvol: Model ili\n      • 11 Simvol: İstehsal zavodu\n      • 12-17 Simvollar: Ardıcıl istehsal nömrəsi\n\n      Nümunə Parçalanması - BYD Elektrik Nəqliyyat Vasitəsi:\n      LGX | N5U | B28 | 9 | M | A123456\n      │     │     │     │   │   └─ İstehsal ardıcıllığı\n      │     │     │     │   └─ İstehsal zavodu\n      │     │     │     └─ Yoxlama rəqəmi\n      │     │     └─ Model spesifikasiyaları\n      │     └─ Nəqliyyat vasitəsi atributları\n      └─ BYD istehsalçı kodu\n\n      Çin VIN-ləri üçün Xüsusi Mülahizələr:\n      • Elektrik Nəqliyyat Vasitəsi Kodlaşdırması: Əlavə simvollar batareya növünü və motor konfiqurasiyasını göstərir\n      • İxrac Modelləri: Bazara xas identifikatorları ola bilər\n      • Birgə Müəssisə Nəqliyyat Vasitələri: Tərəfdaşlıqlar üçün xüsusi istehsalçı kodları",
+      "title3": "Çin Nəqliyyat Vasitəsi İstehsalçılarını və VIN-lərini Anlamaq",
+      "content3": "Çin avtomobil sənayesi çoxsaylı istehsalçını əhatə edir və hər birinin unikal WMI kodları vardır. Doğru avtomobil identifikasiyası üçün bu kodları başa düşmək vacibdir.\n\n          Əsas Çin İstehsalçıları və onların WMI Kodları:\n       • BYD (比亚迪): LGX, LRV - Elektrik avtomobilləri (Atto, Seal, Han, Dolphin, Tang, Song)\n       • Great Wall Motors (长城): LZW, LZP - SUV və yük maşınları (Haval, Ora, Tank, Wey, Poer)\n       • Geely (吉利): L6T, L6D - Sərnişin avtomobilləri (Coolray, Atlas, Zeekr, Lynk & Co, Volvo/Polestar sahibidir)\n       • Changan (长安): LS5, LSD - Sərnişin və kommersiya avtomobilləri (CS75, CS95, UNI-T)\n       • Chery (奇瑞): LFM, LRB - Sərnişin avtomobilləri (Tiggo, Arrizo seriyaları)\n       • SAIC Motor (上汽): LSJ, LJU - Çoxlu brendlər (MG, Roewe, Maxus)\n       • Dongfeng (东风): LGH, LGJ - Sərnişin və kommersiya avtomobilləri\n       • BAIC (北汽): LBE, LBG - Elektrik və ənənəvi avtomobillər (Arcfox)\n       • FAW Group (一汽): LFB, LFP - Lüks və kommersiya avtomobilləri (Hongqi, Bestune)\n       • Jetour (捷途): LRJ - Yaxın Şərqdə məşhur SUV-lər (X70, X90, Dashing)\n       • Volvo (沃尔沃): LYV - Çində istehsal olunan Volvo avtomobilləri\n\n          Birgə Müəssisə İstehsalçı Kodları:\n       • SAIC-VW: LSV (Shanghai Volkswagen)\n       • FAW-VW: LFV (First Automotive Works Volkswagen)\n       • FAW-Toyota: LFM (First Automotive Works Toyota)\n       • Beijing-Hyundai: LBV (Beijing Hyundai)\n       • GAC-Honda: LHG (Guangzhou Honda)\n\n          Təsdiq Prosesi:\n       1. WMI-ni rəsmi SAE qeydləri ilə yoxlayın\n       2. İstehsalçı məkanının koda uyğunluğunu təsdiq edin\n       3. İstehsal tarixinin uyğunluğunu təsdiq edin\n       4. İstehsalçı verilənlər bazaları ilə çarpaz istinad\n       5. Modele xas VIN nümunələrini təsdiq edin",
+      "title4": "VIN İstifadə Edərək Çin Nəqliyyat Vasitələrinin Tarixini Necə Yoxlamaq Olar",
+      "content4": "Çin avtomobilinin tarixini yoxlamaq çoxsaylı verilənlər bazalarına giriş və mövcud məlumatların məhdudiyyətlərini başa düşmək tələb edir.\n\n          VIN Yoxlaması üçün Rəsmi Mənbələr:\n       • MIIT Verilənlər Bazası (工信部数据库): Rəsmi dövlət avtomobil reyestri\n       • SAMR Platforması (市场监管平台): Geri çağırma və şikayət qeydləri\n       • Sığorta Verilənlər Bazası (保险数据库): Qəza və iddia tarixi\n       • Gömrük Verilənlər Bazası (海关数据库): İdxal/ixrac qeydləri\n\n          Əldə edilə bilən əsas məlumatlar:\n       1. İstehsal Təfərrüatları:\n          • İstehsal tarixi\n          • Zavod yeri\n          • Orijinal təhlillər\n          • Uyğunluq sertifikatlaşdırılması\n\n          2. Qeydiyyat Tarixi:\n          • İlk qeydiyyat tarixi\n          • Mülkiyyət ötürmələri\n          • Coğrafi tarix\n          • İstifadə növü dəyişiklikləri\n\n          3. Xidmət Qeydləri:\n          • Texniki xidmət tarixi\n          • Geri çağırma uyğunluğu\n          • Böyük təmirlər\n          • Hissələrin dəyişdirilməsi\n\n          4. Sığorta Məlumatları:\n          • Qəza hesabatları\n          • Zərər iddiaları\n          • Oğurluq hesabatları\n          • Sığorta statusu\n\n          Çin Avtomobil Tarix Hesabatlarının Məhdudiyyətləri:\n       • Məlumat məxfiliyi məhdudiyyətləri\n       • Regional verilənlər bazası dəyişiklikləri\n       • 2010-dan əvvəlki məhdud qeydlər\n       • Natamam xidmət tarixçələri",
+      "title5": "Çin və Beynəlxalq VIN Standartları Arasındakı Fərqlər",
+      "content5": "Çinin GB/T 16737-1997 standartı beynəlxalq ISO 3779 standartları ilə uyğunluq saxlayarkən unikal elementləri təqdim edir.\n\n          Çin VIN Standartlarında Əsas Fərqlər:\n\n          1. İstehsalçı İdentifikasiyası:\n          • Çin standartı 'L' prefiksindən istifadə edir\n          • Daha ətraflı istehsalçı alt bölmələri\n          • Birgə müəssisələr üçün xüsusi kodlar\n          • EV-spesifik istehsalçı kodları\n\n          2. Nəqliyyat Vasitəsi Növü Kodlaşdırılması:\n          • NEV-lər üçün əlavə kateqoriyalar\n          • Dəyişdirilmiş sərnişin avtomobili sinifləri\n          • İxrac modelləri üçün xüsusi kodlar\n          • Regional variant identifikatorları\n\n          3. Yoxlama Rəqəmi Hesablaması:\n          • Dəyişdirilmiş çəki faktorları\n          • Əlavə təsdiq metodları\n          • Müəyyən istehsalçılar üçün xüsusi qaydalar\n          • İxrac uyğunluq tənzimləmələri\n\n          4. İstehsal Nömrəsi Formatı:\n          • Genişləndirilmiş seriya nömrəsi seçimləri\n          • Zavod kodu dəyişiklikləri\n          • Partiya identifikasiya sistemləri\n          • Bazara xas seriallaşdırma\n\n          Uyğunluq Mülahizələri:\n       • Beynəlxalq verilənlər bazası inteqrasiyası\n       • Sərhədötəsi qeydiyyat tələbləri\n       • Qlobal geri çağırma sistemi uyğunluğu\n       • Hissələr sifariş sistemi uyğunlaşdırılması\n\n          Bunlar üçün xüsusi qaydalar:\n       • Elektrik Avtomobilləri\n       • Hidrogen Yanacaq Hüceyrəli Avtomobillər\n       • Hibrid Avtomobillər\n       • Kommersiya Avtomobilləri\n       • Xüsusi Təyinatlı Avtomobillər",
+      "title6": "VIN / Şassi Nömrənizi Necə Tapmaq Olar",
+      "content6": "Avtomobilin Identifikasiya Nömrəsini (VIN) tapmaq, tez-tez şassi nömrəsi adlandırılan, avtomobilinizin tarixini dekodlamağın ilk addımıdır. VIN adətən avtomobilde asanlıqla tapıla bilməsi üçün bir neçə standartlaşdırılmış yerdə yerləşir.\n\n          Ümumi VIN Yerləri:\n       • Sürücü Tərəfi Ön Panel: Sürücü tərəfindəki ön şüşədən baxın. VIN çox vaxt ön panelə bərkidilmiş metal lövhədə olur.\n       • Sürücü Tərəfi Qapı Çərçivəsi: Sürücü qapısını açın və qapı çərçivəsində və ya qapının özündə etiket axtarın. Bu etiket avtomobilin çəkisi və təkər təzyiqi kimi digər vacib məlumatları da ehtiva edir.\n       • Mühərrik Bölməsi: VIN mühərrik blokuna və ya mühərrik bölməsindəki yanğın divarına vurula bilər.\n       • Avtomobil Qeydiyyatı və Sığorta Sənədləri: Sizin VIN həmişə avtomobilinizin rəsmi qeydiyyat və sığorta sənədlərində çap olunacaq.\n\n          Məşhur Çin Avtomobillərində VIN Tapmaq:\n       • BYD Avtomobilləri (Atto, Seal, Dolphin): Sərnişin tərəfi ön şüşə əsası, ön sərnişin oturacağı xalçasının altında\n       • Great Wall Motors (Haval, Ora, Tank): Sürücü tərəfi ön panel, qapı çərçivəsi etiket\n       • Geely Avtomobilləri (Coolray, Atlas): Ön panel lövhə, mühərrik bölməsi yanğın divarı\n       • Changan Avtomobilləri (CS75, UNI-T): Qapı çərçivəsi etiket, mühərrik bölməsi damğası\n       • SAIC/MG Avtomobilləri: Ön panel VIN lövhə, qeydiyyat sənədləri\n       • Chery Avtomobilləri (Tiggo, Arrizo): Ön şüşə künc, qapı çərçivəsi\n       • Jetour Avtomobilləri (X70, X90): Ön panel lövhə, mühərrik bölməsi",
+      "title7": "Çin VIN Dekodlaşdırması Haqqında Tez-Tez Soruşulan Suallar",
+      "content7": "Çin avtomobil VIN dekodlaşdırması haqqında ən çox soruşulan suallar:\n\n          S: BYD VIN dekoderi necə istifadə edim?\n          C: 17 simvol BYD VIN-inizi bizim pulsuz dekoder alətimizə daxil edin. LGX və ya LRV ilə başlayan BYD VIN-lər Atto, Seal, Han, Dolphin, Tang və Song da daxil olmaqla bütün BYD modelləri üçün istehsal təfərrüatlarını, model təhlillərini və avtomobil tarixini açıqlayacaq.\n\n          S: Geely VIN dekoderı nədir?\n          A: Geely VIN dekoderı L6T və ya L6D ilə başlayan VIN-ləri oxuyur ki, Coolray, Atlas, Zeekr və Lynk & Co modellərini ehtiva edən Geely avtomobillərini identifikasiya etsin. O həmçinin Çində istehsal olunan Volvo və Polestar kimi Geely-yə məxsus brendləri əhatə edir.\n\n          S: Great Wall VIN dekoderi necə işləyir?\n          C: Great Wall Motors VIN dekoderi LZW və ya LZP ilə başlayan VIN-ləri işləyir ki, Haval, Ora, Tank, Wey və Poer avtomobillərini dekodlasın. O bütün Great Wall Motor modelləri üçün tam tarix və təhlilləri təqdim edir.\n\n          S: Changan VIN nömrələrini dekodlaya bilərəmmi?\n          C: Bəli, Changan VIN dekoderi CS75, CS95, UNI-T və kommersiya avtomobilləri də daxil olmaqla bütün Changan avtomobilləri üçün LS5 və ya LSD ilə başlayan VIN-ləri idarə edir. Ani dekodlaşdırma üçün Changan VIN-inizi daxil edin.\n\n          S: Chery VIN dekoderı haqqında nə demək olar?\n          C: Chery VIN dekoderi Tiggo, Arrizo və digər Chery sərnişin avtomobillərini identifikasiya etmək üçün LFM və ya LRB ilə başlayan VIN-ləri oxuyur. Tam avtomobil tarixi və təhliləri əldə edin.\n\n          S: SAIC Motor VIN necə yoxlayıram?\n          C: SAIC VIN dekoderi dünya genelində məşhur MG avtomobillərini yoxlamaq üçün mükəmməl olan MG, Roewe, Maxus və digər SAIC brendləri üçün LSJ və ya LJU ilə başlayan VIN-ləri işləyir.\n\n          S: Jetour VIN dekoderi varmı?\n          C: Bəli, Jetour VIN dekoderi BƏA, Yaxın Şərq və beynəlxalq bazarlarda məşhur olan X70, X90, Dashing və digər Jetour SUV modelləri üçün LRJ ilə başlayan VIN-ləri idarə edir.\n\n          S: Hansı Çin avtomobillərini dəstəkləyir?\n          C: Bizim dekoder bütün əsas Çin brendlərini dəstəkləyir: BYD, Great Wall Motors, Geely, Changan, Chery, SAIC Motor, Dongfeng, BAIC, FAW Group, Jetour və Çində istehsal olunan Volvo avtomobilləri.",
+      "title8": "Bizim Pulsuz VIN Yoxlama Xidmətindən Necə İstifadə Etmək Olar",
+      "content8": "Bizim pulsuz Çin VIN yoxlama xidmətimiz ani avtomobil identifikasiyası və əsas məlumatları təqdim edir. Platformamızdan istifadə üçün tam addım-addım təlimat:\n\n          Başlamaq:\n       • Ana səhifəyə baş çəkin və VIN giriş sahəsini tapın\n       • Tam 17 simvol VIN nömrənizi daxil edin\n       • Ani nəticələr üçün 'İndi VIN-inizi Yoxlayın' üzərinə klikləyin\n       • Vacib məlumatlarla pulsuz əsas hesabatı nəzərdən keçirin\n\n          Pulsuz VIN Yoxlaması ilə Əldə Etdiyiniz:\n       1. Avtomobil İdentifikasiyası:\n          • Marka və model təsdiq\n          • İstehsal ili və yeri\n          • Mühərrik təhlilləri\n          • Əsas avtomobil təsnifatı\n\n          2. İstehsalçı Məlumatları:\n          • Rəsmi istehsalçı adı\n          • İstehsal obyektinin yeri\n          • Montaj xətti təfərrüatları\n          • İxrac bazarı təyinatı\n\n          3. Texniki Təhliellər:\n          • Mühərrik növü və yerini dəyişdirmə\n          • Transmissiya məlumatı\n          • Yanacaq növü (benzin, elektrik, hibrid)\n          • Avtomobil kateqoriyası və sinif\n\n          Premium Hesabatlara Yüksəldilmə:\n       • Hərtərəfli tarix üçün 'Tam Hesabata Baxın' üzərinə klikləyin\n       • Çoxsaylı qiymət planlarından seçim edin\n       • Ətraflı qəza tarixini əldə edin\n       • Mülkiyyət ötürmə qeydlərinə giriş\n       • Texniki xidmət və geri çağırma məlumatlarını görün\n\n          Dəstəklənən VIN Formatları:\n       • Standart 17 simvol VIN-lər\n       • Çin daxili VIN nömrələri\n       • İxrac bazarı VIN dəyişiklikləri\n       • Birgə müəssisə istehsalçı kodları\n\n          Ən Yaxşı Nəticələr üçün Məsləhətlər:\n       • VIN-in düzgün daxil edildiyini təmin edin\n       • Ümumi simvol səhvlərini yoxlayın (0 vs O, 1 vs I)\n       • Məlumatları başa düşmək üçün nümunə hesabat xüsusiyyətindən istifadə edin\n       • VIN tanınmazsa dəstəyə müraciət edin",
+      "title9": "Avtomobil Tarix Hesabatınızı Anlamaq",
+      "content9": "Çin avtomobil tarix hesabatları avtomobilin keçmişi haqqında hərtərəfli məlumatlar ehtiva edir. Bu məlumatları necə şərh etməyi anlamaq məlumatlı alış qərarları vermək üçün vacibdir.\n\n          Hesabat Bölmələri İzah Edilir:\n\n          1. Avtomobil İdentifikasiya Bölməsi:\n          • VIN parçalanması və təsdiq\n          • İstehsal təfərrüatları və yeri\n          • Orijinal təhliellər və xüsusiyyətlər\n          • Model ili və istehsal ardıcıllığı\n\n          2. Mülkiyyət Tarixi:\n          • Əvvəlki sahiblərin sayı\n          • Qeydiyyat ötürmə tarixləri\n          • Avtomobilin coğrafi tarixi\n          • İstifadə təsnifatı dəyişiklikləri\n\n          3. Qəza və Zədə Qeydləri:\n          • Sığorta iddia tarixi\n          • Qəza ciddilik reytinqləri\n          • Təmir xərc təxminləri\n          • Struktural zədə göstəriciləri\n\n          4. Xidmət və Texniki Xidmət Qeydləri:\n          • Planlaşdırılmış texniki xidmət tamamlanması\n          • Böyük təmir tarixçəsi\n          • Zəmanət iddia qeydləri\n          • Hissələr dəyişdirilməsi məlumatı\n\n          5. Hüquqi və İnzibati Status:\n          • Zəmanət və kredit məlumatı\n          • Oğurluq və bərpa qeydləri\n          • Hüquqi məhdudiyyətlər və ya tutma\n          • İdxal/ixrac sənədləşmə\n\n          Diqqət Ediləcək Qırmızı Bayraqlar:\n       • Qısa müddətlərə çox əvvəlki sahiblər\n       • Struktural zədə və ya daşqın tarixi\n       • Uyğunsuz kilometraj oxunuşları\n       • Ödəmədə qalan maliyyə öhdəlikləri\n       • Tez-tez qəza iddiaları\n\n          Yaşıl Göstəricilər:\n       • Texniki xidmət qeydləri olan tək sahib\n       • Təmiz qəza tarixi\n       • Ardıcıl xidmət sənədləşdirmə\n       • Aydın hüquqi başlıq\n       • İstehsalçı zəmanət uyğunluğu\n\n          Hesabat Məlumatını Necə Təsdiqləmək:\n       • VIN-i fiziki avtomobillə çarpaz yoxlayın\n       • Açıqlanmayan zədələr üçün avtomobil yoxlayın\n       • Satıcıdan əlavə sənədlər istəyin\n       • Peşəkar avtomobil yoxlamasını nəzərdə tutun\n       • Lazım gələrsə əvvəlki xidmət təminatçıları ilə əlaqə saxlayın",
+      "title10": "Çin Elektrik Avtomobillərinin VIN Dekodlaşdırmasına Tam Bələdçi",
+      "content10": "Çin istehsalçılarından elektrik avtomobilləri batareya texnologiyası, mühərrik təhliellər və şarj qabiliyyətləri haqqında əlavə məlumatları açıqlayan ixtisaslaşmış VIN kodlaşdırma sistemlərindən istifadə edir.\n\n          Elektrik Avtomobil VIN Xarakteristikaları:\n\n          Xüsusi EV İstehsalçı Kodları:\n       • BYD Electric: LGX (Blade Batareyası), LRV (LFP Batareyası)\n       • NIO Avtomobilləri: LJV (Batareya dəyişmə), LHV (Standart batareya)\n       • XPeng Motors: LPE (Uzun məsafə), LPS (Standart məsafə)\n       • Li Auto: LLD (Genişləndirilmiş məsafə), LLE (Təmiz elektrik)\n       • Tesla China: LRT (Model 3), LRW (Model Y)\n\n          Batareya Texnologiyası İdentifikasiyası:\n       • 6-7 Simvol: Batareya növü və tutumu\n       • LFP: Lithium Iron Phosphate (daha təhlükəsiz, daha uzun ömür)\n       • NCM: Nikel Kobalt Marqanez (daha yüksək enerji sıxlığı)\n       • BYD Blade: Mülkiyyət LFP texnologiyası\n       • CATL: Contemporary Amperex Technology batareyaları\n\n          Motor Konfiqurasiya Kodları:\n       • Tək Motor: Arxa təkər sürücü konfiqurasiyası\n       • Dual Motor: Ön/arxa motorlar ilə tam təkər sürücü\n       • Üç Motor: Yüksək performanslı konfiqurasiyalar\n       • 8-9 mövqelərində kodlanmış motor güc reytinqləri\n\n          Şarj Qabiliyyəti Məlumatı:\n       • DC Sürətli Şarj: Maksimum şarj sürəti\n       • AC Şarj: Ev/iş yeri şarj qabiliyyəti\n       • V2G Qabiliyyəti: Avtomobil-şəbəkə funksionallığı\n       • Simsiz Şarj: İnduktiv şarj dəstəyi\n\n          Məsafə və Performans Məlumatları:\n       • NEDC Məsafəsi: Yeni Avropa Sürücülük Dövrü\n       • WLTP Məsafəsi: Dünya genelində uyğunlaşdırılmış test proseduru\n       • CLTC Məsafəsi: Çin Yüngül Vəzifə Test Dövrü\n       • Performans variantları və idman paketləri\n\n          Kodlanmış Xüsusi EV Xüsusiyyətləri:\n       • Muxtar sürücü avadanlığı səviyyələri\n       • Qabaqcıl sürücü yardımı sistemləri\n       • OTA (Hava üstündən) yeniləmə qabiliyyəti\n       • Ağıllı kabin və qoşulma xüsusiyyətləri\n\n          Batareya Təhlükəsizlik və Sertifikatlaşdırma:\n       • Təhlükəsizlik standartı uyğunluq (GB/T 31485)\n       • Yanğın təhlükəsizliyi reytinqləri\n       • İstilik idarəetmə sistemləri\n       • Batareya zəmanət məlumatı",
+      "title11": "Biznes API Bələdçisi: Çin VIN Dekodlaşdırması İnteqrasiyası",
+      "content11": "Bizim Biznes API-mız tərtibatçılara və müəssisələrə mövcud sistemlərə inteqrasiya üçün hərtərəfli Çin avtomobil məlumatlarına proqrammatik giriş təqdim edir.\n\n          API Ümumi Baxış:\n\n          Autentifikasiya:\n       • Bütün sorğular üçün API açarı tələb olunur\n       • Rate məhdudlaşdırma: saatda 1000 sorğu (əsas plan)\n       • Təkmil təhlükəsizlik üçün JWT tokenlər\n       • Real vaxt yeniləmələri üçün Webhook dəstəyi\n\n          Dəstəklənən Endpointlər:\n       • /api/v1/vin/decode - Əsas VIN dekodlaşdırması\n       • /api/v1/vin/history - Tam avtomobil tarixi\n       • /api/v1/manufacturer/info - İstehsalçı təfərrüatları\n       • /api/v1/recall/check - Geri çağırma məlumatı\n       • /api/v1/batch/decode - Toplu VIN işləmə\n\n          Sorğu Formatı:\n       ```\n       POST /api/v1/vin/decode\n       {\n         'vin': 'LGXE5BE29MA123456',\n         'include_history': true,\n         'format': 'json'\n       }\n       ```\n\n          Cavab Məlumat Strukturu:\n       • Avtomobil identifikasiya təfərrüatları\n       • İstehsal məlumatı\n       • Texniki təhliellər\n       • Tarix və mülkiyyət qeydləri\n       • Geri çağırma və təhlükəsizlik məlumatı\n\n          İnteqrasiya İstifadə Halları:\n       • Avtomobil diler sistemləri\n       • Sığorta şirkəti platformaları\n       • Avtomobil parkı idarə proqramları\n       • E-ticarət avtomobil siyahıları\n       • Gömrük və sərhəd nəzarəti\n\n          Qiymət Planları:\n       • Starter: $29/ay (1,000 sorğu)\n       • Professional: $99/ay (10,000 sorğu)\n       • Enterprise: $299/ay (məhdud olmayan)\n       • Yüksək həcmli istifadəçilər üçün fərdi həllər\n\n          Texniki Dəstək:\n       • 24/7 API dəstəyi\n       • İnteqrasiya köməyi\n       • Fərdi endpoint inkişafı\n       • White-label həlləri mövcuddur\n\n          Məlumat Dəqiqliyi və Yeniləmələr:\n       • Real vaxt verilənlər bazası sinxronlaşdırması\n       • 99,9% uptime zəmanəti\n       • Davamlı məlumat təsdiqi\n       • Müntəzəm istehsalçı yeniləmələri",
+      "title12": "Qiymət Planları və Xidmət Müqayisə Bələdçisi",
+      "content12": "Çin avtomobil yoxlama ehtiyaclarınız üçün doğru planı seçin. Bizim çevik qiymət seçimlərimiz fərdi istifadəçilər, müəssisələr və korporativ müştərilərə xidmət edir.\n\n          Pulsuz Əsas VIN Yoxlama:\n       • Avtomobil identifikasiyası və əsas təhliellər\n       • İstehsalçı və model məlumatı\n       • İstehsal ili və yeri\n       • Qeydiyyat tələb olunmur\n       • Ani nəticələr\n       • Gündə 5 yoxlama ilə məhdud\n\n          Premium Fərdi Hesabat ($9.99):\n       • Tam avtomobil tarixi\n       • Qəza və zədə qeydləri\n       • Mülkiyyət ötürmə tarixi\n       • Xidmət və texniki xidmət qeydləri\n       • Geri çağırma və təhlükəsizlik məlumatı\n       • 30 günlük pul geri zəmanəti\n\n          Pro Paket - 5 Hesabat ($39.99):\n       • Fərdi hesabatlarla müqayisədə 20% qənaət\n       • Bütün premium xüsusiyyətlər daxildir\n       • Avtomobil dilerlər üçün mükəmməl\n       • 90 günlük etibarlılıq müddəti\n       • Prioritet müştəri dəstəyi\n       • Toplu yükləmə qabiliyyəti\n\n          Biznes Planı ($99/ay):\n       • Məhdudiyyətsiz VIN yoxlamaları\n       • 10,000 sorğu ilə API girişi\n       • White-label hesabat seçimləri\n       • Fərdi branding mövcuddur\n       • Ayrılmış hesab meneceri\n       • Qabaqcıl analitika dashboardu\n\n          Müəssisə Həlli (Fərdi Qiymətləndirmə):\n       • Məhdudiyyətsiz API sorğuları\n       • Fərdi inteqrasiyalar\n       • Real vaxt məlumat axınları\n       • SLA zəmanətləri\n       • Yerləşdirmə seçimləri\n       • 24/7 texniki dəstək\n\n          Hər Planda Nə Daxildir:\n       \n       Pulsuz vs Premium Müqayisə:\n       • Pulsuz: Əsas avtomobil identifikasiyası\n       • Premium: Zərər qeydləri ilə tam tarix\n       • Pulsuz: Yalnız istehsalçı məlumatı\n       • Premium: Ətraflı xidmət qeydləri\n       • Pulsuz: Qəza tarixi yoxdur\n       • Premium: Sığorta iddiaları və qəza təfərrüatları\n\n          Ödəniş Seçimləri:\n       • Kredit/Debit kartları qəbul edilir\n       • PayPal və rəqəmsal pul kisələri\n       • Müəssisə üçün bank köçürmələri\n       • Cryptocurrency ödənişləri\n       • Aylıq və ya illik hesablaşma\n\n          Geri qaytarma Siyasəti:\n       • 30 günlük pul geri zəmanəti\n       • Sual soruşmadan geri qaytarma\n       • Ani geri qaytarma işləmə\n       • Pro-rated müəssisə geri qaytarmaları"
+    }
+  },
+  "footerEnhanced": {
+    "quickLinksHeading": "Sürətli Keçidlər",
+    "popularBrandsHeading": "Populyar Brendlər",
+    "links": {
+      "api": "API",
+      "byd": "BYD",
+      "geely": "Geely",
+      "greatWall": "Great Wall",
+      "changan": "Changan",
+      "jetour": "Jetour",
+      "chery": "Chery",
+      "saicMotor": "SAIC Motor",
+      "dongfeng": "Dongfeng"
+    }
+  },
+  "homeEnhanced": {
+    "HSection6": {
+      "heading": "Populyar Çin Avtomobil Brendləri",
+      "subheading": "Bütün əsas Çin avtomobil istehsalçıları üçün VIN nömrələrini deşifr edin. Ətraflı VIN deşifr edici məlumatları almaq üçün hər hansı bir brendə klikləyin.",
+      "manufacturers": {
+        "byd": {
+          "name": "BYD",
+          "description": "BYD Atto, Seal, Han, Dolphin, Tang & Song"
+        },
+        "geely": {
+          "name": "Geely",
+          "description": "Geely Coolray, Atlas, Zeekr & Lynk & Co"
+        },
+        "greatWallMotors": {
+          "name": "Great Wall Motors",
+          "description": "Haval, Ora, Tank, Wey & Poer"
+        },
+        "changan": {
+          "name": "Changan",
+          "description": "CS75, CS95, UNI-T və daha çoxu"
+        },
+        "jetour": {
+          "name": "Jetour",
+          "description": "X70, X90, Dashing"
+        },
+        "chery": {
+          "name": "Chery",
+          "description": "Tiggo & Arrizo seriyaları"
+        },
+        "saicMotor": {
+          "name": "SAIC Motor",
+          "description": "MG, Roewe & Maxus"
+        },
+        "dongfeng": {
+          "name": "Dongfeng",
+          "description": "Sərnişin və kommersiya nəqliyyat vasitələri"
+        }
+      },
+      "decodeVinCTA": "VIN-i Deşifr Et →",
+      "viewAllButton": "Bütün İstehsalçıları Göstər"
+    }
+  },
+  "NotFound": {
+    "title": "Səhifə Tapılmadı",
+    "description": "Axtardığınız səhifə mövcud deyil. O, köçürülmüş və ya silinmiş ola bilər. Narahat olmayın, sizə kömək etmək üçün buradayıq!",
+    "helpfulLinks": "Geri Dönmək Üçün Faydalı Linklər",
+    "links": {
+      "home": "Ana Səhifə",
+      "homeDesc": "Ana səhifəmizə qayıdın",
+      "manufacturers": "Bütün İstehsalçılar",
+      "manufacturersDesc": "Çin markaları üçün VIN dekoderlərə baxın",
+      "pricing": "Qiymət Planları",
+      "pricingDesc": "Tarix hesabatı qiymətlərini görün",
+      "blog": "VIN Dekoder Bələdçisi",
+      "blogDesc": "Çin VIN deşifrəsi haqqında öyrənin"
+    },
+    "searchTitle": "VIN Yoxlaması Axtarırsınız?",
+    "searchDescription": "İstənilən Çin avtomobilini yoxlamaq üçün pulsuz VIN dekoderimizi istifadə edin",
+    "goToDecoder": "VIN Dekoderə Keçin",
+    "reportBug": "Xarab link tapdınız? Xahiş edirik bizə bildirin:",
+    "goBack": "Əvvəlki Səhifəyə Qayıt"
+  }
+
+}

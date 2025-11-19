@@ -1,0 +1,932 @@
+{
+  "footer": {
+    "tagline": "Your comprehensive report for Chinese vehicles with trusted VIN checks.",
+    "network": "Part of the",
+    "network_name": "Global VIN Network",
+    "creator": "Created by",
+    "creator_name": "GenAILabs",
+    "links": {
+      "about": "About",
+      "careers": "Careers",
+      "history": "History",
+      "services": "Services",
+      "projects": "Projects",
+      "blog": "Blog",
+      "home": "Home",
+      "pricing": "Pricing",
+      "manufacturer": "Manufacturer"
+
+    }
+  },
+  "navbar": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "manufacturer": "Manufacturer",
+    "business(api)": "Business (API)",
+    "localeDropdownLabel": "Select Language",
+    "partOfGlobalVinNetwork": "Part of the Global VIN Network",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "blog": "Blog"
+  },
+  "drawer": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "manufacturer": "Manufacturer",
+    "business(api)": "Business (API)",
+    "service": "Service",
+    "about": "About",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "blog": "Blog"
+  },
+  "login": {
+    "loginTitle": "Login",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "loginButton": "Login",
+    "noAccount": "Don't Have an Account?",
+    "createAccountLink": "Create One"
+  },
+  "home": {
+    "HomeRoot": {
+      "pageTitle": "Chinese Cars USA VIN Check | BYD Polestar Volvo VIN Decoder America",
+      "pageDescription": "Free VIN check for Chinese cars sold in USA. BYD electric vehicles, Polestar, Volvo (Geely-owned), imported Chinese cars. Complete vehicle history reports for Chinese automobiles in America, Canada and North America.",
+      "pageKeywords": "chinese cars usa, byd vin decoder usa, polestar vin check america, volvo chinese ownership vin, chinese cars in america, geely vin decoder usa, great wall vin check usa, changan vin decoder america, chinese ev usa vin check, imported chinese cars usa, chinese vehicle history usa, chinese car brands america, chinese cars sold in usa, chinese auto usa vin lookup, chinese cars north america, byd america vin check, polestar usa vin decoder, volvo geely vin check, chinese imported cars vin",
+      "structuredData": {
+        "name": "China VIN Check & Free Chinese VIN Decoder",
+        "description": "Instant Chinese VIN check for BYD, Changan, Geely, FAW, Great Wall & more. Decode any VIN and access official car history reports from China."
+      }
+    },
+    "HSection1": {
+      "title": "Free China VIN Check & VIN Decoder",
+      "subtitle": "Instantly Decode Your Chinese Car VIN for a Complete Vehicle History Report",
+      "feature1": " Accident Verification",
+      "feature2": " Vehicle Title",
+      "feature3": " VIN Decoding",
+      "trustedMessage": "Trusted by thousands of global buyers and car dealers for accurate and secure Chinese vehicle verification. Our reports are backed by national databases, manufacturer records, and insurance company data to provide the most comprehensive history available.",
+      "checkVin": "Check Your VIN Now",
+      "viewSampleReport": "View Sample Report",
+      "partOfNetwork": "Part of the",
+      "networkLink": "Global VIN Network",
+      "instantAccess": "Instant Access • Secure Payment • 24/7 Support – Get your full vehicle report delivered within minutes, with expert support always ready to assist you.",
+
+      "chinaDatabaseAccess": "Chinese Database Access",
+      "securePayment": "Secure Payment",
+      "support": "24/7 Support",
+      "trustedBy": "Trusted by thousands of buyers worldwide for Chinese vehicle verification",
+      "comprehensiveReport": "Comprehensive reports available for all major Chinese manufacturers",
+
+      "comprehensiveReports": "Comprehensive reports available for all major Chinese manufacturers including BYD, Changan, Geely, Great Wall, and more – covering ownership history, recalls, mileage, and accident records."
+    },
+    "HSection2": {
+      "historyTitle": "Learn more about the vehicle's history and avoid costly hidden problems like accidents or fraud",
+      "exampleMessage": "Take a look at this example of what information we can offer in our vehicle history reports. You'll see records on damage, ownership changes, recalls, and service events to help you make a confident decision.",
+      "sampleReport": "Sample Report"
+    },
+    "HSection3": {
+      "checkEveryCar": "We check every car for any reports of known issues:",
+      "damageAccidents": "Damage or past accidents",
+      "maintenanceInspections": "Maintenance Reports",
+      "floodBurnReport": "Flood or burn reports",
+      "mileageManipulations": "Car Specifications",
+      "importInformation": "Import and customs information",
+      "thefts": "Reported thefts or stolen status",
+      "changeOfOwnership": "Change of ownership records",
+      "taxiRentalUse": "Taxi or rental car use",
+      "openRecalls": "Open manufacturer recalls"
+    },
+    "HSection4": {
+      "howWeHelp": "How we help you find the best car with verified details",
+      "description": "We collect key events from the lives of new and used cars from top Chinese manufacturers such as BYD, Great Wall Motors, Geely, Changan, and SAIC to help you verify condition and reliability. Our vehicle history reports provide a detailed timeline of the car's life, including registration data, title information, accident history, and any reported damages. By performing a comprehensive China VIN check, we empower you with the knowledge to make an informed purchase, avoiding potential issues like mileage rollback or undisclosed accidents. Trust our data to ensure the vehicle you're interested in is safe, reliable, and a sound investment."
+    },
+    "HSection5": {
+      "whatMakesUsSpecial": "What makes us special and reliable:",
+      "largestDatabase": "The largest international database for vehicle histories and Chinese VIN checks",
+      "customerSatisfaction": "100% committed to customer satisfaction and trusted service",
+      "transparentIndependentNeutral": "Transparent, independent & neutral data you can trust"
+    }
+  },
+  "HomePage": {
+    "seo": {
+      "title": "China Vehicle History Report | Chinese vin decoder",
+      "description": "Free China VIN decoder for BYD, Geely, Great Wall, Changan. Decode VIN numbers & check Chinese car history instantly. Get vehicle reports now.",
+      "ogTitle": "China Vehicle History Report | Chinese vin decoder",
+      "ogDescription": "Free China VIN decoder for BYD, Geely, Great Wall, Changan. Decode VIN numbers & check Chinese car history instantly. Get vehicle reports now."
+    }
+  },
+  "Pricing": {
+    "PricingHome": {
+      "pageTitle": "Vehicle History Report Pricing | Car VIN Check Costs",
+      "pageDescription": "Explore our vehicle history report pricing options. Learn about car VIN check costs and services offered. Make informed decisions with comprehensive vehicle history reports.",
+      "pageKeywords": "vehicle history report pricing, car vin check costs, vin check pricing, vehicle history costs, car history report, vin decoder pricing"
+    },
+
+    "PSection1": {
+      "pricingTitle": "Pricing Plans for Car History Reports and VIN Checks",
+      "pricingDescription": "Don't buy blind. Choose the plan that fits your needs and make an informed decision today. Drive with confidence, knowing you have the best vehicle data, ownership history, and VIN report information at your fingertips!"
+    },
+    "PSection2": {
+      "pricingTitle": "Our Affordable Pricing Plans for VIN Reports",
+      "basicReportTitle": "Basic Report ",
+      "standardReportTitle": "Standard Report ",
+      "premiumReportTitle": "Premium Report ",
+      "vehicleSpecifications": "Vehicle Specifications",
+      "proofCarExists": "Proof that the car exists and was registered",
+      "emailInfo": "Report is sent via email. Please make sure to include a valid email address during payment to receive your report promptly.",
+      "titleInformation": "Title Information",
+      "allStandardFeatures": "All Standard Report features",
+      "accidentReports": "Accident Reports",
+      "maintenanceRecords": "Maintenance Records in China",
+      "paymentSuccess": "Payment Successful",
+      "paymentError": "Sorry. Unable to make the payment",
+      "whatsappMessage": "Hello! I'd like to know more about your services.",
+      "textOnWhatsapp": "Text on WhatsApp",
+      "bulkOrder": "Bulk or Manual Order",
+      "choosePlan": "Choose the plan that meets your needs and get started by entering your VIN number. Whether you're checking for accidents, mileage fraud, or ownership history, our reports give you the confidence to buy or sell smart. Drive informed, drive safe, and stay ahead with verified Chinese vehicle data."
+    },
+    "SuccessModal": {
+      "title": "Payment Successful!",
+      "message": "Thank you for your purchase! Your report will be delivered to your email shortly. In some cases, it may take up to 24 hours to arrive.",
+      "button": "Continue"
+    }
+  },
+  "Manufactures": {
+    "MainManufacture": {
+      "metaTitle": "BYD Chassis Number Location, Chinese VIN Decoder & Car History Reports | Find VIN Numbers",
+      "metaDescription": "Find BYD chassis number locations, decode Geely & Chery VIN numbers, and access Chinese car history reports. Complete Chinese VIN decoder guide with Great Wall, Changan VIN lookup, and Chinese China car history report. Expert VIN verification tools for all Chinese cars.",
+      "metaKeywords": "byd chassis number location, chinese vin decoder, geely vin decoder, chery vin number, china vin code, vin number china, byd vin number, changan vin, great wall vin decoder, chinese car history, chinese car history reports, chinese china car history report",
+      "hiddenKeywords": "electric vehicles, byd, byd han, electric cars, byd atto3, byd atto 3, byd seagull, cars electric car, byd vehicles, byd automotive, car byd, byd car brand, dyb car, byd auto company, byd auto co, byd automobile company, byd car brands, bydatto 3, electric cars cars, electric car electric car, byd electric car, build your dreams car, byd ev, chinese electric car, byd canada, byd electric car price, byd car price, byd australia, byd tang, byd atto, atto 3, ev cars, byd uk, electric cars for sale"
+    },
+    "MSection1": {
+      "title": "Chinese Cars like BYD Chassis Number Location & Chinese VIN Decoder Guide | Find VIN Numbers & History Reports",
+      "description": "Your complete guide to Chinese VIN numbers and chassis verification. Find BYD chassis number locations, decode Geely VIN numbers, and verify Chery VIN codes. Expert resources for China VIN number lookup and Chinese car history. Access trusted VIN decoders for BYD, Changan, Great Wall, and all major Chinese manufacturers."
+    },
+    "MSection2": {
+      "title": "China VIN Code & Chassis Number Directory",
+      "description": "Access the most comprehensive Chinese VIN decoder database. Find exact BYD chassis number locations, verify Geely VIN numbers, and decode Chery VIN codes. Our directory includes all major manufacturers including Great Wall VIN decoder, Changan VIN search, and specialized tools for Chinese motorcycle VIN verification. Explore detailed Chinese car history and manufacturer information. Use our trusted China VIN code lookup tools to verify vehicle authenticity and access complete vehicle information.",
+      "BYD": {
+        "name": "BYD VIN & Chassis Number Check",
+        "description": "Locate BYD chassis numbers and verify VIN codes"
+      },
+      "Geely": {
+        "name": "Geely VIN Decoder",
+        "description": "Official Geely VIN number lookup tool"
+      },
+      "Chery": {
+        "name": "Chery VIN Number Verification",
+        "description": "Cherry Chinese motorcycle VIN numbers"
+      },
+      "GreatWall": {
+        "name": "Great Wall VIN Decoder",
+        "description": "Great Wall Motors VIN number lookup"
+      },
+      "Changan": {
+        "name": "Changan VIN Search",
+        "description": "Find and verify Changan VIN numbers"
+      },
+      "SAICMotor": {
+        "name": "SAIC Motor VIN Check",
+        "description": "SAIC vehicle identification lookup"
+      },
+      "Dongfeng": {
+        "name": "Dongfeng VIN Decoder",
+        "description": "Decode Dongfeng vehicle numbers"
+      },
+      "BAIC": {
+        "name": "BAIC VIN Search",
+        "description": "BAIC vehicle number verification"
+      },
+      "FAWGroup": {
+        "name": "FAW Group VIN Check",
+        "description": "FAW vehicle identification lookup"
+      },
+      "Jetour": {
+        "name": "Jetour VIN Decoder",
+        "description": "Jetour Chinese VIN History Check"
+      },
+      "Volvo": {
+        "name": "Volvo VIN Decoder",
+        "description": "Decode Volvo VIN numbers"
+      }
+    },
+    "Utils": {
+      "Topbar": {
+        "title": "VIN Decoder",
+        "placeholder": "Enter Your VIN Number",
+        "searchButton": "Search"
+      },
+      "EmailModal": {
+        "heading": "Add Your Email",
+        "placeholder": "Enter your email",
+        "errorRequired": "Email is required",
+        "errorInvalid": "Please enter a valid email address",
+        "buttonText": "Add"
+      }
+    },
+    "Volvo": {
+      "topbarTitle": "Volvo",
+      "content": {
+        "paragraph1": "Introducing our Volvo VIN Decoder! Whether you're the proud owner of a Volvo and wish to explore its unique features and options, or you're considering purchasing a pre-owned Volvo and want to confirm its exact configuration, our specialized VIN Decoder is your perfect tool. It offers a comprehensive list of options and configuration details specific to the Volvo vehicle you're researching.",
+        "paragraph2": "Your Volvo's Vehicle Identification Number (VIN) contains essential information about its construction, including the specific options and features that define the vehicle. With our VIN Decoder, you gain access to this wealth of information, including all original equipment, packages, and detailed specifications for your Volvo.",
+        "paragraph3": "We take it a step further by providing configuration images that match your Volvo's exact specifications. These visuals allow you to see your vehicle's exterior color, interior style, wheel design, and other important features, giving you an interactive and visual breakdown of your vehicle. It's like having a digital showroom at your fingertips!",
+        "paragraph4": "Whether you're showing off your Volvo's sophisticated features to friends or confirming the accuracy of a vehicle's listed options, our Volvo VIN Decoder is the ultimate solution. It ensures transparency and peace of mind, empowering you to manage your Volvo ownership with confidence and ease.",
+        "paragraph5": "Simply enter your VIN, and let our decoder provide you with detailed insights into your Volvo's features and configurations. Begin the decoding process today and dive into the unique characteristics that make your Volvo exceptional. Explore with confidence, knowing that you have all the necessary details at your disposal. For additional information regarding transportation safety, visit here:"
+      }
+    },
+    "SaicMotor": {
+      "pageTitle": "Get Saic VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Saic vehicles. Comprehensive VIN checks, vehicle history reports, ownership verification, detailed car specifications, mileage data, and recall information.",
+      "pageKeywords": "Saic VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Saic vin check, car history check, Saic vin history, odometer rollback check, vehicle specification lookup, Saic recall check, used Saic validation",
+      "intro": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Saic eager to explore its unique features, options, and capabilities, or you're considering purchasing a pre-owned Saic and need to confirm its precise configuration, manufacturing specs, accident history, and previous ownership trail, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks, title verification, ownership records, service history, and comprehensive vehicle reports tailored to your Saic.",
+      "benefits": "Your Saic's Vehicle Identification Number (VIN) holds essential information about its construction and historical journey. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, safety packages, factory specifications, powertrain data, warranty records, engine details, accident involvement, odometer readings, and emission compliance using powerful decoding tools. You'll also gain insights into optional trim levels, past inspections, service intervals, engine codes, and recall campaigns issued by manufacturers or regulatory authorities.",
+      "assurance": "We specialize in VIN checks and vehicle history reports that provide transparency and assurance about your Saic's condition, legitimacy, and background. Our service ensures you make informed decisions with confidence by uncovering hidden issues such as title anomalies, flood or salvage branding, prior damages, theft records, and mileage inconsistencies. Whether you're buying, selling, or insuring a Saic, our platform empowers you with the clarity you need to protect your investment and avoid potential risks.",
+      "callToAction": "Input your VIN now to unlock comprehensive vehicle history checks, specification reports, insurance status, maintenance logs, registration details, and ownership records for your Saic. Start the process now and gain insights that help you navigate your Saic ownership journey smoothly, confidently, and fully informed. Don't leave your Saic's legacy to guesswork—decode and verify now!"
+    },
+    "GreatWallMotors": {
+      "MetaTitle": "Get Great Wall VIN History Report | Free Chinese VIN Decoder and Check",
+      "MetaDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Great Wall vehicles. Comprehensive VIN checks, vehicle history reports, previous ownership records, odometer reading validation, and detailed vehicle specifications.",
+      "MetaKeywords": "Great Wall VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Great Wall vin check, car history check, Great Wall vin history, vehicle recall information, stolen vehicle check",
+      "Introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Great Wall vehicle eager to explore its performance, safety features, and original configurations, or you're considering purchasing a pre-owned Great Wall and need to verify its exact trim and title status, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Great Wall. With this tool, you can easily access essential details about your vehicle, such as accident history, service records, and whether it has any outstanding recalls, ensuring you're fully informed before making any decisions.",
+      "DetailedBenefits": "Your Great Wall's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, powertrain data, factory features, trim specifications, engine type, and reported incidents. This includes insights into its factory-installed safety features, performance metrics, and emissions data, which are crucial for understanding the overall value and condition of your vehicle. By knowing your Great Wall's full specifications and history, you can ensure the vehicle meets your expectations for performance, safety, and reliability.",
+      "AssuranceTransparency": "We specialize in VIN checks and history reports that provide transparency and assurance about your Great Wall's condition and authenticity. Our reports include accident history, title branding, ownership transfers, registration data, and mileage verification to help you make smart buying or selling decisions. Additionally, our comprehensive checks can reveal whether the vehicle has been reported as stolen, involved in any legal issues, or has outstanding recalls. This transparency is designed to give you peace of mind, whether you're purchasing a used vehicle or simply maintaining your current one.",
+      "CallToAction": "Input your VIN now to unlock comprehensive vehicle history checks and detailed reports about your Great Wall. Start the process now and gain insights that help you navigate your Great Wall ownership smoothly, with clarity and reliability. Our service empowers you to make well-informed decisions, ensuring your vehicle's history is as clear and transparent as possible."
+    },
+    "Geely": {
+      "pageTitle": "Get Geely VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Geely vehicles. Comprehensive VIN checks, vehicle history reports, accident logs, mileage audits, registration records, and detailed specifications.",
+      "pageKeywords": "Geely VIN, Geely VIN Decoder, Geely VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Geely vin check, car history check, Geely vin history, car specs lookup, registration details",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Geely eager to explore its hidden features, factory equipment, and safety tech, or you're considering purchasing a pre-owned Geely and need to confirm its full configuration, recall records, and ownership chain, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Geely. Our service is designed to help you better understand your vehicle, covering everything from the original manufacturing details to its accident history, and helping you confirm whether the vehicle has been properly maintained.",
+      "benefits": "Your Geely's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, manufacturing origin, drivetrain details, warranty coverage, and accident history. With this information, you'll be able to validate the car's key features, ensuring that everything is in line with your expectations. Additionally, our service provides crucial data on service records, title status, mileage accuracy, and any recalls that may affect the safety and value of your vehicle.",
+      "assurance": "We specialize in VIN checks and history reports that provide transparency and assurance about your Geely's condition and authenticity. Our tools ensure clarity about previous accidents, title brands, ownership transfers, and potential discrepancies in mileage and service records. With detailed information, you can make more informed decisions, whether you're purchasing a used Geely, looking to ensure the quality of your current vehicle, or considering selling or trading it in. Our comprehensive reports guarantee that you're fully aware of your car's history and condition.",
+      "cta": "Input your VIN now to unlock comprehensive vehicle history checks and detailed reports about your Geely. Start the process now and gain insights that help you navigate your Geely ownership smoothly, securely, and with informed decisions. Our service provides everything you need to ensure your Geely is safe, reliable, and a worthy investment."
+    },
+    "FawGroup": {
+      "pageTitle": "Get Faw VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Faw vehicles. Comprehensive VIN checks, vehicle history reports, service intervals, insurance data, and factory configuration.",
+      "pageKeywords": "Faw VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Faw vin check, car history check, Faw vin history, technical specifications, service logs, previous owners",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Faw eager to explore its unique features, service history, and configuration, or you're considering purchasing a pre-owned Faw and need to confirm its emissions data and ownership details, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Faw. From understanding its original configuration to uncovering detailed service records and accident reports, our tool helps ensure that you know your vehicle inside and out, whether you're buying, selling, or maintaining your Faw.",
+      "benefits": "Your Faw's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, emissions data, warranty coverage, and repair records. You can gain insights into the vehicle's factory-installed features, engine specifications, safety equipment, and fuel efficiency, ensuring you fully understand the capabilities of your Faw. Additionally, the VIN Decoder offers a deep dive into service intervals, insurance information, and even potential recalls, providing you with a complete picture of the vehicle's past.",
+      "assurance": "We specialize in VIN checks and history reports that provide transparency and assurance about your Faw's condition, including service logs, accident data, prior ownership, emissions compliance, and registration info. Our service ensures you make informed decisions with trust and clarity by offering you the facts on your vehicle's history, all in one place. Whether you're concerned about hidden issues or ensuring your vehicle is up to date with safety standards, our comprehensive reports help you make confident decisions and stay in control.",
+      "cta": "Input your VIN now to unlock comprehensive vehicle history checks, service records, repair logs, emissions results, insurance verification, and technical details about your Faw. Start today and take control of your Faw ownership journey. Our service allows you to gain all the essential insights into your Faw's condition, helping you enjoy peace of mind and make well-informed decisions about your vehicle."
+    },
+    "DongFengMotor": {
+      "pageTitle": "Get Dongfeng VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Dongfeng vehicles. Comprehensive VIN checks, vehicle history reports, and detailed specifications.",
+      "pageKeywords": "Dongfeng VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Dongfeng vin check, car history check, Dongfeng vin history",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Dongfeng eager to explore its unique features and options, or you're considering purchasing a pre-owned Dongfeng and need to confirm its precise configuration, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Dongfeng, offering insights into its past ownership, accident history, warranty details, and more. This tool helps you ensure that you are fully informed about the history of your vehicle, enabling you to make confident decisions regarding your Dongfeng.",
+      "benefits": "Your Dongfeng's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, packages, and specifications. This includes key data on engine type, safety features, fuel efficiency, and performance metrics. By unlocking this information, you gain a clear understanding of your Dongfeng's true condition, allowing you to verify its authenticity and whether it aligns with your expectations, whether you're buying new, used, or maintaining your current vehicle.",
+      "assurance": "We specialize in VIN checks and history reports that provide transparency and assurance about your Dongfeng's condition and authenticity. Our service ensures you make informed decisions with confidence by offering a comprehensive overview of important details such as accident history, service records, maintenance logs, insurance claims, and any potential recalls. With this information at your fingertips, you can be certain that your Dongfeng is exactly what it appears to be, safeguarding your investment and providing peace of mind for the future.",
+      "cta": "Input your VIN now to unlock comprehensive vehicle history checks and detailed reports about your Dongfeng. Start the process now and gain insights that help you navigate your Dongfeng ownership smoothly. Our service makes it easy to access all the crucial information you need about your vehicle's past, ensuring you're always in control of your car's future."
+    },
+    "Chery": {
+      "pageTitle": "Get Chery VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Chery vehicles. Comprehensive VIN checks, Chery VIN number, and detailed specifications.",
+      "pageKeywords": "Chery VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Chery vin check, car history check, Chery vin history",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Chery eager to explore its unique features and options, or you're considering purchasing a pre-owned Chery and need to confirm its precise configuration, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Chery, covering crucial details such as accident history, service records, and ownership verification. Our platform is designed to offer transparency, helping you make informed decisions whether you're buying, selling, or maintaining your Chery vehicle.",
+      "detailedBenefits": "Your Chery's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, packages, and specifications. This includes engine type, performance metrics, fuel efficiency, safety features, and factory-installed options. By knowing these details, you can gain valuable insights into the vehicle's quality and specifications. Whether you're purchasing a pre-owned Chery or just want to know more about your current one, our VIN Decoder offers crucial information to ensure you're well-informed about your car's history.",
+      "assurance": "We specialize in VIN checks and history reports that provide transparency and assurance about your Chery's condition and authenticity. Our service ensures you make informed decisions with confidence by offering a comprehensive look at maintenance records, accident history, ownership details, and possible recall information. This helps ensure that you're aware of any potential issues with the vehicle, protecting you from hidden costs and helping you maintain the vehicle in top condition. With our service, you gain peace of mind about the true condition of your Chery.",
+      "callToAction": "Input your VIN now to unlock comprehensive vehicle history checks and detailed reports about your Chery. Start the process now and gain insights that help you navigate your Chery ownership smoothly. Our service makes it easy for you to get all the essential information you need about your vehicle, ensuring you're always in the know."
+    },
+    "Changan": {
+      "pageTitle": "Get Changan VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Changan vehicles. Comprehensive VIN checks, vehicle history reports, and detailed specifications.",
+      "pageKeywords": "Changan VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Changan vin check, car history check, Changan vin history",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Changan eager to explore its unique features and options, or you're considering purchasing a pre-owned Changan and need to confirm its precise configuration, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Changan. Our service offers in-depth insights into your vehicle's history, including accident records, warranty coverage, registration details, title status, and more, empowering you to make confident decisions about your Changan vehicle.",
+      "detailedBenefits": "Your Changan's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, packages, and specifications. This includes engine details, safety features, performance ratings, fuel efficiency, and more. Our VIN check helps you confirm that your Changan is equipped with the right specifications and features, making it easy to understand the vehicle's full potential. Whether you're buying a used Changan or simply want to know more about the one you're driving, our tool provides a complete overview of the vehicle's past and present.",
+      "assurance": "We specialize in VIN checks and history reports that provide transparency and assurance about your Changan's condition and authenticity. Our service ensures you make informed decisions with confidence by offering a comprehensive look at maintenance records, accident history, odometer readings, title issues, and potential recalls. With access to accurate and up-to-date information, you can rest assured that you are fully aware of your vehicle's history and any potential issues that could affect its future.",
+      "callToAction": "Input your VIN now to unlock comprehensive vehicle history checks and detailed reports about your Changan. Start the process now and gain insights that help you navigate your Changan ownership smoothly. Our service allows you to verify the true condition of your Changan, ensuring peace of mind as you make the most of your driving experience."
+    },
+    "Baic": {
+      "pageTitle": "Get Baic VIN History Report | Free Chinese VIN Decoder and Check",
+      "pageDescription": "Discover our Free Chinese VIN Decoder and China VIN Check for Baic vehicles. Comprehensive VIN checks, vehicle history reports, detailed specifications, service records, accident reports, ownership history, insurance data, and emission status.",
+      "pageKeywords": "Baic VIN history report, Chinese VIN decoder, China VIN check, VIN checks, vehicle history report, vehicle history check, Baic vin check, car history check, Baic vin history, Baic recall info, Baic specs lookup, used Baic verification, Baic title search, Baic insurance records",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're the proud driver of a Baic eager to explore its unique features and options, or you're considering purchasing a pre-owned Baic and need to confirm its precise configuration, our specialized Chinese VIN Decoder is here to assist you. It provides detailed VIN checks and comprehensive vehicle history reports tailored to your Baic, including accident history, warranty coverage, registration info, title records, and ownership verification. Our platform is designed to help you make smarter decisions by providing complete transparency into the vehicle's past.",
+      "detailedBenefits": "Your Baic's Vehicle Identification Number (VIN) holds essential information about its construction and history. Utilize our VIN Decoder to access a detailed rundown of the vehicle's original equipment, packages, specifications, engine performance, fuel economy, service history, safety features, and factory-installed options. By understanding your Baic's unique features and performance specifications, you can enjoy peace of mind knowing exactly what you're dealing with, whether you're buying, selling, or simply reviewing your vehicle's history.",
+      "assurance": "We specialize in VIN checks and history reports that provide transparency and assurance about your Baic's condition and authenticity. Our service ensures you make informed decisions with confidence by offering access to maintenance logs, title issues, insurance claims, odometer records, and prior damage assessments. This extensive level of detail helps you verify whether your Baic is free of hidden problems or if it's a perfect match for your needs.",
+      "callToAction": "Input your VIN now to unlock comprehensive vehicle history checks and detailed reports about your Baic. Start the process now and gain insights that help you navigate your Baic ownership smoothly—get accident data, service records, past owners, registration status, and warranty information today. By accessing a thorough Baic VIN history, you can be assured of a safe and reliable vehicle experience."
+    },
+    "BYD": {
+      "pageTitle": "BYD VIN Decoder | Free China VIN Check & History Report",
+      "pageDescription": "Official BYD VIN Decoder & China VIN Check tool. Get free BYD chassis number verification, complete vehicle history & detailed specifications for all Chinese vehicles.",
+      "pageKeywords": "byd vin decoder, china vin check, chinese vin decoder, byd chassis number check, byd vin check, china car vin check, vin check free china, byd vin, china vin number, china vin decoder",
+
+      "features": {
+        "chassisVerification": "Full BYD chassis number verification: Ensure that your vehicle's chassis number matches official records and identify its authentic manufacturing details.",
+        "historyReports": "Comprehensive vehicle history reports: Access detailed information about your BYD's past, including accident records, ownership history, service logs, and recall details, helping you understand the vehicle's condition and background.",
+        "equipmentSpecifications": "Original equipment specifications: Get accurate details about your BYD's factory-installed options, trim level, engine specifications, safety features, and more, directly from its VIN.",
+        "manufacturingDetails": "Manufacturing details and options: Learn about the vehicle's manufacturing origin, build date, and all the options that were installed when it was first produced."
+      },
+
+      "callToAction": "Start your free China VIN check now. Enter your BYD VIN above to access detailed vehicle information and history reports instantly. Whether you're verifying a used vehicle purchase or simply seeking to learn more about your BYD's history, our VIN decoder will provide you with all the essential details you need. Ensure peace of mind and confidence in your BYD's background with our comprehensive and easy-to-use tool."
+    },
+    "Jetour": {
+      "pageTitle": "Get Jetour VIN History Report | Free Vehicle Report and Ownership Check",
+      "pageDescription": "Explore our Free Chinese VIN Decoder and Jetour VIN History Report. Get accurate China VIN checks, car specs, vehicle history data, registration info, accident records, recall details, maintenance logs, title status, service history, insurance claims, and emission records.",
+      "pageKeywords": "Jetour VIN history report, Chinese VIN decoder, China VIN check, Jetour car specifications, vehicle ownership check, car accident history, VIN number lookup, Jetour car report, mileage verification, stolen car check, Jetour recall lookup, vehicle title search, Jetour VIN decoder online, used Jetour car check, Jetour maintenance records",
+      "introduction": "Discover our Free Chinese VIN Decoder and China VIN Check! Whether you're a Jetour owner exploring hidden features and factory specs, or a buyer needing car background checks, our Jetour VIN Decoder delivers complete vehicle history, ownership records, accident data, technical specs, warranty details, emissions data, title verification, insurance info, and service records tailored to your Jetour. With our decoder, you can instantly access key information that helps you understand your vehicle's past, from ownership to accident history, ensuring you're fully informed before making any decisions.",
+      "detailedBenefits": "Your Jetour's Vehicle Identification Number (VIN) reveals vital details including manufacturing origin, trim level, safety features, engine size, factory options, model year, accident history, service intervals, ownership timeline, inspection status, and recall verification using our advanced VIN decoding tools. This information allows you to confirm the vehicle's factory specifications, verify its repair history, and ensure it complies with all regulatory standards, such as emission tests and recall requirements. Our VIN decoder ensures that you're equipped with all the knowledge you need about your Jetour.",
+      "assurance": "We offer reliable Jetour VIN checks and car history reports to reveal past damages, mileage rollbacks, title problems, registration records, maintenance issues, salvage status, odometer tampering, previous owner history, insurance coverage, and known defects—ensuring trust and full transparency in your Jetour's vehicle background. With this data, you'll have peace of mind, knowing exactly what you're buying, maintaining, or selling. You can rest assured that the history of your Jetour is clear and free of hidden surprises.",
+      "callToAction": "Enter your Jetour's VIN now to access detailed car history, technical details, prior ownership records, accident checks, mileage data, engine specs, registration history, title info, repair logs, and emission status. Decode and verify your Jetour's identity with confidence today. Whether you're purchasing a pre-owned model or managing your current one, our service ensures you have all the information you need to make informed decisions."
+    }
+  },
+  "Dashboard": {
+    "DBSection1": {
+      "welcomeMessage": "Welcome, ",
+      "enterVinPrompt": "Enter Your VIN Number",
+      "inputPlaceholder": "Enter Your VIN Number",
+      "addButton": "Add",
+      "loadingButton": "Loading...",
+      "emailMessage": "Email Sent Successfully to your mail!"
+    },
+    "DBSection2": {
+      "title": "Previously Generated Reports",
+      "description": "Explore your previously generated vehicle history reports here. Review detailed insights, comprehensive maintenance records, accident histories, and ownership details of your cars whenever you need them. Track every aspect of your vehicle's past to make informed, confident, and smart decisions about your car's future.",
+      "reportId": "Report ID",
+      "carMakeDate": "Car Make Date",
+      "vinNumber": "VIN Number",
+      "carModel": "Car Model",
+      "reportStatus": "Report Status",
+      "Pending": "Pending",
+      "Almost Completed": "Almost Completed",
+      "Completed": "Completed",
+      "viewFullReport": "View Full Report"
+    }
+  },
+  "Report": {
+    "RDSection1": {
+      "reportDate": "Report Date:",
+      "carModel": "Car Model:",
+      "vinNumber": "Vin Number:",
+      "status": "Status:",
+      "statusValues": {
+        "Pending": "Pending",
+        "Almost Completed": "Almost Completed",
+        "Completed": "Completed"
+      }
+    },
+    "RDSection2": {
+      "carDetailsTitle": "Car Details",
+      "make": "Make:",
+      "model": "Model:",
+      "year": "Year:",
+      "color": "Color:"
+    },
+    "RDSection3": {
+      "carSpecificationsTitle": "Car Specifications",
+      "engine": "Engine:",
+      "transmission": "Transmission:",
+      "fuelType": "Fuel Type:",
+      "mileage": "Mileage:",
+      "bodyStyle": "Body Style:"
+    },
+    "RDSection4": {
+      "carHistoryAndAccidents": "Car History And Accidents",
+      "rearEndCollision": "Rear-end collision",
+      "sideImpact": "Side impact",
+      "frontEndCollision": "Front-end collision",
+      "rollover": "Rollover",
+      "hitParkedCar": "Hit a parked car",
+      "animalCollision": "Animal collision",
+      "pedestrianImpact": "Pedestrian impact",
+      "multipleVehicleCollision": "Multiple vehicle collision",
+      "sideswipe": "Sideswipe",
+      "occurred": "Occurred",
+      "didNotOccur": "Did not occur",
+      "dateNotAvailable": "Date not available"
+    },
+    "RDSection5": {
+      "title": "Maintenance Reports",
+      "dateNotAvailable": "Date not available",
+      "performed": "Performed",
+      "notPerformed": "Not performed"
+    }
+  },
+  "BusinessApi": {
+    "apiHeader": {
+      "badgeText": "Vehicle Data API",
+      "headingLine1": "Chinese Car VIN Decoder",
+      "headingLine2": "& History Report APIs",
+      "subheading1": "Comprehensive Vehicle Data Access for All Model Years and Variants",
+      "subheading2": "Major Chinese Manufacturers Including BYD, Geely, Chery, and More",
+      "callUsButton": "Call Us",
+      "emailSupportButton": "Email Support"
+    },
+    "vehicleHeader": {
+      "badge": "Vehicle Intelligence",
+      "heading": "Smart Vehicle APIs",
+      "description": "Unlock comprehensive vehicle data insights with our advanced API suite for developers and platforms",
+      "features": [
+        "Real-time Updates Across Multiple Data Points",
+        "Comprehensive Data Covering All Vehicle Aspects",
+        "Secure Access with Robust Authentication Layers",
+        "High Performance and Scalable API Infrastructure"
+      ]
+    },
+    "vehicleApiService": {
+      "VINDecoderAPI": {
+        "title": "VIN Decoder API",
+        "features": [
+          "Complete manufacturer specifications including trim codes and body type",
+          "Detailed vehicle features & options based on official build data",
+          "Manufacturing plant information including location and production batch",
+          "Technical specifications for Chinese models including engine and drivetrain"
+        ]
+      },
+      "VehicleHistoryAPI": {
+        "title": "Vehicle History API",
+        "features": [
+          "Verified accident records from Chinese databases and police sources",
+          "Ownership history in mainland China including previous transfers",
+          "Title status & registration details with regional verification",
+          "Import/Export documentation including customs and border logs",
+          "Theft records from Chinese authorities with case references",
+          "Insurance claims history for damages, totals, and settlements"
+        ]
+      },
+      "MaintenanceRecordsAPI": {
+        "title": "Maintenance Records API",
+        "features": [
+          "Chinese service center records with timestamps and work orders",
+          "Authorized repair documentation including OEM part usage",
+          "Original parts replacement history by certified mechanics",
+          "Factory recall status based on manufacturer bulletins",
+          "Verified mileage reports validated by service intervals"
+        ]
+      },
+      "badgeLabel": "API"
+    },
+    "priceHeader": {
+      "badgeText": "API Solutions",
+      "title": "Choose Your API Plan",
+      "description": {
+        "part1": "Powerful API solutions for your business needs across industries.",
+        "part2": "Scale effortlessly with our flexible plans and enterprise support."
+      }
+    },
+    "priceCard": {
+      "plans": [
+        {
+          "title": "Basic",
+          "price": "$15",
+          "priceDetails": "/report",
+          "features": [
+            "Up to 100 requests/month",
+            "Full API suite access",
+            "Standard support"
+          ],
+          "billingDetails": {
+            "fees": "Fees",
+            "credit": "prepaid credit"
+          }
+        },
+        {
+          "title": "Professional",
+          "price": "$12",
+          "priceDetails": "/report",
+          "features": [
+            "100 - 500 requests/month",
+            "Complete API access",
+            "Priority support response"
+          ],
+          "billingDetails": {
+            "fees": "Fees",
+            "credit": "prepaid credit"
+          },
+          "highlight": "Most Popular"
+        },
+        {
+          "title": "Enterprise",
+          "price": "$10",
+          "priceDetails": "/report",
+          "features": [
+            "1000+ requests/month",
+            "Full API functionality",
+            "Dedicated support team",
+            "Custom integration solutions"
+          ],
+          "billingDetails": {
+            "fees": "Fees",
+            "credit": "prepaid credit"
+          }
+        }
+      ],
+      "ctaButton": "Get Started"
+    }
+  },
+  "FreeVin": {
+    "notFound": {
+      "Line1": "Sorry Car Not Found",
+      "Line2": "We couldn't find the car you are looking for. Please try again and recheck the vin number .",
+      "Return": "Return to All Manufacturers"
+    },
+    "MiniReport": {
+      "SendReportToEmail": "Send Report to Email",
+      "SendingEmail": "Sending...",
+      "EmailSentSuccess": "Report sent to your email successfully!",
+      "EmailSendingFailed": "Failed to send report. Please try again.",
+      "ErrorFetchingVin": "Error fetching VIN data:"
+    },
+    "MSection1": {
+      "ReportId": "Report Id",
+      "VehicleHistoryRecordsFound": "Vehicle History Records Found"
+    },
+    "MSection2": {
+      "listData1": {
+        "title": "Color",
+        "description": "Paid Report Only"
+      },
+      "listData2": {
+        "title": "Manufacturer",
+        "description": "Paid Report Only"
+      },
+      "listData3": {
+        "title": "Gear Box",
+        "description": "Paid Report Only"
+      },
+      "listData4": {
+        "title": "Made In",
+        "description": "China"
+      },
+      "listData5": {
+        "title": "Brand Name",
+        "description": "Paid Report Only"
+      },
+      "listData6": {
+        "title": "Series Name",
+        "description": "Paid Report Only"
+      },
+      "listData7": {
+        "title": "Number of seats",
+        "description": "Paid Report Only"
+      },
+      "listData8": {
+        "title": "Sale State",
+        "description": "Paid Report Only"
+      },
+      "listData9": {
+        "title": "Year"
+      },
+      "listData10": {
+        "title": "VIN"
+      },
+      "listData11": {
+        "title": "Name"
+      },
+      "listData12": {
+        "title": "Price",
+        "description": "Paid Report Only"
+      },
+      "listData13": {
+        "title": "Market Price",
+        "description": "Paid Report Only"
+      },
+      "listData14": {
+        "title": "Power Type",
+        "description": "Paid Report Only"
+      },
+      "listData15": {
+        "title": "Oil Number",
+        "description": "Paid Report Only"
+      },
+      "listData16": {
+        "title": "Fuel Jet Type",
+        "description": "Paid Report Only"
+      },
+      "listData17": {
+        "title": "Effluent Standard",
+        "description": "Paid Report Only"
+      },
+      "listData18": {
+        "title": "Model",
+        "description": "Paid Report Only"
+      },
+      "listData19": {
+        "title": "Market Date",
+        "description": "Paid Report Only"
+      },
+      "listData20": {
+        "title": "Stop Date",
+        "description": "Paid Report Only"
+      },
+      "listData21": {
+        "title": "Engine Model",
+        "description": "Paid Report Only"
+      },
+      "listData22": {
+        "title": "Displacement",
+        "description": "Paid Report Only"
+      },
+      "listData23": {
+        "title": "Driven Type",
+        "description": "Paid Report Only"
+      },
+      "listData24": {
+        "title": "Number of Carriages",
+        "description": "Paid Report Only"
+      },
+      "listData25": {
+        "title": "Max Power",
+        "description": "Paid Report Only"
+      },
+      "listData26": {
+        "title": "Wheelbase",
+        "description": "Paid Report Only"
+      },
+      "listData27": {
+        "title": "Axes Number",
+        "description": "Paid Report Only"
+      },
+      "listData28": {
+        "title": "Size",
+        "description": "Paid Report Only"
+      },
+      "listData29": {
+        "title": "Track Front",
+        "description": "Paid Report Only"
+      },
+      "listData30": {
+        "title": "Track Rear",
+        "description": "Paid Report Only"
+      },
+      "listData31": {
+        "title": "Full Weight",
+        "description": "Paid Report Only"
+      },
+      "listData32": {
+        "title": "Max Full Weight",
+        "description": "Paid Report Only"
+      },
+      "listData33": {
+        "title": "Scale",
+        "description": "Paid Report Only"
+      },
+      "listData34": {
+        "title": "Group Name",
+        "description": "Paid Report Only"
+      },
+      "listData35": {
+        "title": "Group Code",
+        "description": "Paid Report Only"
+      },
+      "listData36": {
+        "title": "Remark",
+        "description": "Paid Report Only"
+      },
+      "SpecsAndDetails": "Specs & Detail",
+      "NoData": "No Data Found"
+    },
+    "MSection3": {
+      "FullReport": "Get Full Report"
+    },
+    "MSection4": {
+      "listData1": {
+        "title": "Last Odometer Read",
+        "value": "Paid Report Only"
+      },
+      "listData2": {
+        "title": "Reported Issues",
+        "value": "Paid Report Only"
+      },
+      "listData3": {
+        "title": "Maintenance Records",
+        "value": "Paid Report Only"
+      }
+    },
+    "MSection5": {
+      "listData1": {
+        "title": "Theft",
+        "description": "Paid Report Only"
+      },
+      "listData2": {
+        "title": "Flooded",
+        "description": "Paid Report Only"
+      },
+      "listData3": {
+        "title": "Burnt",
+        "description": "Paid Report Only"
+      },
+      "listData4": {
+        "title": "Accident",
+        "description": "Paid Report Only"
+      },
+      "listData5": {
+        "title": "Taxi",
+        "description": "Paid Report Only"
+      },
+      "listData6": {
+        "title": "Commercial",
+        "description": "Paid Report Only"
+      },
+      "listData7": {
+        "title": "Damaged part",
+        "description": "Paid Report Only"
+      },
+      "listData8": {
+        "title": "Odometer Check",
+        "description": "Paid Report Only"
+      },
+      "listData9": {
+        "title": "Price",
+        "description": "Paid Report Only"
+      }
+    },
+    "MSection6": {
+      "headers": {
+        "date": "Date",
+        "mileage": "Mileage",
+        "maintenanceType": "Maintenance Type",
+        "description": "Description",
+        "materials": "Materials"
+      }
+    }
+  },
+  "Blog": {
+    "Header": {
+      "VinDecoderTool": "VIN Decoder Tool",
+      "DecodeChineseVehicle": "Decode Chinese Vehicle",
+      "VinNumber": "VIN Numbers Instantly",
+      "subHeading": "Complete 12-section guide covering VIN decoding, vehicle history reports, business API integration, and",
+      "subHeading2": "comprehensive Chinese automotive market insights",
+      "button1": "Decode VIN Now",
+      "button2": "Learn More"
+    },
+    "Sidebar": {
+      "GuideContents": "Guide Contents",
+      "ReadingProgress": "Reading Progress"
+    },
+    "GuidePage": {
+      "ExploreChineseManufacturers": "Explore Chinese Manufacturers",
+      "subheading1": "Learn more about specific manufacturers and their unique VIN patterns",
+      "button1": "View Manufacturers",
+      "ExplorePricingPlans": "Explore Pricing Plans",
+      "subheading2": "Find the right pricing plan for your business needs",
+      "button2": "View Pricing",
+      "CTAs": {
+        "introduction": {
+          "title": "Explore Chinese Manufacturers",
+          "subtitle": "Learn more about specific manufacturers and their unique VIN patterns",
+          "button": "View Manufacturers"
+        },
+        "decode": {
+          "title": "Start Free VIN Check",
+          "subtitle": "Get instant VIN decoding and basic vehicle information",
+          "button": "Check VIN Now"
+        },
+        "manufacturers": {
+          "title": "Explore Chinese Manufacturers",
+          "subtitle": "Learn more about specific manufacturers and their unique VIN patterns",
+          "button": "Browse Manufacturers"
+        },
+        "history": {
+          "title": "Get Detailed Vehicle History",
+          "subtitle": "Access comprehensive vehicle history reports and records",
+          "button": "View Pricing Plans"
+        },
+        "standards": {
+          "title": "Learn About Manufacturers",
+          "subtitle": "Discover vehicle standards and manufacturer information",
+          "button": "Browse Manufacturers"
+        },
+        "find-vin": {
+          "title": "Start Your VIN Check",
+          "subtitle": "Now that you know where to find it, decode your VIN",
+          "button": "Decode VIN"
+        },
+        "faq": {
+          "title": "Still Have Questions?",
+          "subtitle": "Contact our support team or try our VIN decoder",
+          "button": "Try VIN Decoder"
+        },
+        "free-vin-check": {
+          "title": "Try Our Free VIN Check",
+          "subtitle": "Get started with our free VIN decoding service",
+          "button": "Check VIN Free"
+        },
+        "report-interpretation": {
+          "title": "Get Your Full Report",
+          "subtitle": "Access detailed vehicle reports with comprehensive data",
+          "button": "View Pricing"
+        },
+        "ev-vin-decoding": {
+          "title": "Decode Electric Vehicle VIN",
+          "subtitle": "Specialized decoding for electric and hybrid vehicles",
+          "button": "Try EV Decoder"
+        },
+        "business-api": {
+          "title": "Integrate Our API",
+          "subtitle": "Access our VIN decoding API for business applications",
+          "button": "Learn More"
+        },
+        "pricing-guide": {
+          "title": "Choose Your Plan",
+          "subtitle": "Select the perfect pricing plan for your needs",
+          "button": "View All Plans"
+        }
+      },
+      "heading": "Ultimate Guide to Chinese Vehicle VIN Decoding, History Reports & Business Solutions | 12 Comprehensive Sections",
+      "subheading": "Master every aspect of Chinese vehicle verification: VIN decoding, history reports, electric vehicle identification, business API integration, pricing plans, and manufacturer-specific guides for BYD, Great Wall, Geely, Changan, Chery, SAIC, and more.",
+      "title1": "Introduction to Chinese Vehicle VIN Decoding",
+      "content1": "A Vehicle Identification Number (VIN) is a unique 17-character code that serves as a vehicle's digital fingerprint. In China's rapidly expanding automotive market, understanding VINs is crucial for vehicle identification, authentication, and tracking.\n\n          The Chinese automotive industry, now the world's largest, has implemented specific VIN standards that blend international requirements with unique Chinese characteristics. These standards, governed by GB/T 16737-1997, ensure each vehicle can be uniquely identified while accommodating China's vast manufacturing sector.\n\n          Key Applications of VIN Decoding:\n\n       • Vehicle Registration & Licensing: Essential for legal operation in China and abroad\n       • Insurance Processing: Used to verify vehicle details for coverage and claims\n       • Part Compatibility: Ensures correct replacement parts are identified\n       • Theft Prevention: Helps authorities track and recover stolen vehicles\n       • Import/Export Procedures: Critical for international trade documentation\n       • Maintenance History: Tracks vehicle service records and warranty claims\n\n          The importance of accurate VIN decoding has grown with China's increasing vehicle exports and the rise of electric vehicle manufacturers like BYD, NIO, and XPeng. Understanding Chinese VINs is now essential for:\n\n       • International car dealers\n       • Insurance companies\n       • Vehicle inspection stations\n       • Parts suppliers\n       • Fleet managers\n       • Customs officials",
+      "title2": "How to Decode a Chinese VIN",
+      "title3": "Understanding Chinese Vehicle Manufacturers and VINs",
+      "title4": "How to Check a Chinese Vehicle's History Using VIN",
+      "title5": "Differences Between Chinese and International VIN Standards",
+      "title6": "How to Find Your VIN / Chassis Number",
+      "title7": "Frequently Asked Questions About Chinese VIN Decoding",
+      "title8": "How to Use Our Free VIN Check Service",
+      "title9": "Understanding Your Vehicle History Report",
+      "title10": "Complete Guide to Chinese Electric Vehicle VIN Decoding",
+      "title11": "Business API Guide: Integrating Chinese VIN Decoding",
+      "title12": "Pricing Plans and Service Comparison Guide",
+      "content2": "The 17-digit Chinese VIN follows a structured format that reveals detailed information about the vehicle. Let's break down each section:\n\n      World Manufacturer Identifier (WMI) - First 3 Characters:\n      • 1st digit: Geographic region (L for China)\n      • 2nd digit: Manufacturer identifier\n      • 3rd digit: Vehicle type or division\n\n      Vehicle Descriptor Section (VDS) - Characters 4-9:\n      • Characters 4-5: Body style and engine type\n      • Character 6: Restraint system and transmission\n      • Characters 7-8: Model series and variants\n      • Character 9: Check digit for verification\n\n      Vehicle Identifier Section (VIS) - Characters 10-17:\n      • Character 10: Model year\n      • Character 11: Manufacturing plant\n      • Characters 12-17: Sequential production number\n\n      Example Breakdown - BYD Electric Vehicle:\n      LGX | N5U | B28 | 9 | M | A123456\n      │     │     │     │   │   └─ Production sequence\n      │     │     │     │   └─ Manufacturing plant\n      │     │     │     └─ Check digit\n      │     │     └─ Model specifications\n      │     └─ Vehicle attributes\n      └─ BYD manufacturer code\n\n      Special Considerations for Chinese VINs:\n      • Electric Vehicle Coding: Additional characters indicate battery type and motor configuration\n      • Export Models: May have market-specific identifiers\n      • Joint Venture Vehicles: Special manufacturer codes for partnerships",
+      "content3": "China's automotive industry encompasses numerous manufacturers, each with unique WMI codes. Understanding these codes is crucial for accurate vehicle identification.\n\n          Major Chinese Manufacturers and Their WMI Codes:\n       • BYD (比亚迪): LGX, LRV - Electric vehicles (Atto, Seal, Han, Dolphin, Tang, Song)\n       • Great Wall Motors (长城): LZW, LZP - SUVs and trucks (Haval, Ora, Tank, Wey, Poer)\n       • Geely (吉利): L6T, L6D - Passenger cars (Coolray, Atlas, Zeekr, Lynk & Co, owns Volvo/Polestar)\n       • Changan (长安): LS5, LSD - Passenger and commercial vehicles (CS75, CS95, UNI-T)\n       • Chery (奇瑞): LFM, LRB - Passenger vehicles (Tiggo, Arrizo series)\n       • SAIC Motor (上汽): LSJ, LJU - Multiple brands (MG, Roewe, Maxus)\n       • Dongfeng (东风): LGH, LGJ - Passenger and commercial vehicles\n       • BAIC (北汽): LBE, LBG - Electric and conventional vehicles (Arcfox)\n       • FAW Group (一汽): LFB, LFP - Luxury and commercial vehicles (Hongqi, Bestune)\n       • Jetour (捷途): LRJ - SUVs popular in Middle East (X70, X90, Dashing)\n       • Volvo (沃尔沃): LYV - Chinese-manufactured Volvo vehicles\n\n          Joint Venture Manufacturer Codes:\n       • SAIC-VW: LSV (Shanghai Volkswagen)\n       • FAW-VW: LFV (First Automotive Works Volkswagen)\n       • FAW-Toyota: LFM (First Automotive Works Toyota)\n       • Beijing-Hyundai: LBV (Beijing Hyundai)\n       • GAC-Honda: LHG (Guangzhou Honda)\n\n          Verification Process:\n       1. Check the WMI against official SAE records\n       2. Verify manufacturer location matches the code\n       3. Confirm production date alignment\n       4. Cross-reference with manufacturer databases\n       5. Validate model-specific VIN patterns",
+      "content4": "Checking a Chinese vehicle's history requires accessing multiple databases and understanding the limitations of available information.\n\n          Official Sources for VIN Checks:\n       • MIIT Database (工信部数据库): Official government vehicle registry\n       • SAMR Platform (市场监管平台): Recall and complaint records\n       • Insurance Database (保险数据库): Accident and claim history\n       • Customs Database (海关数据库): Import/export records\n\n          Key Information Available:\n       1. Manufacturing Details:\n          • Production date\n          • Factory location\n          • Original specifications\n          • Compliance certification\n\n          2. Registration History:\n          • First registration date\n          • Ownership transfers\n          • Geographic history\n          • Usage type changes\n\n          3. Service Records:\n          • Maintenance history\n          • Recall compliance\n          • Major repairs\n          • Parts replacements\n\n          4. Insurance Information:\n          • Accident reports\n          • Damage claims\n          • Theft reports\n          • Insurance status\n\n          Limitations of Chinese Vehicle History Reports:\n       • Data privacy restrictions\n       • Regional database variations\n       • Limited pre-2010 records\n       • Incomplete service histories",
+      "content5": "China's GB/T 16737-1997 standard introduces unique elements while maintaining compatibility with international ISO 3779 standards.\n\n          Key Differences in Chinese VIN Standards:\n\n          1. Manufacturer Identification:\n          • Chinese standard uses 'L' prefix\n          • More detailed manufacturer subdivisions\n          • Special codes for joint ventures\n          • EV-specific manufacturer codes\n\n          2. Vehicle Type Coding:\n          • Additional categories for NEVs\n          • Modified passenger vehicle classes\n          • Special codes for export models\n          • Regional variant identifiers\n\n          3. Check Digit Calculation:\n          • Modified weight factors\n          • Additional validation methods\n          • Special rules for certain manufacturers\n          • Export compliance adjustments\n\n          4. Production Number Format:\n          • Extended serial number options\n          • Plant code variations\n          • Batch identification systems\n          • Market-specific serialization\n\n          Compatibility Considerations:\n       • International database integration\n       • Cross-border registration requirements\n       • Global recall system compliance\n       • Parts ordering system alignment\n\n          Special Rules for:\n       • Electric Vehicles\n       • Hydrogen Fuel Cell Vehicles\n       • Hybrid Vehicles\n       • Commercial Vehicles\n       • Special Purpose Vehicles",
+      "content6": "Finding the Vehicle Identification Number (VIN), often called the chassis number, is the first step to decoding your car's history. The VIN is typically located in several standardized places on a vehicle to ensure it can be easily found.\n\n          Common VIN Locations:\n       • Driver's Side Dashboard: Look through the windshield on the driver's side. The VIN is often on a metal plate affixed to the dashboard.\n       • Driver's Side Door Jamb: Open the driver's door and look for a sticker on the door frame or the door itself. This sticker also contains other important information like the vehicle's weight and tire pressure.\n       • Engine Bay: The VIN may be stamped on the engine block or on the firewall in the engine compartment.\n       • Vehicle Registration & Insurance Documents: Your VIN will always be printed on your car's official registration and insurance paperwork.\n\n          Finding the VIN on Popular Chinese Vehicles:\n       • BYD Vehicles (Atto, Seal, Dolphin): Passenger side windshield base, under front passenger seat carpet\n       • Great Wall Motors (Haval, Ora, Tank): Driver side dashboard, door frame sticker\n       • Geely Vehicles (Coolray, Atlas): Dashboard plate, engine compartment firewall\n       • Changan Vehicles (CS75, UNI-T): Door jamb sticker, engine bay stamping\n       • SAIC/MG Vehicles: Dashboard VIN plate, registration documents\n       • Chery Vehicles (Tiggo, Arrizo): Windshield corner, door frame\n       • Jetour Vehicles (X70, X90): Dashboard plate, engine compartment",
+      "content7": "Here are the most commonly asked questions about Chinese vehicle VIN decoding:\n\n          Q: How do I use a BYD VIN decoder?\n          A: Enter your 17-character BYD VIN into our free decoder tool. BYD VINs starting with LGX or LRV will reveal manufacturing details, model specifications, and vehicle history for all BYD models including Atto, Seal, Han, Dolphin, Tang, and Song.\n\n          Q: What is a Geely VIN decoder?\n          A: A Geely VIN decoder reads VINs starting with L6T or L6D to identify Geely vehicles including Coolray, Atlas, Zeekr, and Lynk & Co models. It also covers Geely-owned brands like Volvo and Polestar manufactured in China.\n\n          Q: How does Great Wall VIN decoder work?\n          A: Great Wall Motors VIN decoder processes VINs beginning with LZW or LZP to decode Haval, Ora, Tank, Wey, and Poer vehicles. It provides complete history and specifications for all Great Wall Motor models.\n\n          Q: Can I decode Changan VIN numbers?\n          A: Yes, Changan VIN decoder handles VINs starting with LS5 or LSD for all Changan vehicles including CS75, CS95, UNI-T, and commercial vehicles. Enter your Changan VIN for instant decoding.\n\n          Q: What about Chery VIN decoder?\n          A: Chery VIN decoder reads VINs beginning with LFM or LRB to identify Tiggo, Arrizo, and other Chery passenger vehicles. Get complete vehicle history and specifications.\n\n          Q: How do I check SAIC Motor VIN?\n          A: SAIC VIN decoder processes VINs starting with LSJ or LJU for MG, Roewe, Maxus, and other SAIC brands. Perfect for checking MG vehicles popular worldwide.\n\n          Q: Is there a Jetour VIN decoder?\n          A: Yes, Jetour VIN decoder handles VINs starting with LRJ for X70, X90, Dashing, and other Jetour SUV models popular in UAE, Middle East, and international markets.\n\n          Q: What Chinese cars are supported?\n          A: Our decoder supports all major Chinese brands: BYD, Great Wall Motors, Geely, Changan, Chery, SAIC Motor, Dongfeng, BAIC, FAW Group, Jetour, and Chinese-manufactured Volvo vehicles.",
+      "content8": "Our free Chinese VIN check service provides instant vehicle identification and basic information. Here's a complete step-by-step guide to using our platform:\n\n          Getting Started:\n       • Visit the homepage and locate the VIN input field\n       • Enter your complete 17-character VIN number\n       • Click 'Check Your VIN Now' for instant results\n       • View the free basic report with essential information\n\n          What You Get with Free VIN Check:\n       1. Vehicle Identification:\n          • Make and model verification\n          • Production year and location\n          • Engine specifications\n          • Basic vehicle classification\n\n          2. Manufacturer Information:\n          • Official manufacturer name\n          • Production facility location\n          • Assembly line details\n          • Export market designation\n\n          3. Technical Specifications:\n          • Engine type and displacement\n          • Transmission information\n          • Fuel type (gasoline, electric, hybrid)\n          • Vehicle category and class\n\n          Upgrading to Premium Reports:\n       • Click 'View Full Report' for comprehensive history\n       • Choose from multiple pricing plans\n       • Get detailed accident history\n       • Access ownership transfer records\n       • View maintenance and recall information\n\n          Supported VIN Formats:\n       • Standard 17-character VINs\n       • Chinese domestic VIN numbers\n       • Export market VIN variations\n       • Joint venture manufacturer codes\n\n          Tips for Best Results:\n       • Ensure VIN is entered correctly\n       • Check for common character mistakes (0 vs O, 1 vs I)\n       • Use the sample report feature to understand data\n       • Contact support if VIN is not recognized",
+      "content9": "Chinese vehicle history reports contain comprehensive information about a vehicle's past. Understanding how to interpret this data is crucial for making informed purchasing decisions.\n\n          Report Sections Explained:\n\n          1. Vehicle Identification Section:\n          • VIN breakdown and verification\n          • Manufacturing details and location\n          • Original specifications and features\n          • Model year and production sequence\n\n          2. Ownership History:\n          • Number of previous owners\n          • Registration transfer dates\n          • Geographic history of the vehicle\n          • Usage classification changes\n\n          3. Accident and Damage Records:\n          • Insurance claim history\n          • Accident severity ratings\n          • Repair cost estimates\n          • Structural damage indicators\n\n          4. Service and Maintenance Records:\n          • Scheduled maintenance completion\n          • Major repair histories\n          • Warranty claim records\n          • Parts replacement information\n\n          5. Legal and Administrative Status:\n          • Lien and loan information\n          • Theft and recovery records\n          • Legal restrictions or holds\n          • Import/export documentation\n\n          Red Flags to Watch For:\n       • Multiple previous owners in short periods\n       • Structural damage or flood history\n       • Inconsistent mileage readings\n       • Outstanding financial obligations\n       • Frequent accident claims\n\n          Green Indicators:\n       • Single owner with maintenance records\n       • Clean accident history\n       • Consistent service documentation\n       • Clear legal title\n       • Manufacturer warranty compliance\n\n          How to Verify Report Information:\n       • Cross-check VIN with physical vehicle\n       • Inspect vehicle for undisclosed damage\n       • Request additional documentation from seller\n       • Consider professional vehicle inspection\n       • Contact previous service providers if needed",
+      "content10": "Electric vehicles from Chinese manufacturers use specialized VIN coding systems that reveal additional information about battery technology, motor specifications, and charging capabilities.\n\n          Electric Vehicle VIN Characteristics:\n\n          Special EV Manufacturer Codes:\n       • BYD Electric: LGX (Blade Battery), LRV (LFP Battery)\n       • NIO Vehicles: LJV (Battery swapping), LHV (Standard battery)\n       • XPeng Motors: LPE (Long range), LPS (Standard range)\n       • Li Auto: LLD (Extended range), LLE (Pure electric)\n       • Tesla China: LRT (Model 3), LRW (Model Y)\n\n          Battery Technology Identification:\n       • Character 6-7: Battery type and capacity\n       • LFP: Lithium Iron Phosphate (safer, longer life)\n       • NCM: Nickel Cobalt Manganese (higher energy density)\n       • BYD Blade: Proprietary LFP technology\n       • CATL: Contemporary Amperex Technology batteries\n\n          Motor Configuration Codes:\n       • Single Motor: Rear-wheel drive configuration\n       • Dual Motor: All-wheel drive with front/rear motors\n       • Triple Motor: High-performance configurations\n       • Motor power ratings encoded in positions 8-9\n\n          Charging Capability Information:\n       • DC Fast Charging: Maximum charging speed\n       • AC Charging: Home/workplace charging capacity\n       • V2G Capability: Vehicle-to-grid functionality\n       • Wireless Charging: Inductive charging support\n\n          Range and Performance Data:\n       • NEDC Range: New European Driving Cycle\n       • WLTP Range: Worldwide harmonized test procedure\n       • CLTC Range: China Light-duty Test Cycle\n       • Performance variants and sport packages\n\n          Special EV Features Encoded:\n       • Autonomous driving hardware levels\n       • Advanced driver assistance systems\n       • OTA (Over-the-air) update capability\n       • Smart cabin and connectivity features\n\n          Battery Safety and Certification:\n       • Safety standard compliance (GB/T 31485)\n       • Fire safety ratings\n       • Thermal management systems\n       • Battery warranty information",
+      "content11": "Our Business API provides developers and enterprises with programmatic access to comprehensive Chinese vehicle data for integration into existing systems.\n\n          API Overview:\n\n          Authentication:\n       • API Key required for all requests\n       • Rate limiting: 1000 requests per hour (basic plan)\n       • JWT tokens for enhanced security\n       • Webhook support for real-time updates\n\n          Supported Endpoints:\n       • /api/v1/vin/decode - Basic VIN decoding\n       • /api/v1/vin/history - Complete vehicle history\n       • /api/v1/manufacturer/info - Manufacturer details\n       • /api/v1/recall/check - Recall information\n       • /api/v1/batch/decode - Bulk VIN processing\n\n          Request Format:\n       ```\n       POST /api/v1/vin/decode\n       {\n         'vin': 'LGXE5BE29MA123456',\n         'include_history': true,\n         'format': 'json'\n       }\n       ```\n\n          Response Data Structure:\n       • Vehicle identification details\n       • Manufacturing information\n       • Technical specifications\n       • History and ownership records\n       • Recall and safety information\n\n          Integration Use Cases:\n       • Automotive dealership systems\n       • Insurance company platforms\n       • Fleet management applications\n       • E-commerce vehicle listings\n       • Customs and border control\n\n          Pricing Plans:\n       • Starter: $29/month (1,000 requests)\n       • Professional: $99/month (10,000 requests)\n       • Enterprise: $299/month (unlimited)\n       • Custom solutions for high-volume users\n\n          Technical Support:\n       • 24/7 API support\n       • Integration assistance\n       • Custom endpoint development\n       • White-label solutions available\n\n          Data Accuracy and Updates:\n       • Real-time database synchronization\n       • 99.9% uptime guarantee\n       • Continuous data validation\n       • Regular manufacturer updates",
+      "content12": "Choose the right plan for your Chinese vehicle checking needs. Our flexible pricing options cater to individual users, businesses, and enterprise customers.\n\n          Free Basic VIN Check:\n       • Vehicle identification and basic specs\n       • Manufacturer and model information\n       • Production year and location\n       • No registration required\n       • Instant results\n       • Limited to 5 checks per day\n\n          Premium Individual Report ($9.99):\n       • Complete vehicle history\n       • Accident and damage records\n       • Ownership transfer history\n       • Service and maintenance records\n       • Recall and safety information\n       • 30-day money-back guarantee\n\n          Pro Bundle - 5 Reports ($39.99):\n       • Save 20% compared to individual reports\n       • All premium features included\n       • Perfect for car dealers\n       • 90-day validity period\n       • Priority customer support\n       • Bulk download capability\n\n          Business Plan ($99/month):\n       • Unlimited VIN checks\n       • API access with 10,000 requests\n       • White-label report options\n       • Custom branding available\n       • Dedicated account manager\n       • Advanced analytics dashboard\n\n          Enterprise Solution (Custom Pricing):\n       • Unlimited API requests\n       • Custom integrations\n       • Real-time data feeds\n       • SLA guarantees\n       • On-premise deployment options\n       • 24/7 technical support\n\n          What's Included in Each Plan:\n       \n       Free vs Premium Comparison:\n       • Free: Basic vehicle identification\n       • Premium: Complete history with damage records\n       • Free: Manufacturer information only\n       • Premium: Detailed service records\n       • Free: No accident history\n       • Premium: Insurance claims and accident details\n\n          Payment Options:\n       • Credit/Debit cards accepted\n       • PayPal and digital wallets\n       • Bank transfers for enterprise\n       • Cryptocurrency payments\n       • Monthly or annual billing\n\n          Refund Policy:\n       • 30-day money-back guarantee\n       • No questions asked refunds\n       • Instant refund processing\n       • Pro-rated enterprise refunds"
+    }
+  },
+  "footerEnhanced": {
+    "quickLinksHeading": "Quick Links",
+    "popularBrandsHeading": "Popular Brands",
+    "links": {
+      "api": "API",
+      "byd": "BYD",
+      "geely": "Geely",
+      "greatWall": "Great Wall",
+      "changan": "Changan",
+      "jetour": "Jetour",
+      "chery": "Chery",
+      "saicMotor": "SAIC Motor",
+      "dongfeng": "Dongfeng"
+    }
+  },
+  "homeEnhanced": {
+    "HSection6": {
+      "heading": "Popular Chinese Car Brands",
+      "subheading": "Decode VIN numbers for all major Chinese vehicle manufacturers. Click on any brand to get detailed VIN decoder information.",
+      "manufacturers": {
+        "byd": {
+          "name": "BYD",
+          "description": "BYD Atto, Seal, Han, Dolphin, Tang & Song"
+        },
+        "geely": {
+          "name": "Geely",
+          "description": "Geely Coolray, Atlas, Zeekr & Lynk & Co"
+        },
+        "greatWallMotors": {
+          "name": "Great Wall Motors",
+          "description": "Haval, Ora, Tank, Wey & Poer"
+        },
+        "changan": {
+          "name": "Changan",
+          "description": "CS75, CS95, UNI-T & more"
+        },
+        "jetour": {
+          "name": "Jetour",
+          "description": "X70, X90, Dashing"
+        },
+        "chery": {
+          "name": "Chery",
+          "description": "Tiggo & Arrizo series"
+        },
+        "saicMotor": {
+          "name": "SAIC Motor",
+          "description": "MG, Roewe & Maxus"
+        },
+        "dongfeng": {
+          "name": "Dongfeng",
+          "description": "Passenger & commercial vehicles"
+        }
+      },
+      "decodeVinCTA": "Decode VIN →",
+      "viewAllButton": "View All Manufacturers"
+    }
+  },
+  "NotFound": {
+    "title": "Page Not Found",
+    "description": "Oops! The page you're looking for doesn't exist. It might have been moved or deleted. Don't worry, we're here to help you find what you need!",
+    "helpfulLinks": "Helpful Links to Get You Back on Track",
+    "links": {
+      "home": "Home Page",
+      "homeDesc": "Return to our homepage and start fresh",
+      "manufacturers": "All Manufacturers",
+      "manufacturersDesc": "Browse VIN decoders for Chinese car brands",
+      "pricing": "Pricing Plans",
+      "pricingDesc": "View our vehicle history report pricing",
+      "blog": "VIN Decoder Guide",
+      "blogDesc": "Learn about Chinese VIN decoding"
+    },
+    "searchTitle": "Looking for a VIN Check?",
+    "searchDescription": "Use our free VIN decoder to check any Chinese vehicle's history",
+    "goToDecoder": "Go to VIN Decoder",
+    "reportBug": "Found a broken link? Please report it to us:",
+    "goBack": "Go Back to Previous Page"
+  }
+}
